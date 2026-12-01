@@ -60,11 +60,17 @@ subcourses.forEach(sub => {
       const lecMatch = f.match(/lec(\d+)/i);
       const lecNum = lecMatch ? parseInt(lecMatch[1], 10) : 999;
       
-      // Extract title from file content
+      // Extract title from file content & strip injected timestamp links/escapes
       const filePath = path.join(subPath, f);
       const content = fs.readFileSync(filePath, 'utf-8');
       const titleMatch = content.match(/[-*]\s*\*\*Title:?\*\*:?\s*(.+)/i);
-      const title = titleMatch ? titleMatch[1].trim() : f.replace('.md', '');
+      const rawTitle = titleMatch ? titleMatch[1].trim() : f.replace('.md', '');
+      const title = rawTitle
+        .replace(/\[\s*\[[^\]]+\]\([^)]+\)\s*\]/g, '')
+        .replace(/\[\d{1,2}:\d{2}(?::\d{2})?[^\]]*\]/g, '')
+        .replace(/\\([()\[\]&])/g, '$1')
+        .replace(/\s{2,}/g, ' ')
+        .trim();
 
       courseStructure[sub].reports.push({
         file: f,
@@ -158,29 +164,61 @@ sidebarConfig['/verification-queue/'] = [
   }
 ];
 
-// Add Transcripts sidebar
+// Add Transcripts sidebar (collapsed by default on Hub; auto-expands ONLY the active course)
+function cleanTranscriptTitle(rawTitle) {
+  return String(rawTitle || '')
+    .replace(/^\d{2}\.\d{2}\.\d{2}\s+/, '')
+    .replace(/\s*\|\s*/g, ' — ')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+}
+
+function formatTranscriptSidebarLabel(t) {
+  const lecMatch = t.lectureId.match(/lec(\d+)/i);
+  const lecPrefix = lecMatch ? `Lec ${lecMatch[1].padStart(2, '0')}` : t.lectureId;
+  return `${lecPrefix}: ${cleanTranscriptTitle(t.lectureTitle)}`;
+}
+
 const manifestFile = path.join(rootDir, 'public', 'data', 'transcripts', 'manifest.json');
+const themeManifestFile = path.join(rootDir, '.vitepress', 'transcripts-manifest.json');
 if (fs.existsSync(manifestFile)) {
   try {
     const manifest = JSON.parse(fs.readFileSync(manifestFile, 'utf-8'));
-    const transcriptItems = [
-      { text: '🎙️ Transcripts Library', link: '/transcripts/' }
-    ];
+    const transcriptSubs = ['chk', 'cc', 'fa', 'vp', 'bf', 'bs', 'fas'];
 
-    ['chk', 'cc', 'fa', 'vp', 'bf', 'bs', 'fas'].forEach(sub => {
+    const buildTranscriptSidebar = (activeSub) => {
+      const items = [
+        { text: '🎙️ Transcripts Library', link: '/transcripts/' }
+      ];
+
+      transcriptSubs.forEach(sub => {
+        if (manifest[sub] && manifest[sub].length > 0) {
+          items.push({
+            text: courseNames[sub] || sub.toUpperCase(),
+            collapsed: sub !== activeSub,
+            items: manifest[sub].map(t => ({
+              text: formatTranscriptSidebarLabel(t),
+              link: t.pageUrl
+            }))
+          });
+        }
+      });
+
+      return items;
+    };
+
+    // Hub root: all 7 courses collapsed cleanly
+    sidebarConfig['/transcripts/'] = buildTranscriptSidebar(null);
+
+    // Individual course transcript routes: auto-expand ONLY the matching course
+    transcriptSubs.forEach(sub => {
       if (manifest[sub] && manifest[sub].length > 0) {
-        transcriptItems.push({
-          text: courseNames[sub] || sub.toUpperCase(),
-          collapsed: false,
-          items: manifest[sub].map(t => ({
-            text: `${t.lectureId}: ${t.lectureTitle}`,
-            link: t.pageUrl
-          }))
-        });
+        sidebarConfig[`/transcripts/${sub}/`] = buildTranscriptSidebar(sub);
       }
     });
 
-    sidebarConfig['/transcripts/'] = transcriptItems;
+    // Write lightweight VitePress-importable manifest copy (avoids Vite public/ import warnings)
+    fs.writeFileSync(themeManifestFile, JSON.stringify(manifest, null, 2));
   } catch (err) {
     console.warn('Could not parse transcripts manifest for sidebar:', err);
   }

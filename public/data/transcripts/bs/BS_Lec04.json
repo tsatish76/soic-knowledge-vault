@@ -1,0 +1,282 @@
+{
+  "lectureId": "BS_Lec04",
+  "subcourse": "bs",
+  "rawFilename": "BS_Lec04_when-to-buy-pyramid-sell-transcript.txt",
+  "lectureTitle": "When to Buy, Pyramid & Sell",
+  "courseTitle": "L4- When to Hold, Buy & Sell using Technicals for Long Term!",
+  "totalDurationSeconds": 1328,
+  "totalDurationFormatted": "22:08",
+  "totalCues": 45,
+  "cues": [
+    {
+      "id": "cue-0",
+      "timestamp": "00:00",
+      "seconds": 0,
+      "text": "Hi investors, welcome to the next class of SOIC technical analysis for long-term investors. What we'll do in today's class is that we'll learn when to buy, when to average up and also when to sell we'll discuss in the next class. But when to buy and when to average up is these are the two things that we learn in today's class and we learn some technical tools for for for this to make our jobs easier. So what are the technical tools that we'll be using in today's class? So in the first class of this course, you've already learned what is the meaning of volatility stop."
+    },
+    {
+      "id": "cue-32",
+      "timestamp": "00:32",
+      "seconds": 32,
+      "text": "You have also learned what is the meaning of ADX. In today's class, we will be focusing on one more variable that is parabolic SR. We will also look at like how to improve a probability of purchases by using RSI and also by OBV that is on balance volume right so this is something that we'll go towards the end but we'll use VSTOP EDX parabolic SAR RSI and on balance volume right so this is what will help us to basically get an indicator for buying and went to average up as well. So to begin with let's simply start with the definition of what is parabolic SAR right?"
+    },
+    {
+      "id": "cue-69",
+      "timestamp": "01:09",
+      "seconds": 69,
+      "text": "So it is very very simple and within 20-25 minutes you will be up to pace with it. So basically parabolic SAR is also an indicator which is which basically is an indicator which measures the price and it is a price following indicator. So you can't use this indicator alone because this has to be combined with a trend following indicator because if it just keeps following the price then you'll keep getting stopped out of position. Just remember this. So parabolic SIR can never be used alone. It has to be used along with a trend following indicator."
+    },
+    {
+      "id": "cue-100",
+      "timestamp": "01:40",
+      "seconds": 100,
+      "text": "Only then you'll be given opportunities to average up in a particular stock. So this indicator we won't be using at any points of time for buying alone. We'll be using this indicator just to average up, not for purchases, right? So it is an indicator which is basically used which basically determines the trade direction and potential reversals. So technical indicator which uses trailing stop and reverse method as SAR. So basically it uses trailing stop and reverse method. And also it is used to identify suitable exit and entry points."
+    },
+    {
+      "id": "cue-132",
+      "timestamp": "02:12",
+      "seconds": 132,
+      "text": "So you can just read through the definition on Vestopedia and you'll basically get it in detail. But how it looks like is something like this that when these dots right is when these dots is that when they are below the candlesticks then it means that there is a buy in the stock that you can enter the stock and when the when the dot is above the candlestick, then it means that a bearish phase has started, right? But it is purely a price following indicator, so it can lead to a lot of whipsaws in the stocks."
+    },
+    {
+      "id": "cue-160",
+      "timestamp": "02:40",
+      "seconds": 160,
+      "text": "It can also lead to a lot of churn in the portfolio, so it can not be used in standalone basis, always remember this. So first learning is do not always remember this, it cannot be used standalone. So let's first look at the meaning of parabolic SAR from your trading view as well. So whenever you want to show description you can just click over here on the question mark. You can just look at the entire calculation."
+    },
+    {
+      "id": "cue-184",
+      "timestamp": "03:04",
+      "seconds": 184,
+      "text": "But before we look at the entire calculation, what you have to remember is that when it comes to parabolic SAR, so it is a nice compact indicator that can provide some good information. It is not typically recommended how to use it as a standalone to generate trading signals. So never use this indicator standalone, just remember this so it will become very very clear. So it is only a time and price based and it is not good at measuring the strength of a trend. This is what this is what is something that you have to remember. It is not good at measuring the strength of a trend."
+    },
+    {
+      "id": "cue-215",
+      "timestamp": "03:35",
+      "seconds": 215,
+      "text": "So this is what Parabolic SAR is. You can look at the entire calculation which is done over here. So you can read through it to get an idea about the calculation. But what we will do on TradingView is that I will just simply open parabolic SAR. So which one do we have to open this one? The second one. And over here your parabolic SAR will open and what we'll do along with it is that we'll simply what we'll do is that we'll make some changes into it. So for buying signals we'll have three things opened with us. First thing that we'll have opened with us is ADX, right?"
+    },
+    {
+      "id": "cue-249",
+      "timestamp": "04:09",
+      "seconds": 249,
+      "text": "That is this one ADX and DI. Second thing that we'll have is VSTOP with multiply length at 2. Third thing that we'll have is parabolic SAR. So these three we'll use for buying. So I'll make the buying list more and more clear. I'll just completely clear up the checklist. So parabolic SAR means, so what will be our buying conditions or buying checklist? First checklist for buying will be, if you are looking at very long term because in last class we looked at satellite as well, how you can use moving averages to make purchase decisions along with Vstop."
+    },
+    {
+      "id": "cue-282",
+      "timestamp": "04:42",
+      "seconds": 282,
+      "text": "So now we are looking at monthly charts and we will be looking at a purchasing decisions and permitting up in positions. So how to pyramid up and how to sell a security that is what we will be doing in this class. So to buy a stock, there are three conditions that have to be met or two basic conditions. First basic condition is that your ADX should be more than 20. Second basic condition is that your Vstop, right? So Vstop should also be positive. And to average up a particular security, what is the condition? Is that your parabolic SAR should also be giving an entry."
+    },
+    {
+      "id": "cue-316",
+      "timestamp": "05:16",
+      "seconds": 316,
+      "text": "That is the point of time you can average up a stock. These are the three conditions that we'll be using. So first two for buying and parabolic SAR for averaging up we can use and for selling we are anyways using just Vstop only. So I'll do this across multiple securities so that our idea of buying and averaging up becomes very very clear. So let's open DV's laboratories first. So in DV's lab what I'll do is that parabolic SARK just look at the settings once. First I'll use increment 0.04 we ruck up there or 0.05 we ruck up there."
+    },
+    {
+      "id": "cue-348",
+      "timestamp": "05:48",
+      "seconds": 348,
+      "text": "So you can use the increment as 0.05 or 0.04 depending upon you. And I can just take the style, I'll just basically make this a bit thicker so that you get to know. And I'll just turn this off. So where is the buy point getting triggered in TV's laboratories if you just look at the chart. So you can just pause the chart and simply just look at it and tell me where it in last five, six years, where is the buying getting triggered, right?"
+    },
+    {
+      "id": "cue-374",
+      "timestamp": "06:14",
+      "seconds": 374,
+      "text": "So simply at this point of time when there are very high volumes and at this price point if you just look at this but adx is over there right so your adx is also above 20 you just measure it right if your adx is also above 20 so for adx I'll just actually turn everything else off so that it becomes very, very visible to you. So just going over here, turning DI and DI positive off over here. Right? So this will become very, very clear to you. Is that your ADX over here is above 20, right? Just look at this. Your ADX is above 20 over here. And it's actually above 30 over here."
+    },
+    {
+      "id": "cue-410",
+      "timestamp": "06:50",
+      "seconds": 410,
+      "text": "Just look at this, right? Almost 35. The VSTOP is like positive and this is where your buying decision gets triggered into the stock but now the question arises when to average up in a stock and when not. So the beauty of averaging up is that your buying price will always be lower than the current market price. This is the beauty of averaging up. Because the average price that always remains lower if the security is in a trending phase. So over here just looking at parabolic SR and clicking on hide, right? So when can you average up? So we saw that we stop here. My positive has gone above 20."
+    },
+    {
+      "id": "cue-446",
+      "timestamp": "07:26",
+      "seconds": 446,
+      "text": "So when can we average up? So averaging up can be done. If you want to pyramid up is that whenever your parabolic SR also is pointing upwards right when you're when it is in this sideways consolidation then you cannot average up but when it's pointing upwards like if you see this direction it is going in then you can average up in a particular stock right So whenever it is averaging up and you'll see like this, you'll see it like this, you'll see it like this, then you can average up in a particular stocks. This can only be used for pyramiding up."
+    },
+    {
+      "id": "cue-474",
+      "timestamp": "07:54",
+      "seconds": 474,
+      "text": "Don't use this for selling or buying decisions standalone because this will lead to a lot of whipsaw movements and it will shake you out of stocks. So we are doing it on monthly charts. So this is, this we are doing for core portfolio stocks which are compounders in nature, right? So let's take an example of Dixon, right? It's coming to Dixon Technologies. So over here, right? So we stopped first parabolic SRM closing, right? So we stopped, right? Your ADX goes above 20 during this point of time. So what is the date? So date is 20th July right and this candle so close to 1100 or 1146."
+    },
+    {
+      "id": "cue-509",
+      "timestamp": "08:29",
+      "seconds": 509,
+      "text": "I suppose if I want to take 3% type allocation in Dixon, right? So I can just simply just mark this first, I'll just mark it over here. See, you need just two or three of these stocks for you to make a life changing fortune types. It's over here, I'll just mark it over here. And I'll suppose I want to take a 3% allocation in this right. So I can either take it in two tranches or three tranches right. So I'll just measure the tranches."
+    },
+    {
+      "id": "cue-532",
+      "timestamp": "08:52",
+      "seconds": 532,
+      "text": "So over here first tranche gets kicked in over here, second tranche over here, third tranche over here and in these three months my position gets built right because my parabolic SR is also going upwards. V stop is also going upwards and this is where the position gets built between entire this price that is 1100 to 1700 and when is the exit getting triggered when do we have to exit a stock when your Vstop becomes negative or when it becomes red and so you just see this I'm just closing parabolic SAR now So when is the VSTOP becoming negative at this price point?"
+    },
+    {
+      "id": "cue-562",
+      "timestamp": "09:22",
+      "seconds": 562,
+      "text": "That is close to 3, 800 rupees. So your entire average buying price would have been close to 14, 1400 rupees and your like your selling price would be somewhere close to 3, 800 rupees. And I think in that duration, you would have made somewhere close to 1.5 or 1.7 bagger types. Similarly, let's look at the case of Laura's Labs, right? So again, this is a buying setup that you can use. There are multiple buying setups, but this is also one of the buying setups that you can use."
+    },
+    {
+      "id": "cue-586",
+      "timestamp": "09:46",
+      "seconds": 586,
+      "text": "So what is the buying setup again repeat with me is that V stop is positive right your adx is above 20 and when do you pyramid up when your parabolic SAR is also giving you an entry so that is the point of time you pyramid up but for exits what we are going to use is volatility stop if your parabolic SAR has like become negative or it has gone above the particular candlestick, we won't be using it for exit because it will otherwise shake us out of a lot of stocks. So this is purely meant for pyramiding up, not meant for as an exit signal."
+    },
+    {
+      "id": "cue-616",
+      "timestamp": "10:16",
+      "seconds": 616,
+      "text": "It is purely and purely meant for perimeter up so parabolic sr for perimeter up we stop for entries along with adx above 20 and also we stop for exit right so over here it in laurus case you can just check so entry like your 20 yeah adx goes above 20 over there so entry gets triggered somewhere in this candlestick line that is close to 183 rupees right now parabolic SR now suppose if I take off 4% or a 5% allocation where so either I can take it in two or three goes suppose 5% length of 2.5 or 2.5 in two tranches suppose if I want to take it in three tranches like 6% 2% 2% each I will actually suggest don't take allocations in more than three to four tranches So that is the ideal way to do it."
+    },
+    {
+      "id": "cue-663",
+      "timestamp": "11:03",
+      "seconds": 663,
+      "text": "I talk about 10, 12 tranches, because sometimes if the downtrend starts and if there's something fundamentally weak in the company that happens, then it can lead to your average buying price becoming a lot much higher. Right now, suppose if I took my first tranche here, second tranche here, third tranche here, and fourth tranche max at the level of 314, right? So between this entire pricing level, right? When my ADX also crossed above 20, right?"
+    },
+    {
+      "id": "cue-690",
+      "timestamp": "11:30",
+      "seconds": 690,
+      "text": "My entire position would have been built somewhere between 220 to 250 rupees type right and when is the exit getting triggered according to volatility stop but exit gets triggered close to your over here that is somewhere close to 500 to 520 rupees right So this is how you can use VSTOP along with Parabolic SAR. So Parabolic SAR is typically for permitting up in core portfolio stocks and VSTOP for exit and entries. Now suppose let me open one of the compounder businesses. Let's open PI Industries over here. And PI industries case, you just look at it in terms of long run, right?"
+    },
+    {
+      "id": "cue-726",
+      "timestamp": "12:06",
+      "seconds": 726,
+      "text": "So just over there, your ADX was above 20. So your entry gets triggered over there at 111. And suppose SAR is also saying you can keep averaging up, right? But your exit doesn't get triggered when it comes to your Vstop right you just you'll just see the parabolic SL would have basically given you an exit over here but your Vstop won't give you an exit right so your Vstop will give you an exit where Vstop will give you an exit during like 2018 at 837 not like this level 689 or 700 type. So VSTOP will actually help you to also write out consolidations in a stock."
+    },
+    {
+      "id": "cue-761",
+      "timestamp": "12:41",
+      "seconds": 761,
+      "text": "But over here, now suppose if I was using 2.5X as we multiply, because I think this company has a lot of comp like it's a compounder stock right so your V stop hasn't been triggered actually is between 20 if you just look at it from 2013 till like your 2020 March when there was a COVID type event, only once the Vstop was triggered in last 12 to 13 years. And over here your Vstop got triggered, right? So what is the basic rule? Is that your Vstop should be positive, ADX should be above 20."
+    },
+    {
+      "id": "cue-793",
+      "timestamp": "13:13",
+      "seconds": 793,
+      "text": "So that is where the purchase gets triggered and your Vstop should be positive, ADX above 20 and parabolic SAR also starts training that is also when you can pyramid up as well your parabolic becomes positive and also starts going upwards once it starts shaping upwards that is also when pyramiding up can be done Another example is that of PG Electroplast over here. Just look at it, right? PG Electroplast, right?"
+    },
+    {
+      "id": "cue-816",
+      "timestamp": "13:36",
+      "seconds": 816,
+      "text": "So again, you can also go to weekly charts to do this because that will lead to higher probabilities that if you are going, suppose PG Electroplast, I'm doing this on a weekly chart right so weekly chart pay the moment take your V stop hits so again weekly charge pair exits will also be like much much swift to swift it so I'm not saying that you have to use monthly or weekly but where you're looking at a compounder type business where you want to stick with the business for next three, four year, five-tier type journey, then you can actually use your monthly charts."
+    },
+    {
+      "id": "cue-846",
+      "timestamp": "14:06",
+      "seconds": 846,
+      "text": "But when you want, you get signals early for entry, then you can also use weekly charts as well, combining all these things. Like, suppose Equita, small finance bank, right? So where if looking at your weekly chart, right? On 5th December, your entry gets triggered along with volatility stock at 56 rupees, right? And still you're writing it. So some people also do this, that they buy on weekly and sell on monthly."
+    },
+    {
+      "id": "cue-872",
+      "timestamp": "14:32",
+      "seconds": 872,
+      "text": "But make sure that monthly, you're sticking to the system if you're trying to follow this system, you're basically buying on weekly, selling on monthly, but you have to be very, very sure with whatever system works for you, you can back test it as well. But monthly chart pick, at monthly chart pick, if you just look at this, I'll just take the multiplier to do because it's a cyclical business."
+    },
+    {
+      "id": "cue-892",
+      "timestamp": "14:52",
+      "seconds": 892,
+      "text": "So you'll just find that entry also on a monthly chart gets triggered at 51 to 52 rupees or 56 to 57 rupees, somewhere close to this candle, your entry would have been triggered because during the month the entry trigger So not much of a difference and your ADX is above 20 right This is where your entry gets triggered and your parabolic essay is also going up So again you can pyramid up into a particular stock using this mental model or a framework right."
+    },
+    {
+      "id": "cue-917",
+      "timestamp": "15:17",
+      "seconds": 917,
+      "text": "So this is what you can do for exits you use Vstop, for exits you use Vstop, cyclical business or a business where cyclicality is much more used to for compounder business use 2.5 as well where you think the earnings volatility is lesser. For pyramiding up you can combine SAR at 0.05 multiplier with V stop and ADX should be above 20. Now this is what we learned in today's session. Again I'll repeat is that for entries use V stop right along with ADX crossing above 20."
+    },
+    {
+      "id": "cue-947",
+      "timestamp": "15:47",
+      "seconds": 947,
+      "text": "For perimeter up, make sure that your Vstop is green, your ADX is more than 20, and your parabolic SAR is also shaping upwards, this pointing upwards. You won't be perimeter up if your VSTOP is negative. So VSTOP being positive is the bare minimum requirement along with ADX above 20 for you to buy a particular security if you're using the technical analysis framework as we are teaching you. Now coming to another point is how you can improve your probabilities with this."
+    },
+    {
+      "id": "cue-976",
+      "timestamp": "16:16",
+      "seconds": 976,
+      "text": "So you can combine like one more indicator along with this that is by the name of RSI so you can check what RSI is you can read about RSI so RSI is a relative strength index so I'll just apply it over here so I'll just actually apply it over here that is RSI. So relative strength index. So basically it's a momentum oscillator which measures the strength of the momentum. So I'll just use this on a weekly chart basis. So weekly chart back and use it. So I'm using different time series for me to capture the probability right. So over here, so there is something known as crossing RSI 50."
+    },
+    {
+      "id": "cue-1013",
+      "timestamp": "16:53",
+      "seconds": 1013,
+      "text": "So something if it crosses RSI 50 as we learned in the trading view class, right, your 50 becomes support as well. And like when it's in a downtrend your 50 also becomes your resistance if you check. If it crosses 50 along with higher volumes as you can see over here and then your Vstop is also like so suppose if your ADX also starts going above 20, your Vstop also starts trending. So basically again your three signals are combining and they're giving you an entry into a particular stock."
+    },
+    {
+      "id": "cue-1043",
+      "timestamp": "17:23",
+      "seconds": 1043,
+      "text": "So again, you can do this for different time series to make a probabilities right when you're picking stocks, right? Another one that we can use is that, again, this is just some additional things that I'm giving you, right? So this is some additional frameworks that I'm teaching you so that you get an idea of whether you can go to monthly charts or the monthly entry area, you can just go to weekly charts and switch and check if these entry points are actually like pointing towards the same thing. Another one that you can use over here is comparative strength."
+    },
+    {
+      "id": "cue-1072",
+      "timestamp": "17:52",
+      "seconds": 1072,
+      "text": "So comparative strength as we learned in that class. So you can do just a second. You can use this comparative, comparative strength of a like stock. I think this Bharat trader one also you can use if you want to. So this above going one, right? So again, over here, like I'll just change the settings. There's also one more."
+    },
+    {
+      "id": "cue-1094",
+      "timestamp": "18:14",
+      "seconds": 1094,
+      "text": "Actually, Bharat trader, while you can use, or you can use this one, the one that we learned in the class already, that comparative strength, comparative relative strength, or you can just simply use comparative strength of stock, I think there are multiple, then You can just use comparative strength, like we learned in the class, is that comparative relative strength to one used over here, right? The moment I open this, I'll just go to there."
+    },
+    {
+      "id": "cue-1123",
+      "timestamp": "18:43",
+      "seconds": 1123,
+      "text": "I'll just open the benchmark as Nifty, 50 will accept the benchmark or Nifty Bank will accept whatever the particular stock is competing with nifty bank. Laylite right and right over it right. So weekly you'll just see now this is started outperforming your basically your nifty bank over here."
+    },
+    {
+      "id": "cue-1141",
+      "timestamp": "19:01",
+      "seconds": 1141,
+      "text": "If you just check it is started out performing bank nifty right so this will give you a very fair idea then multiple setups are giving pointing towards an entry right so like outperforming bank nifty over here right RSI has crossed 50 right over here cross 50 now Abhidhu currently I think it's 72.1 but over here crossed 50. Your ADX has gone above 20, like your wallet will stop has also basically giving an entry, right. So all four signals are giving you an entry. I don't know weekly chart as well."
+    },
+    {
+      "id": "cue-1173",
+      "timestamp": "19:33",
+      "seconds": 1173,
+      "text": "So you can use this time series as well to time your entries into a particular stock if you get comfortable with it because again, this is a bit probabilistic based, right? So everything, your setups will also be probably like probability based setups only, right? So this is again, you can just check along with, like once you're doing it on monthly, so our weekly baby archive, you just check on RSI and comparative strength relative to an index. So if those are also giving you an entry, So that is also again a point of entering into a particular security."
+    },
+    {
+      "id": "cue-1204",
+      "timestamp": "20:04",
+      "seconds": 1204,
+      "text": "Another one which you can combine over here is that price volume action. So over here I'm just using on balance volume. So on balance volume, what is the meaning of it? So we will learn the meaning of we have already learned the meaning of this is like 5, 10 minute class. So on balance volume simply means is that the plus volume days are like are increasing much more as compared to the negative volume days. So the balance of volumes calculated between them is on balance volume, that plus volume days over here you just find is that they are increasing."
+    },
+    {
+      "id": "cue-1233",
+      "timestamp": "20:33",
+      "seconds": 1233,
+      "text": "So basically this points to volumes are coming into a particular stock right. ADX above 20, RSI above 50, right your comparative strength is positive and your again your on balance volume is again pointing towards entry of smart money or higher volumes as compared to normal days, right? So all four or five are combining to actually probabilistically point towards an entry into a particular security, right? So this is also what you can do as additional checks. He, If like all four or five pointers are also giving you an entry into a particular stock, so that also means it's a positive sign."
+    },
+    {
+      "id": "cue-1269",
+      "timestamp": "21:09",
+      "seconds": 1269,
+      "text": "So this is with on balance volume, this is with comparative strength, this is with RSI, this is with ADX we learn and also we learn with volatility stock. And we also learn multiple other things in today's class. So do let me know what were your summary of learnings in the comment section. What did you learn from the summary? And also try to apply this framework in multiple charts of different companies. You can apply this framework in a Saregama. Saregama make up entry with according to V stop and ADX on a monthly chart and also then do it for weekly as well."
+    },
+    {
+      "id": "cue-1301",
+      "timestamp": "21:41",
+      "seconds": 1301,
+      "text": "The weekly, when did all these four, five indicators turn positive? Then you can simply apply it for basically SARA gamma gain. When did the selling get triggered at two multiplier or 2.5? Both of them you can use it. Then similarly, you can use this chart for example of Eiffel finance pay. You just tell me when did the entry get triggered, when did the exit get triggered. Then similarly use this on supreme industries over last decade and let me know the entry points and exit points."
+    },
+    {
+      "id": "cue-1328",
+      "timestamp": "22:08",
+      "seconds": 1328,
+      "text": "And also similarly you can use this in the case of Winnerty organics, when did the entry get triggered and when did you pyramid up and when did the exits get triggered. Thank you so much for joining us. Hopefully when to buy, when to pyramid up and when to exit will be clear post this class. Thank you so much for joining us. Hope to see you in the next class of SOIC Technical Analysis for Long-term Investors. Jai Hind."
+    }
+  ]
+}

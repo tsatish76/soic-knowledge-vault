@@ -21,7 +21,7 @@ console.log('🎙️ Starting SOIC Transcript Ingestion & Normalization...\n');
 
 const timestampRegex = /^\[(\d{1,2}):(\d{2})(?::(\d{2}))?\]$/;
 
-const subcourses = ['chk', 'cc', 'fa', 'vp', 'bf'];
+const subcourses = ['chk', 'cc', 'fa', 'vp', 'bf', 'bs', 'fas'];
 const manifest = {};
 let totalTranscriptsParsed = 0;
 let totalCuesParsed = 0;
@@ -41,7 +41,7 @@ function normalizeLectureId(sub, filename) {
   // FA_Lec01_... in fa -> FA_Lec01
   // VP_Lec02_... in vp -> VP_Lec02
   // Lec01_... in cc -> CC_Lec01
-  const match = filename.match(/(?:(?:FA|L3|CHK|CC|VP|BF)_)?Lec(\d+)/i);
+  const match = filename.match(/(?:(?:FA|L3|CHK|CC|VP|BF|BS|FAS|SF)_)?Lec(\d+)/i);
   if (match) {
     const num = match[1].padStart(2, '0');
     return `${sub.toUpperCase()}_Lec${num}`;
@@ -163,6 +163,10 @@ aside: false
 
 // Write master manifest
 fs.writeFileSync(path.join(publicTranscriptsDir, 'manifest.json'), JSON.stringify(manifest, null, 2), 'utf-8');
+const vitepressManifestPath = path.join(rootDir, '.vitepress', 'transcripts-manifest.json');
+if (fs.existsSync(path.join(rootDir, '.vitepress'))) {
+  fs.writeFileSync(vitepressManifestPath, JSON.stringify(manifest, null, 2), 'utf-8');
+}
 
 console.log(`\n🎉 Success! Parsed ${totalTranscriptsParsed} transcripts with ${totalCuesParsed} total paragraph cues.`);
 console.log(`📂 Output saved to: public/data/transcripts/ and transcripts/\n`);

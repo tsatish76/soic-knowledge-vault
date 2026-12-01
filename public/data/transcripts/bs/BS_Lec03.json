@@ -1,0 +1,222 @@
+{
+  "lectureId": "BS_Lec03",
+  "subcourse": "bs",
+  "rawFilename": "BS_Lec03_how-relative-strength-combined-with-vstop-used-to-buy-stock-transcript.txt",
+  "lectureTitle": "How Relative Strength combined with VStop used to buy stock!",
+  "courseTitle": "L4- When to Hold, Buy & Sell using Technicals for Long Term!",
+  "totalDurationSeconds": 1004,
+  "totalDurationFormatted": "16:44",
+  "totalCues": 35,
+  "cues": [
+    {
+      "id": "cue-0",
+      "timestamp": "00:00",
+      "seconds": 0,
+      "text": "Hi Investors, welcome to the class of SOIC Technical Analysis for Long-term Investors. So, in this class, what we will talk about is the idea of relative strength and how you can find relative strength and what is the idea of relative strength. So, to make it simple for all of you, I will actually simplify this class so that you all have an idea of relative strength. So, what is relative strength? So, relative strength is a strategy used in momentum investing and in identifying value stocks. So it is both used in momentum investing and for value investing."
+    },
+    {
+      "id": "cue-29",
+      "timestamp": "00:29",
+      "seconds": 29,
+      "text": "Basically It focuses on investing in stocks or other investment asset classes that have performed relatively better than the other market or the relevant benchmark. So the simple idea of relative strength is that there are let's say 10 openers, right? There are 10 openers who play cricket and out of these 10 openers, like the first opener has a batting average of nearly 70 runs per innings. Second one has 50, third one has 40, fourth one has 20, whereas the fifth one has again 60. So let's assume so and so and the other have 40, 50 and 60 types."
+    },
+    {
+      "id": "cue-71",
+      "timestamp": "01:11",
+      "seconds": 71,
+      "text": "So relatively amongst all of them, which one is the best? The answer is this one, that is the first one, right?"
+    },
+    {
+      "id": "cue-78",
+      "timestamp": "01:18",
+      "seconds": 78,
+      "text": "So relatively it is much better than the other batsman similarly the idea of relative strength so let's take another example that that there is a storm that has come right and then there are four houses There are four houses over there and there is a storm and in the storm what ends up happening is that two houses they break Whereas the third house it partly breaks Whereas the house number one it is still standing and it doesn't break basically it other foundations are really really strong So we can say that the first house is relatively stronger than the second house and the second house is relatively stronger than the third and the fourth house."
+    },
+    {
+      "id": "cue-116",
+      "timestamp": "01:56",
+      "seconds": 116,
+      "text": "So this is the idea of relative strength and it is called RS. So relative strength is basically a strategy which will help you to identify the stocks which are doing better than the benchmark or doing better than the index itself. So this is the idea of relative strength. Whereas RSI is a momentum oscillator. But this is the idea of relative strength. But if we want to understand relative strength in more depth, then simply by coming to Investopedia, let's look at the definition of relative strength, what is the idea of relative strength. So over it. So what is relative strength?"
+    },
+    {
+      "id": "cue-152",
+      "timestamp": "02:32",
+      "seconds": 152,
+      "text": "So again, it is a strategy used in momentum investing and for identifying value stocks. So for example, a relative strength indicator will help you to actually identify companies which are outperforming NASDAQ or which are outperforming SNB 500. Similarly, in Indian context, you can find out companies which are outperforming their own benchmark or which are outperforming the other stocks as well within a similar sector as well. So, this is the idea of relative strength and how we can use the idea of relative strength. So let's take an example that how we can do it on trading view."
+    },
+    {
+      "id": "cue-183",
+      "timestamp": "03:03",
+      "seconds": 183,
+      "text": "So let's take it an example how we can use relative strength on trading view. So over here, I'll just let's say open a company by the name of Equitas Small Finance Bank. So I'm just opening it over here. So this bank went under a lot of fundamental problems especially when the MD resigned and now the MD has chosen to continue again and now it is going through a weird of tail bends, right? So over here and just basically because it's a cyclical so we stop over here and you can see that how we stop has started like has indicated to purchase the stock, right. So, that is an example."
+    },
+    {
+      "id": "cue-221",
+      "timestamp": "03:41",
+      "seconds": 221,
+      "text": "But how do we compare Equita small finance bank with say AU small finance bank or how do we compare the stock returns of Equitas small finance bank with say the bank index. The simple thing what I can do is that I can simply just go to this indicator and simply write an indicator by the name of comparative strength, by the name of comparative relative strength. So, this first indicator that is comparative relative strength over here once I click on it."
+    },
+    {
+      "id": "cue-248",
+      "timestamp": "04:08",
+      "seconds": 248,
+      "text": "So, I will get an index underneath and over here the moment I click on CRS what I can do is that I can go to this and simply go to and simply go to indices and simply click on bank nifty, right nifty bank. The moment I do this, so over here you will find it out, right. So this is the relative strength line. So I will also tell you how to interpret it as to interpret KSK or something. So this is the relative strength line of Equitas small finance bank comparison with Nifty, like bank Nifty or Nifty Bank which is also known as Nifty Bees."
+    },
+    {
+      "id": "cue-281",
+      "timestamp": "04:41",
+      "seconds": 281,
+      "text": "So over here, so if this line is going upwards, so this means that Equitas is outperforming the bank nifty as you can see over there. Once the this that gray colored line which you can also change you can change the color once it goes down below this blue line. So it means under performance has start as compared to nifty right under performance has start as compared to nifty and this is where we saw the md resigning and news and you can see how the underperformance persisted."
+    },
+    {
+      "id": "cue-310",
+      "timestamp": "05:10",
+      "seconds": 310,
+      "text": "But now again there is a now again this has diverged and now your relative strength line has gone above your blue color line. You can see this is equity, small finance bank line, and this is a blue color line representing bank nifty. Now equity has again has started outperforming bank nifty. So over here, there are two, three signs. First thing, your V stop also gets triggered. Second thing, your volumes are also really high and also your relative strength has started diverging and your bank has started outperforming bank nifty."
+    },
+    {
+      "id": "cue-339",
+      "timestamp": "05:39",
+      "seconds": 339,
+      "text": "So these are some of the examples that when basically one can purchase the stock as well and basically over here it is just indicating that the volumes are coming in. The higher volumes and higher price action is happening over here as compared to the bank nifty index constituent. So this is an idea of buying that we can use."
+    },
+    {
+      "id": "cue-359",
+      "timestamp": "05:59",
+      "seconds": 359,
+      "text": "So this is an idea of buying that you can use that you can club the divergence of relative strength along with volumes along with V stop trending upwards right so these three things can be used for buying again another idea of relative strength over here so I'll just take so this can so this is not for selling this is just for a like this is just an indicator of buying. So another example that we can use over it. So let's take an example of South Indian Bank because all of these are recent examples. So let's take an example of South Indian Bank, right? So all right over it."
+    },
+    {
+      "id": "cue-390",
+      "timestamp": "06:30",
+      "seconds": 390,
+      "text": "Now again, you will see a similar trend happens in South Indian Bank. So you will see that the relative strength diverges. So relatively it starts outperforming bank nifty and then your V stop also starts trending and your volumes are also high and also still currently it is outperforming bank tifty, right. So again Vstop also is giving no sell, relatively it is also outperforming but this was the point of time according to both relative strength Vstop and high volumes during this time frame where the purchase could have been made. So this is another example of buying stocks, right?"
+    },
+    {
+      "id": "cue-425",
+      "timestamp": "07:05",
+      "seconds": 425,
+      "text": "So you can use this idea of relative strength. You can also put a reminder about relative strength. So you can just come to this option. So I'll just actually turn the camera off so you can see it. So where you can just come on this clock, set an alert and you can create an alert that what is like, so this is a South Indian bank regular trading hours, so crossing, right? So you can do this to CRS Bank Nifty, right? So once you do this, So this will get triggered and you will get, so notification may you can get a pop up or you can basically use a send email option and then you can create it."
+    },
+    {
+      "id": "cue-457",
+      "timestamp": "07:37",
+      "seconds": 457,
+      "text": "Then you will get a notification that South Indian Bank has just started out performing Nifty. So this is a strategy that all of you can use basically especially when it comes to your value, deep value investing strategies or basically whenever you are looking for basically the mean reversion strategies, now you have identified a value stock but you want to buy it when the basically business starts improving, fundamental start improving and also the technical start improving. So this is like one more indicator that you can use."
+    },
+    {
+      "id": "cue-491",
+      "timestamp": "08:11",
+      "seconds": 491,
+      "text": "So what if you just see this since 2018 till 2022, there was no like basically buying sign basically given by the by relative strength apart from this brief period. But now comprehensively the relative strength of South Indian bank has out crossed the bank nifty. So this is just a usage of relative strength. Like another example that we can use. So you will find that even though this business is like, so let's take an example of SRF."
+    },
+    {
+      "id": "cue-519",
+      "timestamp": "08:39",
+      "seconds": 519,
+      "text": "So you will see that volatility stop like still makes you hold the business and still basically because we think it's a compounder type business, we'll be a bit more lenient still makes you hold the business. There are no sales given by volatility stop as well. But over here, if you just compare the relative strength of SRF with what? Nifty, right? So, there is no chemical index per search. So, we can compare the relative strength with Nifty. So, I will just take the comparison with Nifty 50, right?"
+    },
+    {
+      "id": "cue-543",
+      "timestamp": "09:03",
+      "seconds": 543,
+      "text": "And I'll just click on, okay, you'll just find that after outperforming Nifty for a lot of years, I think since 2018 till 2022, now SRF has started underperforming Nifty after four years of outperforming. So this is a period of time where the stock could ideally go under a period of consolidation. So those who want to pyramid up, they can also create an alert that if your volatility stop doesn't give you an exit, so volatility stop can be alert."
+    },
+    {
+      "id": "cue-568",
+      "timestamp": "09:28",
+      "seconds": 568,
+      "text": "So if it doesn't give you an exit, if you want to pyramid up, so that will be the point of time when again SRF starts outperforming your nifty 50 so you can create an alert over a that SRF outperforming nifty 50 and you will get an alert so that will be another point of time to pyramid up into your stock so this is the idea of relative strength while comparing it across businesses. Hopefully this becomes much clearer to you. So write down your five key learnings from this session as of now, the five key learnings session basically, Emily."
+    },
+    {
+      "id": "cue-598",
+      "timestamp": "09:58",
+      "seconds": 598,
+      "text": "Another idea we can look at is basically let's look at Dixon. Right. So let's look at an idea of Dixon technology. So all reverse DCF and everything triggered an exit and you just see that we stopped triggered an exit. It started underperforming Nifty massively. There were high volumes of selling as well, right? And already your reverse DCF was indicating that this is basically making it next 15 to 20 years of growth. So this is an idea of relative strength that can also be clubbed with your basically buying."
+    },
+    {
+      "id": "cue-626",
+      "timestamp": "10:26",
+      "seconds": 626,
+      "text": "For selling, I think Vstop works, but for buying, you can pyramid up using relative strength. So for buying stocks, all three of them will align. You'll see that the Vstop starts trending, right? So Vstop becomes green and you'll see that the particular stock that you've chosen, it starts outperforming the benchmark index. So this is the first usage of relative strength. So let's look at the second usage of relative strength. So second usage of relative strength is to filter stocks."
+    },
+    {
+      "id": "cue-652",
+      "timestamp": "10:52",
+      "seconds": 652,
+      "text": "So I'll go to a tool by the name of stock edge and on stock edge what I'll do is that first I'll just log in into stock edge. So continue with Google. And so first logging it into like your stock edge and over here you can just see that you can actually be our filter stocks based on relative strength. So over here on stock edge you can just go on scans, this is premium analytics, You can go for price scans and you can go to like in price scans, you can go to relative strength scans and relative strength like so relative strength going above like going above zero right."
+    },
+    {
+      "id": "cue-688",
+      "timestamp": "11:28",
+      "seconds": 688,
+      "text": "So it is for the index it has started going above zero. So you will find a lot of businesses over there. So this is in the over last 55 days. So last two, like two months of trading days sky with a you can filter stocks based on this. Right. So like one more way to do it is on price scans, just simply go to like your relative strength scans and strongly outperforming benchmark index, right? So over here, you will see companies like Jindal stainless coming like now currently or Mahindra CI auto is coming for a lot of time now because it's an MNC so MNC tag Melrabi."
+    },
+    {
+      "id": "cue-723",
+      "timestamp": "12:03",
+      "seconds": 723,
+      "text": "PB FinTech has started coming in over air. So PB FinTech I'll also look at over air. So PB FinTech we chaltain. At PB FinTech I think we have studied fundamentally as well with the tribe members right so over air."
+    },
+    {
+      "id": "cue-736",
+      "timestamp": "12:16",
+      "seconds": 736,
+      "text": "You will see that currently just currently right so you can just find out that at least on a weekly charts you will see that the like VSTOP has just started trending on a weekly chart basis and on a weekly basis your relative strength has started trending upwards even on a monthly basis your relative strength has first time since listing crossed the basically crossed the nifty's returns like so it has started outperforming nifty first time ever since listing."
+    },
+    {
+      "id": "cue-763",
+      "timestamp": "12:43",
+      "seconds": 763,
+      "text": "So it got listed at 1290 rupees and it fell all the way down till 425 I think till 384 rupees as well I think 384 rupees as well was one of the lows it touched and now you can see it has started outperforming nifty. So again, so combining these multiple tools will give you an insight at how you can buy your sales stocks. So that can give you a very good insight, but currently it is still not a buy because V-stop on a monthly basis hasn't given a buy signal, but your relative strength has clearly diverged after a long period of time."
+    },
+    {
+      "id": "cue-795",
+      "timestamp": "13:15",
+      "seconds": 795,
+      "text": "So either you can follow a mix of Vstop along with relative strength or you can just follow relative strength or you can just follow Vstop when it starts trending along with ADX. So these are multiple ways to buy stocks, right? So this will help you to maximize your risk and reward. So this is the idea of relative strength. Then over here on the stockage, other screen, so this is one screen that can be used, right, that is strongly outperforming benchmark index. And so this one we saw. Then increasing relative strength is like one more screen that can be used."
+    },
+    {
+      "id": "cue-824",
+      "timestamp": "13:44",
+      "seconds": 824,
+      "text": "So currently there aren't any stocks in increasing relative strength. But this strongly outperforming benchmark index is one of these screens to use. So, Varun Beverage is I think for last two, three years has been coming in this screen and you can always see that the business has been doing well. So, later you can always, so again Varun Beverage is still coming today as well, right? So, again recently also covered Carbohydrate Universal on our channel. That is also coming for a long period of time. You can toggle the dates as well, keep constant date for which it comes out."
+    },
+    {
+      "id": "cue-850",
+      "timestamp": "14:10",
+      "seconds": 850,
+      "text": "So this will give you an idea and you can also export this to Excel and then you can upload your watch list on like this trading view. And then you can check it for all the stocks that are there. So this was the class on relative strength that we can a use relative strength to filter companies versus the benchmark index to get an idea of whether they are outperforming the benchmark or whether they are outperforming a particular stock as well. So this can be done for particular stocks as well. Suppose, if I want to compare the relative strength of HDFC bank with that of ICICI bank."
+    },
+    {
+      "id": "cue-880",
+      "timestamp": "14:40",
+      "seconds": 880,
+      "text": "So, that can be simply done is that over here I will just mention ICICI bank, right? And I will just click on OK. So, since 2020 HDFC bank has been underperforming ICICI bank, but for the last two months, again this line has diverged and finally your HDFC bank has started outperforming ICICI bank after a period of 2 years. So, after nearly 2 years, HDFC bank has again started outperforming ICICI bank. You can do it on a monthly chart basis and you can do it on a weekly chart basis as well because generally we are long term investors so we will prefer weekly and monthly charts."
+    },
+    {
+      "id": "cue-916",
+      "timestamp": "15:16",
+      "seconds": 916,
+      "text": "So these are the two charts we go by, right? So finally, after a long period of time, HDFC Bank has again started out performing ICSEI Bank. Could be a point of again leadership shifting. So this is also another way that your relative strength can be used. So in conclusion, what all did we learn? First thing that we learned, what is relative strength? Second thing that we learned, that how relative strength can be compared to indexes and stocks. Third thing that we learned, that how relative strength combined with V-stock can be used to purchase stocks."
+    },
+    {
+      "id": "cue-944",
+      "timestamp": "15:44",
+      "seconds": 944,
+      "text": "Fourth thing that we learned, that how we can use relative strength to filter stocks and fifth thing that we learned that how relative strength can be used to set reminders as well. So, a reminder we set concept whenever the comparative relative strength starts out performing. And final thing with what is the name of the indicator again? Final thing, so that you do not forget. It is comparative relative strength. And let me just clear, like, basically, and let me just show you the indicator again, Overel that is comparative relative strength, right?"
+    },
+    {
+      "id": "cue-974",
+      "timestamp": "16:14",
+      "seconds": 974,
+      "text": "So, this one, the first one comparative relative strength. So, this is the index, the first one comparative relative strength. This is the name of the indicator comparative relative strength over a comparative relative strength by VIT VLKV. So, hopefully this clarifies the concept of relative strength. If the answer is yes, just drop a helios in the comment section and also write down your 5 key learnings on the idea of comparative relative strength in the comment section. Thank you so much for joining us."
+    },
+    {
+      "id": "cue-1004",
+      "timestamp": "16:44",
+      "seconds": 1004,
+      "text": "Hope to see you in the next class of SOIC Technical Analysis course for long term initials. Jai Hind."
+    }
+  ]
+}

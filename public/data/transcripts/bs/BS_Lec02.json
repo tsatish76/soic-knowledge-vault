@@ -1,0 +1,348 @@
+{
+  "lectureId": "BS_Lec02",
+  "subcourse": "bs",
+  "rawFilename": "BS_Lec02_moving-averages-adx-rsi-comparative-strength-transcript.txt",
+  "lectureTitle": "Moving Averages, ADX, RSI, Comparative Strength",
+  "courseTitle": "L4- When to Hold, Buy & Sell using Technicals for Long Term!",
+  "totalDurationSeconds": 1813,
+  "totalDurationFormatted": "30:13",
+  "totalCues": 56,
+  "cues": [
+    {
+      "id": "cue-0",
+      "timestamp": "00:00",
+      "seconds": 0,
+      "text": "Hi Investors, welcome to the second class of technical analysis course. So we saw in the first class introduction how we long term investors can use technical analysis and we also learned about indicators like we have learned about volatility stop, we have talked about comparative strength, we have also discussed about RSI."
+    },
+    {
+      "id": "cue-16",
+      "timestamp": "00:16",
+      "seconds": 16,
+      "text": "Now in these classes what we will do is we will take a moving average, we will also take up ADX, we will talk about RSI in more detail along with ADX and we will talk about comparative strength in detail, what is the idea then we we'll discuss a lot of examples So that it becomes absolutely clear to you. So ADX is simply average directional index. So ADX is an indicator which will help you to sort of get an idea about in which direction the trend is. So ADX is an example of a trending indicator. So ADXX is a trending indicator. Whereas there are indicators which are mean reverting indicators."
+    },
+    {
+      "id": "cue-52",
+      "timestamp": "00:52",
+      "seconds": 52,
+      "text": "For example, there is a strategy, which is a mean reverting strategy. If you are investing in a fundamental that can be used as a deep value investor to mix along with technicals. Whereas if you are doing strategy where you are looking for companies which are showing maximum earnings, growth where quarter on quarter earnings are growing. So over there you can use the ADX combined with volatility stop. So that will give you a very very good indication. So again ADX is an indicator which is designed by Mr. Veles Wilder and RSI ADX and many other indicators he is the creator of them."
+    },
+    {
+      "id": "cue-86",
+      "timestamp": "01:26",
+      "seconds": 86,
+      "text": "But the idea of ADX is it will help you to identify the strength of the trend. Whether the trend is strong or the trend is weak. So for a lot of investors, this could be helpful to filter stocks wherever the ADX crosses 20-25, then it could become very very interesting. Wherever the ADX starts forming higher highs, so that can become very very interesting. When ADX trend goes on, so most of the super performing stocks you will find that the ADA is more than 25. Now what does ADA mean? Simply, what is the meaning of ADA?"
+    },
+    {
+      "id": "cue-122",
+      "timestamp": "02:02",
+      "seconds": 122,
+      "text": "ADA is nothing but it measures the directions of the basically stock prices on an everyday basis or a weekly basis or a monthly basis the way it is calculated. Now suppose example over it Now this is a candle right and let's assume key this is the like closing of the candle and this is the opening of the candle these are the wicks this is the higher of the candle and this is the low of the candle right now this is the candle on Monday the next day the candle that forms is over here. You can see this and this candle closes and the high is bigger than the previous close."
+    },
+    {
+      "id": "cue-169",
+      "timestamp": "02:49",
+      "seconds": 169,
+      "text": "You can see the direction. So, direction is moving positively. So, the direction is moving positively. So, direction is moving positively of the highs. So, here, there is only comparison of highs."
+    },
+    {
+      "id": "cue-180",
+      "timestamp": "03:00",
+      "seconds": 180,
+      "text": "So, direction is moving positively of the highs right so this gives you an idea that over here that your ADX or your direction is positive So we'll write plus DI over it that is direction is plus over it right so this is how it gets calculated Now all of a sudden what happens is that today it is like this and tomorrow what happens the like tomorrow what happens the stock goes over here and what ends up happening is that your lows created are much higher than the lows created on the previous trading day. The higher the low is, it is higher than the low created on the previous day."
+    },
+    {
+      "id": "cue-219",
+      "timestamp": "03:39",
+      "seconds": 219,
+      "text": "So the low over here is higher, this gap is higher. So what will come here? The direction will be negative. Then the direction will be negative and it will go to its average. So the direction will be negative. So ADX is nothing but is a study of these candles over a period of time that what direction it is going to go to in highs or lows. If it is going to the highs as compared to the previous candle then it will go to plus direction, plus DI."
+    },
+    {
+      "id": "cue-247",
+      "timestamp": "04:07",
+      "seconds": 247,
+      "text": "Whereas if it is going to the lows what is going in lows, if going in highs compared to previous candle then plus direction will come, plus DI will come, whereas if going in lows then minus DI will come, simply ADX formula is direction upon, direction upon volatility, right, So this is the simply formula of ADX. And the absolute value of difference between D plus and DI minus is known as DX. And their moving average of DX is known as ADX. So simply you have to remember if you don't want to make it complicated? I don't even go into its calculation or formula."
+    },
+    {
+      "id": "cue-275",
+      "timestamp": "04:35",
+      "seconds": 275,
+      "text": "The direction is on volatility because it's a mathematical formula. We don't want to become mathematicians. The most is many other but simply it's a moving average of the direction. Which direction is the stock trending towards? Is it making like so is the trend towards like a positive trend where the stock starts trending it goes into a positive movement or is it going into a negative movement where the direction is negative. So average of that is basically known as average directional index. So here I have talked about the average directional index."
+    },
+    {
+      "id": "cue-304",
+      "timestamp": "05:04",
+      "seconds": 304,
+      "text": "So the average directional index will look something like this. So I will just show you how it looks like. So you will get an idea of how it looks like and how basically the trends happen. So I am just showing it to you. So I will teach you in the trading view how you can use it. So this is how the ADX looks like. Right. So it is considered that below 25, the direction is weak. Whereas above 25, the direction is really strong and it gets stronger when it goes even higher."
+    },
+    {
+      "id": "cue-333",
+      "timestamp": "05:33",
+      "seconds": 333,
+      "text": "So again this is the idea that whenever, so ADX's ranges are, now ADX's ranges are between 0 to 20, then it is between 20 to 25, then 25 and above, 50 and above and 80 and above here which becomes super trend. Super trend means that it is the strongest stock. So if you have many examples then it will become absolutely clear for you. So this is how the adx is basically measured in terms of numbers which we are just going to learn. So just remember this that whenever your ADX is between 0 to 25, so it means the trend is absent or it's a weak trend."
+    },
+    {
+      "id": "cue-370",
+      "timestamp": "06:10",
+      "seconds": 370,
+      "text": "Whenever the ADX crosses 25, it is known as a strong trend. So between 0 to 25, it's a weak trend. Many people believe that if it is 0 to 20, even if it is 20, then again the trend starts picking up. Whereas crossing 25 is a strong trend, 50 to 75 is a very strong trend and 75 to 100 is an extremely strong trend. So this is the meaning of average directional index. So between 0 to 25, the indicator is saying that it is an absent or a weak trend. So there is no trend here. 25 to 50 may. So a very strong positive trend is picking up in the stock. 50 to 75, very strong trend."
+    },
+    {
+      "id": "cue-406",
+      "timestamp": "06:46",
+      "seconds": 406,
+      "text": "75 to 100, it means an extremely strong trend. So in cyclical companies, in compounders, in companies which are going through consolidation and And to make your fresh buy decisions ADX is an indicator that can help you out a lot. So ADX is an indicator, it will help you out a lot over there. Here I will just come to your, I will just share the screen with all of you and I will come to trading view. So you can read the article on ADX on investor media, it will give you a better idea what it is."
+    },
+    {
+      "id": "cue-438",
+      "timestamp": "07:18",
+      "seconds": 438,
+      "text": "The ADX makes use of a positive direction and a negative direction indicator in addition to the trend line. So it's a trending indicator. So when the markets are in trend, it will tell you that the particular security is getting into a trend or it is in trend. This is what ADX tells you. So ADX above 25 is considered to be strength, ADX below like 25 or 20 is considered to be weak. So here the calculation of ADX is that we don't need to do all this because we don't want to become like mathematicians or we are seeing it as a whole."
+    },
+    {
+      "id": "cue-470",
+      "timestamp": "07:50",
+      "seconds": 470,
+      "text": "But if you want to do it, you can basically come to this article and read it. So coming to examples, coming to a lot of live examples. First let's see how to apply ADX in trading view. So I am currently using a free version of trading view. So it gives me one indicator to put. There is a business which is known by the name of Bansali engineering polymers. And Bansali engineering polymers where I will use this idea of ADX and ADX and DI. So this one, this is the indicator which is there in the public library which I have to use."
+    },
+    {
+      "id": "cue-505",
+      "timestamp": "08:25",
+      "seconds": 505,
+      "text": "And the moment I click it on it and there the Bansali's ADX data also comes, right? So ADX is on top of the volatility stop. We discussed in the introduction what is the volatility stop, average true range, how is the volatility stop calculated. So now just getting the idea of ADX in. What is the meaning of ADX? So over here. So ADX if you see it then you will see it open. So this dark blue line is the ADX plus DI, DI plus is the green line, DI minus is the red line. And level suppose I have set 20 over here. So what we saw there that if it is above 25, it goes into a super trend."
+    },
+    {
+      "id": "cue-542",
+      "timestamp": "09:02",
+      "seconds": 542,
+      "text": "If it is above 20, then it goes into a trend. Let's take an idea here. It will give you a wonderful pictorial representation. So over here it will give you a very good idea that there was a proper consolidation and a trend of such stock which wasn't positive at all. So over here I'll just do this, I'll just take the rectangle and just go over here. So over here you can see the ADX has been crossed 20 and because you are looking at the monthly candle, So this will give you an idea of how much time you can avoid a sideways movement. That is since 2011 till almost 2016 end."
+    },
+    {
+      "id": "cue-580",
+      "timestamp": "09:40",
+      "seconds": 580,
+      "text": "So by the end of 2016 ADX didn't give you a bicycle. But volatility stop here is a cyclical stock. So how much we will use here, 1.5 or 2 because it is super cyclicality, so we can use 1.5 as well. If it is super cyclicality, if you are comfortable with 1.5, then you can use 2. So 2 is something that is comfortable well. But to not invest in a cyclical stock when it is going through consolidation, so here is a play of ABS and when the prices rise, the Bansali engineering polymers as a business does very well."
+    },
+    {
+      "id": "cue-614",
+      "timestamp": "10:14",
+      "seconds": 614,
+      "text": "So, here exactly if you just look at this point, where the ADX went above, suppose, over air, exactly over air if you just look at this, that the ADX over air just went above like 20, so exactly on this point. And over here if you look at this green line this is a directional index right so directional index is trending positive positive directional index whereas the red line is the negative directional index it is going down so it means that the plus days are getting higher right and this is where you can see all the volume build up also happening."
+    },
+    {
+      "id": "cue-649",
+      "timestamp": "10:49",
+      "seconds": 649,
+      "text": "So your volumes it is getting built up over here. You can see the volume build up also happening over here. Volume build up is happening over here and you are like just over here and you can also see that your directional index is trending positive and adx has finally crossed 20. So over here somewhere close to this point right somewhere close to this candle at 20 rupees or 27 rupees this stock became a buy according to both volatility stop if you want to really write the trend and according to both ADX as well. And let's see when the stock topped out."
+    },
+    {
+      "id": "cue-682",
+      "timestamp": "11:22",
+      "seconds": 682,
+      "text": "So if the stock basically topped out, so this will give you an idea about when to buy and when to sell using ADX. So this is where the trend became super powerful because 86 solid ADX stocks you'll really find."
+    },
+    {
+      "id": "cue-694",
+      "timestamp": "11:34",
+      "seconds": 694,
+      "text": "This is where the trend became super powerful this is where it went almost close to how much so let me just turn my camera off so you can see better so it went almost close to 187 rupees so from 27 rupees almost close to 187 rupees That is how much almost close to a 87 to 8 bagger right and ADX was over here So again ADX started declining and you have a volatility stop loss you have a hit and this is where you would have gotten out of the stock But this simply gives you an idea and this is where the distribution also started. Like this is the period of accumulation. So, this is stage one."
+    },
+    {
+      "id": "cue-731",
+      "timestamp": "12:11",
+      "seconds": 731,
+      "text": "This will again teach you about the idea of stage analysis. The periods of consolidations, what are the, what are the, what are the basis of your work, how do they form. So this is simply stage one, and this is somewhere the stage two starts, This is somewhere when the candle crosses the resistance levels. This is somewhere the stage 2 starts. Then this is an entire mark of phase. This is stage 3 and this is again stage 4 decline that starts. And we could have simply spotted this using our volatility stop."
+    },
+    {
+      "id": "cue-765",
+      "timestamp": "12:45",
+      "seconds": 765,
+      "text": "The stage 4 decline or it will take you out of these cyclical companies and your ADX also started declining. So, ADX is a very good buy indicator, but ADX is not a good sell indicator because sometimes when the entire ADX came below 20, it was up to 13. Whereas, your 20 rupees, almost 180, so your 60 rupees, so your gain was only 2-3 baggers, which would have been 8 baggers originally. So this is the power of ADX that you can use. So this is one example. Another example which I will show you in ADX is, let's take the example of Navin Florin. So let's take the example of Navin Florin over it."
+    },
+    {
+      "id": "cue-800",
+      "timestamp": "13:20",
+      "seconds": 800,
+      "text": "And in Navin Florin's case, so again, just spot this, right? So adx crosses 20 over here. So adx are going to make a 25 because that's how I can do it. So I'll just simply go to style level 25. So adx will go to 25. So this line will basically go up this line will basically go up just a second I will just do it 25 okay right so this line will basically go up to 25 right and 25 will get you absolutely in the super trending zones where the stock starts trending again. So over here 2014, Naveen became a buy according to both volatility stop and ADX. So we're close to this like 118 rupees, right?"
+    },
+    {
+      "id": "cue-837",
+      "timestamp": "13:57",
+      "seconds": 837,
+      "text": "ADX went to almost 80, like it remained over there and like till almost May 18 like from almost close to 118 to almost a journey of like almost a journey of 802 then volatility stop loss came in and Again your reentry happens over here when ADX crosses 25 again. This is on the date of 1st February when the stock is at 1372 and currently there is no sign of exit and we are just patiently riding. So ADX is a good point of time for you to buy stocks when they come just out of consolidation. So let me give you another example is that of Xinjin. So I'll give you an example of Xinjin."
+    },
+    {
+      "id": "cue-881",
+      "timestamp": "14:41",
+      "seconds": 881,
+      "text": "So in Xinjin, we can also use this idea of weekly candles as well. So weekly chart with a case in the case because singe has gone through a long period of consolidation right last two years of consolidation may because singe fundamental triggers you know is that operating leverage can kick in and the business is currently like sitting on a dead asset. So this is the fundamental triggers and over here I'll just simply draw this like simply basically simply this and this will give you an idea. This will give you an idea that ADX hasn't properly crossed 25 since last time, since 25th October, 21."
+    },
+    {
+      "id": "cue-924",
+      "timestamp": "15:24",
+      "seconds": 924,
+      "text": "So, Syngine remains in a consolidation zone. So once your ADX crosses the 25 mark, and that is the point of time. Fundamentally also, Singeen Kendal operating leverage will be playing out. Right. That is what the bet of a Singeen investor is today. And Singeen as a business has been like this only because Singeen builds asset, then it takes a break and then all of a sudden operating leverage plays out. Because the same at the end of the day is an asset heavy business. So here same trend was here in the same place."
+    },
+    {
+      "id": "cue-954",
+      "timestamp": "15:54",
+      "seconds": 954,
+      "text": "And then all of a sudden it broke out and from almost if you just look at this 26 ADX so from 305 it went almost till this scandal like that is 628 then your ADX again fell and since then it has been more or less even that point of time aegbari a ADX broke out on the positive direction but more or less adx hasn't sustained the highs and it has been a time wise correction since how much since 20 of like almost first March 2021 till almost 30th Jan 2023. So almost last 22 months of consolidation in Xinjiang's business."
+    },
+    {
+      "id": "cue-992",
+      "timestamp": "16:32",
+      "seconds": 992,
+      "text": "So this is why what I do in such cases when the massive consolidation is going on, I actually have low allocations in such businesses because I have my money in, so we are tracking it. So whenever the ADX breaks out above 25 and it sustains and your volatility stop, anyways the direction becomes clear because currently volatility stock is clear, right? It gives you a lot of exits and entries because it's in a very long period of consolidation."
+    },
+    {
+      "id": "cue-1015",
+      "timestamp": "16:55",
+      "seconds": 1015,
+      "text": "So once your volatility stop also starts trending upwards and these red signs reduce and fundamentally though we all know the thesis so you'll know that it start flowing into the numbers that is when a fundamentally and technically you can mix and you can time the stock better that is the idea at the end of the day so singin is that again example we can take is that our reliance industries We can take it on monthly candle. It will give you very good idea. So monthly candle bear just look at this wonderful consolidation and the once it broke out and just look at this."
+    },
+    {
+      "id": "cue-1051",
+      "timestamp": "17:31",
+      "seconds": 1051,
+      "text": "Just look at this and once it broke out like above 25 you can also take the level to 20 or 25 so 20 may be a little bit more false breakouts will come more than your false 8s but let's take it 20 so once it finally came out of this zone over here that is 23, then you would have entered the stock from 601 and would have ridden the journey almost close to a COVID crash can the shats up exit or other, but almost close to like 600 till today that is 2600. This is the idea of ADX and specially in cyclical businesses this will help you a lot."
+    },
+    {
+      "id": "cue-1087",
+      "timestamp": "18:07",
+      "seconds": 1087,
+      "text": "Another example that comes to mind is Gujarat and Buja exports limited. We are tracking the story very very closely. We know what is happening in the business. In cyclical businesses try to use more weekly as well. So where it will give you an idea right? So from here if you just look at this today and where the maize prices are it will give you a very good idea. What is happening that maize prices have risen they are not able to procure inventory and the maize prices are at 21.5 rupees per kilo as of date that is 20 Jan 2020 right."
+    },
+    {
+      "id": "cue-1119",
+      "timestamp": "18:39",
+      "seconds": 1119,
+      "text": "So almost 20 second of a say like the because the results have started becoming badly because of the raise price rise. So almost last 6 months and it is forming new like it is forming lower highs as well. And like volatility stop also stopped you out of the stock from like close to 300 rupees where monthly cut it and would have stopped you out even earlier. So this is the simple idea that in cyclical businesses, be a little more careful because it will be very very volatile and getting your bioscience right is absolutely important. Like over here buying it post third like on 27 July, right?"
+    },
+    {
+      "id": "cue-1157",
+      "timestamp": "19:17",
+      "seconds": 1157,
+      "text": "That is on 79 rupees. So almost you basically have the right until 177-180 then it gave you an exit. Then again another entry and today another exit is over there. Because cyclicality is there, so there will be some entries and exit. But because cyclical stocks, they go to high valuation and low valuation very very quickly. So this is why it happens over there. Let's take another example. So this is a business which is going through headwinds at the moment."
+    },
+    {
+      "id": "cue-1183",
+      "timestamp": "19:43",
+      "seconds": 1183,
+      "text": "So here you will see that your volatility stop will also be hit and similarly your ADX, so currently ADX even though ADX might be like positive over it but just look at the red lines right let's just look at the red The directional index is going towards negative. This is something that you have to realize when directional index is more towards the red lines. And when your volatility stop is also hit, that is the point of time you just don't stay in the stock. So that is something that you have to remind yourself."
+    },
+    {
+      "id": "cue-1216",
+      "timestamp": "20:16",
+      "seconds": 1216,
+      "text": "You can even put it in monthly, which will give you a very good idea because it's a compounder type story so over here your volatility stop is hit at 847 and you've been riding since what 23 rupees no exits in arathi industries since when since 13 November right since 13 November it's been a super trending stop just look at the adx like adx and just look at the volatility Right, just look at the adx and now the adx all over stand has started going down and you will see this right So because adx is a lagging indicator your volatility stop will stop you out in such businesses."
+    },
+    {
+      "id": "cue-1249",
+      "timestamp": "20:49",
+      "seconds": 1249,
+      "text": "We can also because it's a compounder type story, we'll do it 2.5, right? So it will give you an idea. So exit in Aarti was close to 76770. And you can just Look at this that your ADX has also started going down, whereas the red direction of the ADX has all of a sudden started forming higher highs, whereas the green direction is forming basically lower highs. So that will give you an idea where the average direction is headed. And your volatility stop has already given you a sell sign. So this is the usage of ADX. Hopefully you enjoyed it. Hopefully we looked at multiple examples."
+    },
+    {
+      "id": "cue-1283",
+      "timestamp": "21:23",
+      "seconds": 1283,
+      "text": "Do this with at least three, four hundred charts whenever you're sitting for the businesses that you're tracking. And it will give you a very, very good indication. So let's look at another one that is debug nitrite. Right. So debug nitrite also volatility stop hit at almost close to the level of you can just check the levels."
+    },
+    {
+      "id": "cue-1301",
+      "timestamp": "21:41",
+      "seconds": 1301,
+      "text": "So almost close to 20, 20, 1960 and 7 1967 the volatility stop was hit and you can see the like adx has also like been trending down but volatility stop is what we'll use for selling decisions but if we look at adx and if we just look at it adx crossing like 25 so somewhere around here the adx would have been always trending positive but adx along with volatility stop are the best buying times when the adx is going above 25 and the volatility stop also turns green adx above 20 is also very good indicator so you can either use 25 or 20 but 20 may be more than above or below."
+    },
+    {
+      "id": "cue-1342",
+      "timestamp": "22:22",
+      "seconds": 1342,
+      "text": "So because it could also be a Wipsov type meaning above or below. But the idea is if the volatility stop is green so max to max you will sit in consolidation if you are using 20. But you have to combine volatility stock with ADX otherwise it won't be of a use because ADX in itself won't give you any right conclusiveness whether you buy the stock or not. Again looking at another cyclical, here we see the example of HEG. In the example of HEG, you just find that because it's a cyclical stock, let's go to weekly candles. So, there's nothing else to use in a week or a month."
+    },
+    {
+      "id": "cue-1380",
+      "timestamp": "23:00",
+      "seconds": 1380,
+      "text": "So just over here, just check this, right? So actually just check this period, right? Just check this period. Just check this point of time. Both ADX crosses 24-25 over here, just at this exact point, right? ADX crosses 24-25, and your volatility stop also gives you a buying decision. So we can use volatility stop as 2 because it's a deeply cyclical business. Always remember we have to be more careful, right? Suppose if we use it at 2, right? This gives you a buy signal over here that is close to 200 rupees. Then it goes almost to 91.5."
+    },
+    {
+      "id": "cue-1415",
+      "timestamp": "23:35",
+      "seconds": 1415,
+      "text": "This is one of the only points of time where ADX has gone 91.5 times on a chart. So it also signs to some points to some overheat. But basically when it is going there and your volatility stop hasn't been hit, right? You just keep riding the trend. But now over here, your ADX has gone below 20 comprehensively, but your volatility stop will give you a delayed exit and over here, your exit sign comes and exit comes at what price? Exit comes close to 3600 right 36-3700 your exit is made and what was your buying price? Buying price was close to 205 rupees."
+    },
+    {
+      "id": "cue-1452",
+      "timestamp": "24:12",
+      "seconds": 1452,
+      "text": "So whenever you're following such systems remember follow it like practice it part of the portfolio keep it for this and diligently follow it and see whether it works for you or not because these indicators see indicator to Sikhana Hassan hai but us indicator ko jawab aise 500-1000 chart me rekh oge when you combine ADX with volatility stop, it will give you very very good idea then on the good risk reward points on the good selling points and how the things are played like another example is that of IFL finance right."
+    },
+    {
+      "id": "cue-1482",
+      "timestamp": "24:42",
+      "seconds": 1482,
+      "text": "So recent example right so This is a business we have done a lot of discussion on. Weekly chart you can just check. So this is where it crossed and I think price was close to 353. Monthly chart, the entry would have been even earlier. So monthly chart, the entry would have been at, if you look at this, the ADX goes to 24 and monthly chart, your entry comes close to 270 to 290 rupees. I think monthly chart, your entry comes close to 270. I'll just turn my camera off again. So monthly chart, your entry comes over here. That is 275 rupees."
+    },
+    {
+      "id": "cue-1518",
+      "timestamp": "25:18",
+      "seconds": 1518,
+      "text": "Another example that we can take is that of Equitas small finance bank right so just going to Equitas small finance bank and just looking at it again alright so over here as well so because this business doesn't have a lot of history of listing so let's go into weekly and you'll just find that now only now your ADX has crossed 20 comprehensively and 20 crossing close to 56 rupees. So this is the buy sign according to ADX whereas your volatility stop has started trending upwards. So both signs are over here and again this could be a very very interesting trend."
+    },
+    {
+      "id": "cue-1552",
+      "timestamp": "25:52",
+      "seconds": 1552,
+      "text": "Again another one, Surya Roshni just looking at this. Surya Roshni as well. So currently still the ADX is below 20 so there is still no buy sign but because directional can or like directional DX is going positive so if the ADX goes above 20 then it could become very very interesting because your volatility stop has started trending positively if you just check this. So again there is no So if you combine both the indicators, so currently your adx is not telling you to buy it because it hasn't crossed 20. So this spec your indicator and respect your systems."
+    },
+    {
+      "id": "cue-1586",
+      "timestamp": "26:26",
+      "seconds": 1586,
+      "text": "If you're using any system like comprehensively, another one we can check because we are looking at a lot of examples is that let's look at a business by the name of let's say let's look at a business by the name of Deepak fertilizers right going to Deepak fertilizers cyclicality cyclical business just check right over here like your like your volatility stop turns to green right because weekly chart we can also go to like weekly we can also go to monthly to get a better idea so well because it's the cyclical business preferably I'll use weekly because these cycles they last anywhere between 6 to 9 months and then you would like stop out."
+    },
+    {
+      "id": "cue-1628",
+      "timestamp": "27:08",
+      "seconds": 1628,
+      "text": "So over here it became a buy, right? That is when the ADX crossed 20, so that is somewhere close to 220 rupees and it kept trending, it is still trending, but your volatility stop is stopping you out from the business, right? So from a buyer price of almost 220, now it is stopping you at 711 rupees. So again, an example where you can combine both volatility stop with your ADX, right? This is the idea. And for compounded business, you can use volatility stop as 2.5 and for cyclical businesses volatility stop at 2 will make you more disciplined with your selling decisions."
+    },
+    {
+      "id": "cue-1663",
+      "timestamp": "27:43",
+      "seconds": 1663,
+      "text": "It won't basically make you sit in the stock for a period of time. Some people who don't like periods of consolidation. So whenever ADX goes below 20 and remains there for some period of time and it becomes stagnant. So basically your stock will also be stagnant and your volatility stock will also be stagnant. So it could be that they want to make their money work for themselves. So it's a sign that maybe if it doesn't fit your framework, so you sell at that point of time. So this is the importance of ADX and combining it with volatility stop. Thank you so much for joining it."
+    },
+    {
+      "id": "cue-1695",
+      "timestamp": "28:15",
+      "seconds": 1695,
+      "text": "Do let me know in the comment section or discussion forum. What are your learnings from this class? Do list out your top 7 learnings from this class. And also try to do this for a lot of businesses. Ramakrishna forging's pekar lo. Then also use this indicator because Ramakrishna Forging says cyclical do it on a weekly chart. Then you can do this on a Vinnitya Organics. You can do this on a lot of slabs. You can do this on a like sun pharma pekar ke chek karo. Then you can do this on a like a lot of businesses. So lara pe try karo. The where the fraud came out fundamentally."
+    },
+    {
+      "id": "cue-1730",
+      "timestamp": "28:50",
+      "seconds": 1730,
+      "text": "Kyuki fundamentally main apo padaya hai yeh. So these are some of the examples that you can do. Then you can also go to the entire Gamma type business. You can do it for Rainbow Hospital because Rainbow is a new entry. So, you can do it on Narayana or on the Ale. So Narayana also a classic sign where it broke out of consolidation, ADX went above like your 2020 and ever since then it has been trending upwards, right?"
+    },
+    {
+      "id": "cue-1752",
+      "timestamp": "29:12",
+      "seconds": 1752,
+      "text": "So over here ADX went above 2022, your volatility stop became positive, 433 buy and still you are riding it and your adx on a monthly basis at 60 61 right so still you're riding the trend there is no nothing wrong right so it is still forming higher highs and currently some consolidation so consolidation may you will find that your ADX line also flattens out, right? And whereas your volatility stop is also flattening, it is not trending. So now again, some trend has started again. So simply do this on a lot of businesses. It will help you a lot."
+    },
+    {
+      "id": "cue-1782",
+      "timestamp": "29:42",
+      "seconds": 1782,
+      "text": "So these are the trending indicators that we are learning. Later, we'll also learn mean rewarding indicators. But these indicators, this adx combined with volatility stop and adx goes about 20 or 25 it becomes a very good risk reward point to buy the stock at that point of time. So this is one of the criteria for buying a stock mixing it with volatility stop. Hopefully you learned a lot in this class you can use 2.5 as volatility stock over here. Hopefully you learnt a lot in this class and do let me know your top 7 learnings in the comment section below. Thank you so much for joining us."
+    },
+    {
+      "id": "cue-1813",
+      "timestamp": "30:13",
+      "seconds": 1813,
+      "text": "We promise to keep bringing you more and more technical analysis class for long term investing purposes. Thank you so much hope to see in the next session of SOIC. Jai Hind."
+    }
+  ]
+}

@@ -1,0 +1,454 @@
+﻿Learn Stage Analysis to Avoid Falling Knives
+Level 5- How to Screen & Filter Epic Stocks
+============================================
+
+[00:11]
+Hi investors, welcome to SOIC. So welcome to each and every one of you to the
+session on how to find Epic stock ideas, the SOIC way. For those who will be
+watching the recording as well, keep participating in the comments. For those
+who are attending live, keep participating in the comments. So in next two to
+three hours, we'll start from creating a watch list from scratch, and we'll end
+up creating the watch list. And this will just be a rough idea. And we'll use
+multiple tools. I'll be using market Smith. I'll be using screener. I'll be
+using trend line. I'll be using stock edge, right?
+
+[00:41]
+And also we are working on our own proprietary tool as well. So fully next two,
+three months, may that will also be out because development takes a lot of time.
+And over there as well, you'll be able to create your independent watch list
+like just in just by one click of a button. So let's start at the standard
+disclaimer. Nothing in this presentation is a bios and recommendation.
+Basically, we are an education company and our simple idea is to impart
+education and to make you an independent investor because the more you learn,
+the better you'll be able to earn in the future.
+
+[01:11]
+So idea is to make you learn all these concepts. So nothing is a buy or sell
+recommendation. So we won't be talking about any like target prices or any of
+those stuff because we don't give any buy sell recommendations. So with that out
+of the way, let's start. And I'll just simply start the framework and we'll go
+through multiple steps as well. So what's the simple framework? Is that why
+stock filtration is really, really important? The first thing is, you need to
+have a framework in place. So I was reading this book, what I learned in
+investing from Darwin by Polak Prasad.
+
+[01:45]
+So in that book, he again keeps stressing upon his framework, right? That is
+framework is to basically buy good companies, good management and be extremely
+lazy. So they have a defined framework. Yeah, we will be buying good companies
+management should be good, but we will be very, very lazy. So if that is your
+framework, then you will filter stocks accordingly because you are looking for
+passive, you're looking to partner with good businesses and you want to sit on
+them for 10, 15, 20 years, right?
+
+[02:13]
+You'll see in their example as when, when Thaero chaos management changed, they
+also ended up selling the stock because the promoter wasn't there anymore. So
+that's a simple framework because once you have the framework in place, then you
+will be able to filter stocks. So my own framework or the framework that we
+learn because As retail investors, we'll always get opportunities, different
+points of time.
+
+[02:33]
+So our framework is built on both technicals and fundamentals and we'll be
+combining the both and first I'll be just taking you through technicals and then
+also fundamentals, combining both the frameworks, what is possible and what can
+you achieve, right? So that is a simple idea. So first process, again framework
+is in place, then you filter stocks, then you get an idea which stock to study.
+Framework is in place, then finally checklist part and then you do the stock
+picking like we have learned in the ranking sheet of SOIC course. So then
+finally comes to stock picking.
+
+[03:05]
+But today, today's session, we'll be focusing both on this and this. So we'll be
+talking about framework and we'll be also talking about stock filtration and
+which stock to study. So that is the idea and that is what we'll do from the
+whole session framework or filtration. So that all of us have a better
+understanding of the same. But again, you'll keep seeing throughout investing
+that there are multiple approaches. Some people will have a techno point of
+view. Some people will be purely fundamental. Some people will be purely
+technicals.
+
+[03:33]
+Some will be looking at growth at reasonable prices type stocks. Some will be
+looking at deep value stocks or variant perception stocks. Some will be looking
+at momentum investing view. So how to combine all these approaches and come up
+with a list of stocks or scans of stocks which will help us to basically so at
+the end of the day we have probability-based investors. So how to get closer to
+our goal of creating a watchlist and filtering stocks basis on multiple
+approaches to investing. So actually I'll just start with this example so that
+it will become very very clear to us.
+
+[04:05]
+Is that technicals me ka dekhna hai and then fundamentals me ka dekhna hai. So
+first I'll just clear the framework in next 15 to 20 minutes so that we get a
+rough idea. Right, so I'll just do a simple quiz with you. That is the price of
+a stock is rising and the volumes are going up. What does this mean? Is it
+bullish for the stock or is it bearish for the stock? Just in the comments. Is
+it bullish for the stock or bearish for the stock?
+
+[04:30]
+Everyone just participate if the price is going up but the volumes are also
+increasing it's a bullish pattern right now the question arises if the price is
+falling and the volumes are increasing is it bullish for the stock or bearish
+for the stock is it bullish or bearish for the stock?
+
+[04:48]
+Someone is basically dumping right that that is what it means right volumes
+means the number of stock that is traded basically like someone ends up selling
+a lot of stock at a price which falls from 100 to 95 to 90 to 85 means the price
+is going down and the volume is going up, basically someone wants to get out of
+the stock, this is what it means that someone has to get out of the stock,
+whether it is at 100 or at the same price, or at the same price so again the
+idea is that we have these multiple frameworks, right?
+
+[05:25]
+So this is again taken from how to make money in stocks from million O'Neill.
+And this is a very, very important slide for those who are new to technicals as
+well, memorize this slide because this will give you a very good idea. So
+basically, the idea is, is that these two scenarios are very, very important
+that the scenario one and scenario three. And because scenario one is typically
+known as the markup phase where the stock price will be going up on high
+volumes. So there will be some fundamental change that will be happening in the
+company when there's a downtrend, right?
+
+[05:56]
+When the stock is in extreme downtrend and the volumes keep increasing. So
+again, there is some change that is happening in the fundamentals of the company
+which we as investors should look up and notice, see what is happening within
+the business. So this is a screen of price and volume and this will help you a
+lot and actually what basic screen but this basic screen only will help you to
+identify a lot of things. So another question to you, this is also very very
+important, is that stock has gone up, but now it starts consolidating sideways
+on very very low volumes. So listen to the question.
+
+[06:34]
+Basically analogy misochiai that the stock has gone up from 50 to 80 rupees. But
+now from 80 to 78 rupees, it starts consolidating in a narrow bank. What is the
+meaning for this? And why is it happening? What is the psychology behind it? Can
+you guess what is the psychology behind it? And is it a strong chart pattern or
+is it a weak one? Three questions I asked the stock went from 50 to 80, then it
+starts consolidating between 78 to 80. Is it strong? Is it weak or is it good or
+bad for the stock? And why so or why not? And what is this mean psychologically?
+
+[07:15]
+I'm opening the comments, just simply think about it. Now I've opened it.
+Volumes have dried up at that point of time. Psychology reason, great. People
+are insured, strong chart bullish, it means liquidity is being cornered,
+weakening trend has stopped maybe appearing overvalued, consolidation on profit
+booking, resting a while after a run. Strong buyer is still waiting while
+sellers are not available. Interesting one. What it generally means if the
+business is selected well, So if a markup phase happens like this and then it
+goes into some consolidation on very, very low volumes.
+
+[07:57]
+What this typically means is that the selling force is missing. Is that even the
+shareholders who are holding the stock, they don't want to sell? So corrections
+happen or pullbacks happen when someone wants to book profits. But if it goes in
+a sideways movement, what it means is that the selling force is missing. And the
+buyers have taken up the counter and this is also known as the tightening
+pattern. This is from the how to make money in stock books only. So basically
+tightening pattern happens when stock after the up move starts like going into a
+sideless movement with very low volumes.
+
+[08:34]
+Generally, it means if the business is selected well, generally it means that
+the sellers don't want to book profits right now. Right. And if the sellers
+don't want to book profits, what is, what are like, what is the weight that
+people are waiting for is again buying force coming and as again the
+fundamentals keep improving, good results come, the stock keeps breaking out of
+a further basis.
+
+[08:54]
+So it's actually a very bullish sign if the stock has consolidated on very low
+volumes after an up move for two to three months and this generally so three to
+five weeks are the way, but over a month, we consolidation on very low volumes.
+Generally, it's a bullish sign. So you'll see, you'll keep seeing, I'll show you
+to multiple examples, is that stocks move up, Then they go in a sideways
+consolidation and then they further break out from there, then sideways, then
+further break out.
+
+[09:21]
+Because again, one way ride is something that is impossible, won't ever, like,
+can happen, but it has to be extremely under discovered in that scenario. But
+this is generally the meaning of that. Is the psychological reasons behind it
+clear? Just in the comments, psychology clear. You would have observed this as
+well. You would have observed this as well. Right. Great. So now going forward
+and first I'll take you to the technical framework then fundamentals framework
+then combining the two and creating our own screens and it will be a like
+interesting exercise to do.
+
+[09:55]
+So simply technical frameworks may have a very stage analysis discussion. So for
+those who have been attending all sessions, they will get an idea. For those who
+are new to the stage analysis, this will be a good exercise for you. So
+basically, stage analysis, something is something, it looks like this. So I'll
+just actually first, basically, I'll do this thing that I'll take you to this
+chart and also draw it on white paper. So this is our stage analysis looks like.
+
+[10:27]
+At first, it will be ignored, right, the area will be ignored, right, so coffee
+ignored area, coffee time say ignored, and there will be some or the other
+changes that will be happening in the companies. So let me give you an example.
+Suppose 2018 banks and finance stocks were an ignored area for two, three years.
+And then it becomes a value stock. Then what ends up happening is that this is
+also known as a cricket pitch, a flat stock moving in a consolidated pattern.
+
+[11:04]
+Then the stage 2 surprise comes is that the company results better than expected
+and what ends up happening is that analysts have low B report. So there are
+estimates from analysts and if an analyst estimates 100 crore of profit after
+tax, but the company reports 120 crores, then there's a positive surprise. And
+then industry goes into tailwinds, right? So headwinds and tailwinds are
+temporary phenomena. And the industry goes into a tailwind.
+
+[11:33]
+Then positive surprise models come, then earnings estimates are revised,
+basically revised up, EPS momentum comes, then it ends up becoming a growth
+stock. Then in stage 3, again people are assessing over it. So stage 3 turning
+into a stage 4 is again something that can be said in hindsight. But again,
+there are ways to identify these things and to make exits as well. But because
+I'm filtration, I'll focus on filtration. So then stage four, there's a loss of
+EPS momentum, negative surprise models. And again, the companies keep
+disappointing.
+
+[12:05]
+They are not able to meet their own guidance, and estimates are revised down.
+And finally, it becomes a value stock. There's no seller wants to sell and no
+buyer wants to buy again, a sideways consolidation after falling a lot. So, if
+you take an example, so let me just ask you if you're tracking these businesses.
+So, first let's talk about land pharma. So, is land pharma in stage one, stage
+two, stage three or stage four? Just I'm opening the comments. Like last three,
+four months, stage one, stage two, stage three or stage four.
+
+[12:34]
+Just I'm opening the comments like last three, four months, say stage one, stage
+two, stage three or stage four Mita. Can you just give an example last six,
+seven months, say stage one, stage two, stage three, stage four. Just think
+about it carefully. Price has fallen from 3, 700 to 3, 500 to 970 rupees. They
+lost the stage themselves. So those who are watching the recording as well keep
+participating after looking at the charts. So I'll also show you the chart so it
+becomes very clear to us so again it's in stage four.
+
+[13:06]
+I'll make you participate so just in your second I'll just open trading view so
+that it's better visible to us just a second. So trading you. All right. Trading
+you. Right. So I'll at least stage analysis filtering stocks. It ends up
+becoming like much easier as compared to other things. So another question that
+arises, so I'll just share the screens with you. All right, over here. We share
+here and I'll just open the 40 weekly exponential moving average and 30 may be
+used for certain whatever basically works.
+
+[13:53]
+Over here. So again, a question to you. Is this stuck in stage one, stage two,
+stage three, or stage four? Just participate. Well, if you participate, you'll
+get better. Stage one, stage two, stage three, or stage four? Everyone in the
+comments, do a new two stage analysis well. Just participate. Stage 1, Stage 2,
+Stage 3, Stage 4. Can you observe the volumes? Can you see the volumes below?
+How much has the volume been stocked up? Can you observe the volumes? Is it
+higher than at least last like first-gen 2022 say? Screen is visible right?
+
+[14:39]
+Someone saying screen is not visible. Yes, this is your weekly chart. So can you
+see the volumes? Can you see the uptrend? This will start over. So it's a stage
+two, right? So it's a stage two. I'm stage two. They can get the markup. So idea
+of teaching this is to identify these stocks in screeners using stage one, stage
+two, stage three, basically stage one and stage two we'll identify. Stage four
+is something that we'll steer clear of, but value screens can the stage four go
+be taken. So let me open further this way. I've been a watch this when I went up
+here. So I'll just keep asking you.
+
+[15:18]
+So let me just open this one, right? And again, actually, because it's a recent
+IPO recently listed, and also there's a low float stock, but generally looking
+at the chart ignoring the volumes for a while what do you think is it a stage
+one stage two stage three or stage four chart this look at the chart is it a
+stage one stage two stage three or stage four everyone participate Just focus on
+this thing and take your questions towards the volume because it's a low float
+stop. It's like it's very low, low volumes. Right.
+
+[15:56]
+So again, broadly, if I see, if I, if you look at this, so again, it's a stage
+two stock. So broadly, if you look at this, it's again a stage two stock. So
+that is that. Now let me show you another example. Actually, kafizari stocks, so
+stage one, stage two, stage three, stage four, stage two, but still we'll look
+at some of the examples so that we are able to identify because markets have
+risen in the last two, three months. But yeah, so let me take some examples. So
+hopefully, let me just open this and let me just put 30 weekly EMA and all
+right.
+
+[16:42]
+So simple question. Is this a stage one stage two stage three stage four chart?
+I'll just keep asking you questions. So, here, what stage is in the start? Here,
+what stage is in the start? And here, what stage is in the start? Can you just
+simply observe? So, first, I'll ask you first, here, what stage is in the start?
+And here, what is the signifying? Right simply just think about it I'll just
+open the comments and also will ask you a question later. Stage 1, what do you
+think is stage 2 and stage 1?
+
+[17:27]
+First volumen, in first box, not the second one. Such high volumes, can you
+think it can be created by retail investors in a 3, 4, 000 crore market cap
+company or 1, 800 crore market cap company? The answer is no, it's institutional
+money. Now, second question is, so we have weekly charts, stage analysis, let's
+look. Second question is, what is this is this box? What is this box? Is this
+stage one, stage two, stage three or stage four? It's a phase of markdown,
+right? It's a phase of markdown, basically distribution.
+
+[18:01]
+Blue line is nothing but 30 weekly exponential moving average why not in stage
+one good question see the price is still below the exponential moving average
+right just skype falling mejh mein 1 2 3 kilo but again it's still below the 30
+weekly exponential moving average and also just to make you understand very very
+well there is a lot of overhead supply in this chart because I've studied the
+fundamentals of the company. So fundamentally we thought of weak like overhead
+supply come up get some people would have bought the stock here. Some people
+would have bought the stock here.
+
+[18:42]
+Some people would have bought the stock here. Some people would have bought the
+stock here. So as and when it rises, they'll be selling volumes to accompany the
+rise, right? As and when it increased, then again, people started dumping the
+stock, right? You can see it increased and people started selling increased and
+people started selling, right? So it means that it is an overhead supply. Means
+that the first thing they bought, which is a poor forced long-term investor, is
+selling the stock at this time. Right? So that is what it simply means.
+
+[19:14]
+So again, here is the COVID fall, but if you ignore this thing, so this was
+entirely stage one, right? This phase was known as stage one. And if you see the
+volumes, right, the moment volumes come and the stage two markup happens, it
+goes above the 30 weekly exponential moving average, then It is known as a stage
+to mark up to here. I think this stock became a huge winner and people started
+calling it consistent compounded. So just in the comments, how many of you think
+packaging films are consistent compounded businesses? Just in the comments, It's
+a deeply cyclical business. Right.
+
+[19:47]
+So deeply cyclical business management has been good. They've given a lot of
+share and they've done a lot of share by bags, given a lot of dividends, right?
+But it's a deeply cyclical business. And now we see cycle. Two, three, so it's
+going to be as for their con concepts. So that is a simple example. That is
+again a simple example. So now I'll just simply ask you one last question before
+I go forward with the analysis. Let me just open up the thing and let me just
+ask you this. So another question.
+
+[20:23]
+So another question that I'm asking is that, again, looking at this chart, just
+simply observe this. So again, stage three top, stage four drawdown and where
+are we right now? If you look at the volumes as well which is accompanying it,
+can you just simply observe and can you just think what are the rest? Can you
+just observe the volumes as well? Can you just observe and just let me know in
+the comments. Again, this is something that basically is that stage 4 ke baad.
+
+[21:04]
+So because again, it's a low float stock jaha betna zyada basically shares din
+ka trade n yote like a market cap is 6, 7, 000 crores. So barely 20 10 20 crores
+ka beech mein trading aur rata din mein. So basically any up mover volumes which
+come, so it means that the stock can really start its up move. So again you keep
+tracking this one and it's an interesting chart pattern definitely but it can be
+that it doesn't transition in stage two. So just keep observing this one and
+have this again in your like a watchlist type key. I mean, she's over observe
+cut it.
+
+[21:38]
+But again, you keep observing these things. So it will give you a much better
+idea because the idea is to if I show you like live examples, then you will be
+able to relate to it much better as compared to showing you historical examples.
+Now I will simply come back to the presentation and I'll actually, we'll find
+ways through which we can observe businesses which are in stage two and this is
+what we'll do. So again I've shared the presentation so fully it will be visible
+to all of you. So this is what Stan Winston in his book, Profiting from Bull and
+Bear Markets says, it's a must read book.
+
+[22:15]
+I will highly suggest that all of you should read it is that there is a basing
+stage that stock forms a long horizontal base horizontal base money as a
+sideways and the base is simply a period where stock moves mostly sideways
+instead of trending higher or lower base forms after a decline in the stock
+price and the longer the horizontal base the better.
+
+[22:34]
+A long base will establish a more significant support level and the ownership of
+the stock will transfer from weak hands to strong hands because what ends up
+happening is that businesses are improving, businesses are working on new
+products, new kpex, new division lines and it takes years for it to reflect in
+numbers. Those who are running businesses, they will actually know that you are
+going to do it after 2-3 years and your broad direction and plan reflect. So at
+that point of time, if the base is forming, we keep observing.
+
+[23:04]
+And as a value investor as well, you can keep observing businesses in base
+formations. Like in stage 4, you shouldn't do it according to me because it
+happens that you will buy it and then it falls by 10-20% Then the price action
+in the stock usually oscillates above and below the 30 weekly moving average
+while forming a horizontal base. So your 30 weekly moving average, it is nothing
+but because we are doing this on weekly charts. So one candle represents, the
+whole trading action of one week. This week, this much stock was closed. So that
+is represented by one week of candy.
+
+[23:38]
+It is a week and that is represented by one week of candy. And the last 30 weeks
+of price average forms the 30 weekly moving average. So that is what happens. So
+fundamentally companies are doing hard work and a lot of hard work remains
+hidden during this time. Valuations become cheap in this phase. So this is
+typically known as stage one. Now, stage two phase comes. So this is what stage
+two phase will look like. So you will see this is a basing area form and then
+the volumes will increase.
+
+[24:08]
+So, at the bottom, you will see that the volumes have started going up and then
+the stage 2 phase comes and this is when aggressive accumulation starts.
+Institutions start entering the stock, typically high price volume action
+coupled with breaking out strongly from the base. And for investors, best time
+to buy when stage two starts or a pullback for traders, they can buy in
+continuation. So, yeah, rules in Kignore because of them because we also anchor
+to valuations. So companies report earnings week, catalyst start playing out
+trajectory of quarter on quarter growth also starts.
+
+[24:37]
+So fundamentally these things are happening within the business. So a simple
+question for me to ask you is that, agar ausha martin ka example ethein, so is
+that in stage one, stage two, stage three, stage four? Which stage is it in?
+It's been in stage two for last 2 to 2 and a half years now, right? So again
+that is the another example of advancing stage. This stage 3 comes out,
+consolidation or topping out, So basically what will happen is that after 4-5
+basis, there will be a little risk. After breaking out of 4-5 basis, there is a
+consolidation phase.
+
+[25:14]
+If there is still juice in the company, evaluations are reasonable and companies
+are doing well, it will again basically go into stage two. But this is a period
+of time when people will be really assessing whether this will go from stage
+three to stage four or not. And this is exactly what happened in Laura's labs at
+a price of 600 to 620 at 520 stage four was confirmed in that business. And then
+again, what happens over here, so basically it will look like this and it will
+keep going up then like this and then finally stage 4 starts in.
+
+[25:44]
+So this point of time again keeps on saying, so book may be bola ki jo traders
+are stage three pe bhej sakte for investors half they can basically sell on
+stage three and fully on stage four but again it depends upon your own framework
+so Sometimes if the valuations are cheap and there's still juice in the
+business, then again it can consolidate and goes into stage 2.
+
+[26:07]
+But ideal time to sell for an investor would be when the first sign of stage 4
+breakdown happens, is that when the stock goes below, it's 30 weekly moving
+average and that is what we've seen so I'll show you one more last example
+before we come to screening these companies and just last example so I'll show
+you exactly so again if you look at this chart is it very visible that how the
+stage for formation set in?
+
+[26:44]
+So Again, I don't know if there's any fundamental change or not, but again,
+still, it's possible that raw material prices are getting cheaper, but again,
+I'm not dragging it very, very closely at the moment. But that is what again
+happened. So this is a simple example. Now finally coming to One of the things
+which will help us to identify companies basically using relative strength and
+then we'll do stage analysis and then we'll keep filtering them. See again, the
+idea is that we should have a framework for our own. And what is the framework?
+
+[27:13]
+We are learning about technical framework first, then we'll come to fundamental
+framework, how we can use both the worlds to filter.

@@ -1,0 +1,456 @@
+{
+  "chk": [
+    {
+      "lectureId": "CHK_Lec01",
+      "lectureTitle": "Class 1 Theme Part 1",
+      "duration": "1:09:24",
+      "totalCues": 130,
+      "jsonUrl": "/data/transcripts/chk/CHK_Lec01.json",
+      "pageUrl": "/transcripts/chk/CHK_Lec01"
+    },
+    {
+      "lectureId": "CHK_Lec02",
+      "lectureTitle": "Class 2 Theme Part 2",
+      "duration": "1:23:36",
+      "totalCues": 150,
+      "jsonUrl": "/data/transcripts/chk/CHK_Lec02.json",
+      "pageUrl": "/transcripts/chk/CHK_Lec02"
+    },
+    {
+      "lectureId": "CHK_Lec03",
+      "lectureTitle": "Class 3 Theme Part 3",
+      "duration": "1:17:08",
+      "totalCues": 140,
+      "jsonUrl": "/data/transcripts/chk/CHK_Lec03.json",
+      "pageUrl": "/transcripts/chk/CHK_Lec03"
+    },
+    {
+      "lectureId": "CHK_Lec04",
+      "lectureTitle": "Class 4 Spotting Growth Businesses Part 1",
+      "duration": "1:25:24",
+      "totalCues": 172,
+      "jsonUrl": "/data/transcripts/chk/CHK_Lec04.json",
+      "pageUrl": "/transcripts/chk/CHK_Lec04"
+    },
+    {
+      "lectureId": "CHK_Lec05",
+      "lectureTitle": "Class 5 Spotting Growth Businesses Part 2",
+      "duration": "1:24:22",
+      "totalCues": 162,
+      "jsonUrl": "/data/transcripts/chk/CHK_Lec05.json",
+      "pageUrl": "/transcripts/chk/CHK_Lec05"
+    },
+    {
+      "lectureId": "CHK_Lec06",
+      "lectureTitle": "Class 6 Bonus: Spotting \"J Curves\"",
+      "duration": "1:23:04",
+      "totalCues": 210,
+      "jsonUrl": "/data/transcripts/chk/CHK_Lec06.json",
+      "pageUrl": "/transcripts/chk/CHK_Lec06"
+    },
+    {
+      "lectureId": "CHK_Lec07",
+      "lectureTitle": "Class 7 Screening Non-Linear Businesses",
+      "duration": "1:38:43",
+      "totalCues": 241,
+      "jsonUrl": "/data/transcripts/chk/CHK_Lec07.json",
+      "pageUrl": "/transcripts/chk/CHK_Lec07"
+    },
+    {
+      "lectureId": "CHK_Lec08",
+      "lectureTitle": "Class 8 Read Management Like A Fund Manager",
+      "duration": "1:37:43",
+      "totalCues": 238,
+      "jsonUrl": "/data/transcripts/chk/CHK_Lec08.json",
+      "pageUrl": "/transcripts/chk/CHK_Lec08"
+    },
+    {
+      "lectureId": "CHK_Lec09",
+      "lectureTitle": "Class 9 Part 1 Valuations",
+      "duration": "1:01:16",
+      "totalCues": 119,
+      "jsonUrl": "/data/transcripts/chk/CHK_Lec09.json",
+      "pageUrl": "/transcripts/chk/CHK_Lec09"
+    },
+    {
+      "lectureId": "CHK_Lec10",
+      "lectureTitle": "Class 10 Part 2 Valuation",
+      "duration": "1:14:36",
+      "totalCues": 136,
+      "jsonUrl": "/data/transcripts/chk/CHK_Lec10.json",
+      "pageUrl": "/transcripts/chk/CHK_Lec10"
+    },
+    {
+      "lectureId": "CHK_Lec11",
+      "lectureTitle": "Class 11 Part 3 Valuation",
+      "duration": "1:04:07",
+      "totalCues": 117,
+      "jsonUrl": "/data/transcripts/chk/CHK_Lec11.json",
+      "pageUrl": "/transcripts/chk/CHK_Lec11"
+    },
+    {
+      "lectureId": "CHK_Lec12",
+      "lectureTitle": "Class 12 Part 1 Financial Modelling",
+      "duration": "1:08:27",
+      "totalCues": 137,
+      "jsonUrl": "/data/transcripts/chk/CHK_Lec12.json",
+      "pageUrl": "/transcripts/chk/CHK_Lec12"
+    },
+    {
+      "lectureId": "CHK_Lec13",
+      "lectureTitle": "Class 13 Part 2 Financial Modelling",
+      "duration": "1:10:48",
+      "totalCues": 127,
+      "jsonUrl": "/data/transcripts/chk/CHK_Lec13.json",
+      "pageUrl": "/transcripts/chk/CHK_Lec13"
+    }
+  ],
+  "cc": [
+    {
+      "lectureId": "CC_Lec01",
+      "lectureTitle": "Class 3 | Finding Multibaggers! Fundamental Analysis",
+      "duration": "3:28:46",
+      "totalCues": 277,
+      "jsonUrl": "/data/transcripts/cc/CC_Lec01.json",
+      "pageUrl": "/transcripts/cc/CC_Lec01"
+    },
+    {
+      "lectureId": "CC_Lec02",
+      "lectureTitle": "Class 4 | Tools To Find Multibaggers",
+      "duration": "3:25:49",
+      "totalCues": 295,
+      "jsonUrl": "/data/transcripts/cc/CC_Lec02.json",
+      "pageUrl": "/transcripts/cc/CC_Lec02"
+    },
+    {
+      "lectureId": "CC_Lec03",
+      "lectureTitle": "Class 5 | SOIC Exit Strategies",
+      "duration": "3:50:47",
+      "totalCues": 311,
+      "jsonUrl": "/data/transcripts/cc/CC_Lec03.json",
+      "pageUrl": "/transcripts/cc/CC_Lec03"
+    },
+    {
+      "lectureId": "CC_Lec04",
+      "lectureTitle": "Class 6 | Joining the Financial Statements",
+      "duration": "2:10:31",
+      "totalCues": 216,
+      "jsonUrl": "/data/transcripts/cc/CC_Lec04.json",
+      "pageUrl": "/transcripts/cc/CC_Lec04"
+    },
+    {
+      "lectureId": "CC_Lec05",
+      "lectureTitle": "Class 7 | SOIC Method Explained : Valuation Part 1",
+      "duration": "3:11:48",
+      "totalCues": 272,
+      "jsonUrl": "/data/transcripts/cc/CC_Lec05.json",
+      "pageUrl": "/transcripts/cc/CC_Lec05"
+    },
+    {
+      "lectureId": "CC_Lec06",
+      "lectureTitle": "Class 8 | SOIC Method Explained | Valuation Part 2",
+      "duration": "3:02:01",
+      "totalCues": 256,
+      "jsonUrl": "/data/transcripts/cc/CC_Lec06.json",
+      "pageUrl": "/transcripts/cc/CC_Lec06"
+    },
+    {
+      "lectureId": "CC_Lec07",
+      "lectureTitle": "Class 9 | Valuations Decoded (Valuations Part 3)",
+      "duration": "3:32:05",
+      "totalCues": 312,
+      "jsonUrl": "/data/transcripts/cc/CC_Lec07.json",
+      "pageUrl": "/transcripts/cc/CC_Lec07"
+    }
+  ],
+  "fa": [
+    {
+      "lectureId": "FA_Lec01",
+      "lectureTitle": "Class 1 Fundamental Analysis",
+      "duration": "1:51:31",
+      "totalCues": 212,
+      "jsonUrl": "/data/transcripts/fa/FA_Lec01.json",
+      "pageUrl": "/transcripts/fa/FA_Lec01"
+    },
+    {
+      "lectureId": "FA_Lec02",
+      "lectureTitle": "Class 2 Financial Statements",
+      "duration": "2:47:22",
+      "totalCues": 257,
+      "jsonUrl": "/data/transcripts/fa/FA_Lec02.json",
+      "pageUrl": "/transcripts/fa/FA_Lec02"
+    },
+    {
+      "lectureId": "FA_Lec03",
+      "lectureTitle": "Class 3 Cash Flow Statement",
+      "duration": "2:10:31",
+      "totalCues": 216,
+      "jsonUrl": "/data/transcripts/fa/FA_Lec03.json",
+      "pageUrl": "/transcripts/fa/FA_Lec03"
+    },
+    {
+      "lectureId": "FA_Lec04",
+      "lectureTitle": "Class 4 How to Filter Epic Stocks",
+      "duration": "2:10:24",
+      "totalCues": 226,
+      "jsonUrl": "/data/transcripts/fa/FA_Lec04.json",
+      "pageUrl": "/transcripts/fa/FA_Lec04"
+    },
+    {
+      "lectureId": "FA_Lec05",
+      "lectureTitle": "Class 5 Research a Stock from Scratch",
+      "duration": "3:21:58",
+      "totalCues": 294,
+      "jsonUrl": "/data/transcripts/fa/FA_Lec05.json",
+      "pageUrl": "/transcripts/fa/FA_Lec05"
+    },
+    {
+      "lectureId": "FA_Lec06",
+      "lectureTitle": "Q&A Session",
+      "duration": "1:57:10",
+      "totalCues": 184,
+      "jsonUrl": "/data/transcripts/fa/FA_Lec06.json",
+      "pageUrl": "/transcripts/fa/FA_Lec06"
+    }
+  ],
+  "vp": [
+    {
+      "lectureId": "VP_Lec02",
+      "lectureTitle": "Why Valuation Matters + Odd Meter!",
+      "duration": "2:02:49",
+      "totalCues": 201,
+      "jsonUrl": "/data/transcripts/vp/VP_Lec02.json",
+      "pageUrl": "/transcripts/vp/VP_Lec02"
+    },
+    {
+      "lectureId": "VP_Lec03",
+      "lectureTitle": "Art of Business Valuation-Different Methods",
+      "duration": "2:17:08",
+      "totalCues": 240,
+      "jsonUrl": "/data/transcripts/vp/VP_Lec03.json",
+      "pageUrl": "/transcripts/vp/VP_Lec03"
+    },
+    {
+      "lectureId": "VP_Lec04",
+      "lectureTitle": "How Buffett Actually Invests? Valuation Methods",
+      "duration": "2:30:01",
+      "totalCues": 258,
+      "jsonUrl": "/data/transcripts/vp/VP_Lec04.json",
+      "pageUrl": "/transcripts/vp/VP_Lec04"
+    },
+    {
+      "lectureId": "VP_Lec05",
+      "lectureTitle": "Portfolio Allocation Approach",
+      "duration": "2:09:25",
+      "totalCues": 281,
+      "jsonUrl": "/data/transcripts/vp/VP_Lec05.json",
+      "pageUrl": "/transcripts/vp/VP_Lec05"
+    },
+    {
+      "lectureId": "VP_Lec06",
+      "lectureTitle": "Part 1 Valuation Across Industries",
+      "duration": "2:31:21",
+      "totalCues": 233,
+      "jsonUrl": "/data/transcripts/vp/VP_Lec06.json",
+      "pageUrl": "/transcripts/vp/VP_Lec06"
+    },
+    {
+      "lectureId": "VP_Lec07",
+      "lectureTitle": "Part 2 Finding Intrinsic Value Across Sectors",
+      "duration": "2:08:30",
+      "totalCues": 203,
+      "jsonUrl": "/data/transcripts/vp/VP_Lec07.json",
+      "pageUrl": "/transcripts/vp/VP_Lec07"
+    },
+    {
+      "lectureId": "VP_Lec08",
+      "lectureTitle": "Part 1 Financial Modelling",
+      "duration": "1:16:01",
+      "totalCues": 123,
+      "jsonUrl": "/data/transcripts/vp/VP_Lec08.json",
+      "pageUrl": "/transcripts/vp/VP_Lec08"
+    },
+    {
+      "lectureId": "VP_Lec09",
+      "lectureTitle": "Part 2 Financial Modelling",
+      "duration": "1:54:21",
+      "totalCues": 195,
+      "jsonUrl": "/data/transcripts/vp/VP_Lec09.json",
+      "pageUrl": "/transcripts/vp/VP_Lec09"
+    }
+  ],
+  "bf": [
+    {
+      "lectureId": "BF_Lec01",
+      "lectureTitle": "Part 1: System 1 Can Shake You OUT!!",
+      "duration": "26:52",
+      "totalCues": 42,
+      "jsonUrl": "/data/transcripts/bf/BF_Lec01.json",
+      "pageUrl": "/transcripts/bf/BF_Lec01"
+    },
+    {
+      "lectureId": "BF_Lec02",
+      "lectureTitle": "Part 2: System 2 will Clear the Air",
+      "duration": "25:49",
+      "totalCues": 39,
+      "jsonUrl": "/data/transcripts/bf/BF_Lec02.json",
+      "pageUrl": "/transcripts/bf/BF_Lec02"
+    },
+    {
+      "lectureId": "BF_Lec03",
+      "lectureTitle": "Part 3: Do you suffer from FOMO?!",
+      "duration": "28:06",
+      "totalCues": 47,
+      "jsonUrl": "/data/transcripts/bf/BF_Lec03.json",
+      "pageUrl": "/transcripts/bf/BF_Lec03"
+    },
+    {
+      "lectureId": "BF_Lec04",
+      "lectureTitle": "Part 4: The Power of Incentives",
+      "duration": "20:57",
+      "totalCues": 35,
+      "jsonUrl": "/data/transcripts/bf/BF_Lec04.json",
+      "pageUrl": "/transcripts/bf/BF_Lec04"
+    }
+  ],
+  "bs": [
+    {
+      "lectureId": "BS_Lec01",
+      "lectureTitle": "Holy Grail of Buying & Selling- SOIC Way",
+      "duration": "2:06:14",
+      "totalCues": 209,
+      "jsonUrl": "/data/transcripts/bs/BS_Lec01.json",
+      "pageUrl": "/transcripts/bs/BS_Lec01"
+    },
+    {
+      "lectureId": "BS_Lec02",
+      "lectureTitle": "Moving Averages, ADX, RSI, Comparative Strength",
+      "duration": "30:13",
+      "totalCues": 56,
+      "jsonUrl": "/data/transcripts/bs/BS_Lec02.json",
+      "pageUrl": "/transcripts/bs/BS_Lec02"
+    },
+    {
+      "lectureId": "BS_Lec03",
+      "lectureTitle": "How Relative Strength combined with VStop used to buy stock!",
+      "duration": "16:44",
+      "totalCues": 35,
+      "jsonUrl": "/data/transcripts/bs/BS_Lec03.json",
+      "pageUrl": "/transcripts/bs/BS_Lec03"
+    },
+    {
+      "lectureId": "BS_Lec04",
+      "lectureTitle": "When to Buy, Pyramid & Sell",
+      "duration": "22:08",
+      "totalCues": 45,
+      "jsonUrl": "/data/transcripts/bs/BS_Lec04.json",
+      "pageUrl": "/transcripts/bs/BS_Lec04"
+    },
+    {
+      "lectureId": "BS_Lec05",
+      "lectureTitle": "Moving Ave - Entry Exit for Satellite PF",
+      "duration": "33:52",
+      "totalCues": 68,
+      "jsonUrl": "/data/transcripts/bs/BS_Lec05.json",
+      "pageUrl": "/transcripts/bs/BS_Lec05"
+    },
+    {
+      "lectureId": "BS_Lec06",
+      "lectureTitle": "Volumes - Power of Volumes Study",
+      "duration": "16:35",
+      "totalCues": 33,
+      "jsonUrl": "/data/transcripts/bs/BS_Lec06.json",
+      "pageUrl": "/transcripts/bs/BS_Lec06"
+    },
+    {
+      "lectureId": "BS_Lec07",
+      "lectureTitle": "When & How to Enter a Stock",
+      "duration": "3:15:09",
+      "totalCues": 299,
+      "jsonUrl": "/data/transcripts/bs/BS_Lec07.json",
+      "pageUrl": "/transcripts/bs/BS_Lec07"
+    },
+    {
+      "lectureId": "BS_Lec08",
+      "lectureTitle": "Master Sectoral Rotation",
+      "duration": "2:57:21",
+      "totalCues": 247,
+      "jsonUrl": "/data/transcripts/bs/BS_Lec08.json",
+      "pageUrl": "/transcripts/bs/BS_Lec08"
+    },
+    {
+      "lectureId": "BS_Lec09",
+      "lectureTitle": "How to correctly use SOIC LTI Tool & Stage Analysis Tool",
+      "duration": "18:38",
+      "totalCues": 35,
+      "jsonUrl": "/data/transcripts/bs/BS_Lec09.json",
+      "pageUrl": "/transcripts/bs/BS_Lec09"
+    },
+    {
+      "lectureId": "BS_Lec10",
+      "lectureTitle": "When to Buy a Stock",
+      "duration": "1:57:42",
+      "totalCues": 223,
+      "jsonUrl": "/data/transcripts/bs/BS_Lec10.json",
+      "pageUrl": "/transcripts/bs/BS_Lec10"
+    },
+    {
+      "lectureId": "BS_Lec11",
+      "lectureTitle": "Different Strategies to Enter Businesses",
+      "duration": "2:08:45",
+      "totalCues": 248,
+      "jsonUrl": "/data/transcripts/bs/BS_Lec11.json",
+      "pageUrl": "/transcripts/bs/BS_Lec11"
+    },
+    {
+      "lectureId": "BS_Lec12",
+      "lectureTitle": "Framework on How to Sell Stocks",
+      "duration": "2:30:08",
+      "totalCues": 290,
+      "jsonUrl": "/data/transcripts/bs/BS_Lec12.json",
+      "pageUrl": "/transcripts/bs/BS_Lec12"
+    }
+  ],
+  "fas": [
+    {
+      "lectureId": "FAS_Lec01",
+      "lectureTitle": "12.07.26 Identifying Growth Catalysts with StockScans",
+      "duration": "1:39:09",
+      "totalCues": 195,
+      "jsonUrl": "/data/transcripts/fas/FAS_Lec01.json",
+      "pageUrl": "/transcripts/fas/FAS_Lec01"
+    },
+    {
+      "lectureId": "FAS_Lec02",
+      "lectureTitle": "10.05.26 Screen Domestic Businesses",
+      "duration": "1:23:41",
+      "totalCues": 148,
+      "jsonUrl": "/data/transcripts/fas/FAS_Lec02.json",
+      "pageUrl": "/transcripts/fas/FAS_Lec02"
+    },
+    {
+      "lectureId": "FAS_Lec03",
+      "lectureTitle": "10.05.26 Screen International Businesses",
+      "duration": "31:50",
+      "totalCues": 60,
+      "jsonUrl": "/data/transcripts/fas/FAS_Lec03.json",
+      "pageUrl": "/transcripts/fas/FAS_Lec03"
+    },
+    {
+      "lectureId": "FAS_Lec04",
+      "lectureTitle": "Tools To Find Epic Stocks",
+      "duration": "2:10:24",
+      "totalCues": 226,
+      "jsonUrl": "/data/transcripts/fas/FAS_Lec04.json",
+      "pageUrl": "/transcripts/fas/FAS_Lec04"
+    },
+    {
+      "lectureId": "FAS_Lec05",
+      "lectureTitle": "Learn Stage Analysis to Avoid Falling Knives",
+      "duration": "27:13",
+      "totalCues": 50,
+      "jsonUrl": "/data/transcripts/fas/FAS_Lec05.json",
+      "pageUrl": "/transcripts/fas/FAS_Lec05"
+    }
+  ]
+}

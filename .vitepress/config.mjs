@@ -66,7 +66,7 @@ export default defineConfig({
       },
       { text: '🎙️ Transcripts', link: '/transcripts/' },
       { text: '🛡️ Verification Queue', link: '/verification-queue/' },
-      { text: '📈 Sanchay App ↗', link: 'https://portfolio-tracker-frontend-iota.vercel.app' }
+      { text: '📈 Sanchay App ', link: 'https://portfolio-tracker-frontend-iota.vercel.app' }
     ],
 
     sidebar: dynamicSidebar,

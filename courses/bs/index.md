@@ -37,6 +37,7 @@ Within the **TVGP** framework, the module focuses most deeply on **Valuation** (
     <p class="lecture-focus">Core technical toolkit pairing Stage Analysis, Volume, Monthly V-Stop, Weekly RSI, and CRS</p>
     <div class="lecture-links">
       <a class="lecture-btn primary" href="./BS_Lec01_Report">📖 Read Report →</a>
+      <a class="lecture-btn secondary" href="/transcripts/bs/BS_Lec01">🎙️ Transcript</a>
     </div>
   </div>
   <div class="lecture-card">
@@ -50,6 +51,7 @@ Within the **TVGP** framework, the module focuses most deeply on **Valuation** (
     <p class="lecture-focus">Using ADX (&gt;20/25) + +DI/-DI with V-Stop for Stage 2 breakouts and cyclical exits</p>
     <div class="lecture-links">
       <a class="lecture-btn primary" href="./BS_Lec02_Report">📖 Read Report →</a>
+      <a class="lecture-btn secondary" href="/transcripts/bs/BS_Lec02">🎙️ Transcript</a>
     </div>
   </div>
   <div class="lecture-card">
@@ -62,6 +64,7 @@ Within the **TVGP** framework, the module focuses most deeply on **Valuation** (
     <p class="lecture-focus">Pairing CRS vs. Nifty/peers with V-Stop, volume, and StockEdge scans for entries and pyramiding</p>
     <div class="lecture-links">
       <a class="lecture-btn primary" href="./BS_Lec03_Report">📖 Read Report →</a>
+      <a class="lecture-btn secondary" href="/transcripts/bs/BS_Lec03">🎙️ Transcript</a>
     </div>
   </div>
   <div class="lecture-card">
@@ -74,6 +77,7 @@ Within the **TVGP** framework, the module focuses most deeply on **Valuation** (
     <p class="lecture-focus">Monthly V-Stop + ADX entries, 2–4 tranche Parabolic SAR pyramiding, and weekly confluence</p>
     <div class="lecture-links">
       <a class="lecture-btn primary" href="./BS_Lec04_Report">📖 Read Report →</a>
+      <a class="lecture-btn secondary" href="/transcripts/bs/BS_Lec04">🎙️ Transcript</a>
     </div>
   </div>
   <div class="lecture-card">
@@ -86,6 +90,7 @@ Within the **TVGP** framework, the module focuses most deeply on **Valuation** (
     <p class="lecture-focus">Weekly 30W EMA + V-Stop dual entries and 10W/30W Golden Crossovers for satellite/cyclical portfolios</p>
     <div class="lecture-links">
       <a class="lecture-btn primary" href="./BS_Lec05_Report">📖 Read Report →</a>
+      <a class="lecture-btn secondary" href="/transcripts/bs/BS_Lec05">🎙️ Transcript</a>
     </div>
   </div>
   <div class="lecture-card">
@@ -98,6 +103,7 @@ Within the **TVGP** framework, the module focuses most deeply on **Valuation** (
     <p class="lecture-focus">Volume asymmetry across stages, 20-MA volume surges, lifetime-high bars, and OBV slope</p>
     <div class="lecture-links">
       <a class="lecture-btn primary" href="./BS_Lec06_Report">📖 Read Report →</a>
+      <a class="lecture-btn secondary" href="/transcripts/bs/BS_Lec06">🎙️ Transcript</a>
     </div>
   </div>
   <div class="lecture-card">
@@ -112,6 +118,7 @@ Within the **TVGP** framework, the module focuses most deeply on **Valuation** (
     <p class="lecture-focus">Inversion (&quot;when NOT to buy&quot;), 5 archetypes, NOS triggers, PEAD revisions, and Stage Analysis + Dow Theory</p>
     <div class="lecture-links">
       <a class="lecture-btn primary" href="./BS_Lec07_Report">📖 Read Report →</a>
+      <a class="lecture-btn secondary" href="/transcripts/bs/BS_Lec07">🎙️ Transcript</a>
     </div>
   </div>
   <div class="lecture-card">
@@ -127,6 +134,7 @@ Within the **TVGP** framework, the module focuses most deeply on **Valuation** (
     <p class="lecture-focus">Top-down 67% group move rule, custom indices, ratio charts, Profit/GDP, Chartink breadth, and RRG</p>
     <div class="lecture-links">
       <a class="lecture-btn primary" href="./BS_Lec08_Report">📖 Read Report →</a>
+      <a class="lecture-btn secondary" href="/transcripts/bs/BS_Lec08">🎙️ Transcript</a>
     </div>
   </div>
   <div class="lecture-card">
@@ -139,6 +147,7 @@ Within the **TVGP** framework, the module focuses most deeply on **Valuation** (
     <p class="lecture-focus">Configuring invite-only SOIC Stage Indicator (Weekly) and SOIC LTI (Monthly) TradingView scripts</p>
     <div class="lecture-links">
       <a class="lecture-btn primary" href="./BS_Lec09_Report">📖 Read Report →</a>
+      <a class="lecture-btn secondary" href="/transcripts/bs/BS_Lec09">🎙️ Transcript</a>
     </div>
   </div>
   <div class="lecture-card">
@@ -153,6 +162,7 @@ Within the **TVGP** framework, the module focuses most deeply on **Valuation** (
     <p class="lecture-focus">Bombed-out IPOs, Speed Breakers vs. Valleys, Purple Patch momentum, Special Situations, Self-Help, Pessimism &amp; Value</p>
     <div class="lecture-links">
       <a class="lecture-btn primary" href="./BS_Lec10_Report">📖 Read Report →</a>
+      <a class="lecture-btn secondary" href="/transcripts/bs/BS_Lec10">🎙️ Transcript</a>
     </div>
   </div>
   <div class="lecture-card">
@@ -167,6 +177,7 @@ Within the **TVGP** framework, the module focuses most deeply on **Valuation** (
     <p class="lecture-focus">Strategy-first Pre-Opex CWIP, Order-Book cycles, Convexity, Boiling Frog mix shifts, Young Momentum &amp; CANSLIM</p>
     <div class="lecture-links">
       <a class="lecture-btn primary" href="./BS_Lec11_Report">📖 Read Report →</a>
+      <a class="lecture-btn secondary" href="/transcripts/bs/BS_Lec11">🎙️ Transcript</a>
     </div>
   </div>
   <div class="lecture-card">
@@ -182,6 +193,7 @@ Within the **TVGP** framework, the module focuses most deeply on **Valuation** (
     <p class="lecture-focus">Pre-entry exit checklists, Triple P tops, Reverse DCF, 4–8 qtr time stop-losses, and 3-trigger weekly exits</p>
     <div class="lecture-links">
       <a class="lecture-btn primary" href="./BS_Lec12_Report">📖 Read Report →</a>
+      <a class="lecture-btn secondary" href="/transcripts/bs/BS_Lec12">🎙️ Transcript</a>
     </div>
   </div>
 </div>

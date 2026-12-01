@@ -1,13 +1,16 @@
 <script setup>
 import { ref, computed, onMounted, onUnmounted, watch, nextTick } from 'vue'
-import { useRoute, inBrowser } from 'vitepress'
+import { useRoute, useData, inBrowser } from 'vitepress'
 
 const route = useRoute()
+const { frontmatter } = useData()
 
 const isOpen = ref(false)
 const searchQuery = ref('')
 const headers = ref([])
 const activeId = ref('')
+
+const isDisabledByFrontmatter = computed(() => frontmatter.value?.aside === false)
 
 // Compute filtered headers based on search query
 const filteredHeaders = computed(() => {
@@ -152,7 +155,7 @@ onUnmounted(() => {
 </script>
 
 <template>
-  <div v-if="headers.length >= 2" class="soic-floating-toc-wrapper">
+  <div v-if="!isDisabledByFrontmatter && headers.length >= 2" class="soic-floating-toc-wrapper">
     <!-- Sticky Floating Pill Trigger (Option B1) -->
     <button
       class="soic-floating-pill"

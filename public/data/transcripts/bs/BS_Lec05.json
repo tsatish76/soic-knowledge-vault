@@ -1,0 +1,420 @@
+{
+  "lectureId": "BS_Lec05",
+  "subcourse": "bs",
+  "rawFilename": "BS_Lec05_moving-ave-entry-exit-for-satellite-pf-transcript.txt",
+  "lectureTitle": "Moving Ave - Entry Exit for Satellite PF",
+  "courseTitle": "L4- When to Hold, Buy & Sell using Technicals for Long Term!",
+  "totalDurationSeconds": 2032,
+  "totalDurationFormatted": "33:52",
+  "totalCues": 68,
+  "cues": [
+    {
+      "id": "cue-0",
+      "timestamp": "00:00",
+      "seconds": 0,
+      "text": "Hi investors, welcome to the SOIC technical analysis course for long-term investors. So what we will do in today's class is that we will learn the concept of moving averages. And what we will do throughout the class is that we will learn what is the difference between simple moving average, exponential moving average, moving average, what is moving average, what is golden crossover, what is crossed down, when to use moving average to enter a stock and when to use moving average to exit a stock and also how to actually see that using moving averages that a stock has started forming a base."
+    },
+    {
+      "id": "cue-33",
+      "timestamp": "00:33",
+      "seconds": 33,
+      "text": "And moreover, finally, we'll also see is that when does moving average work and when it stops working. So first, let's start with a very very basic definition of what is a moving average. And also in the session, we'll see how we can actually use moving averages on trading view as well and which specifications are set to use. So first let's start with the very basic is what is the meaning of moving average. So in finance, a moving average is simply a stock indicator which is used in technical analysis."
+    },
+    {
+      "id": "cue-63",
+      "timestamp": "01:03",
+      "seconds": 63,
+      "text": "And actually, if we want to look at how moving averages are calculated so I'll just share it with you over it and how moving how basically moving average averages get calculated so first thing is that a moving average is made up of two words that you will find that is a moving and second thing that is made up of is average moving and average what is a moving average made up of two words one is moving and second is average so how do we take out average of anything? Now let's suppose say in a room I am sitting and there are 5 people here with me."
+    },
+    {
+      "id": "cue-99",
+      "timestamp": "01:39",
+      "seconds": 99,
+      "text": "So first person his weight is 70 kilos, second person his weight is like 130 kilos let's assume he is a bit fatter, third person his weight is let's assume 50 kilos. Fourth person, his weight is again, if we just assume is 70 kilos. And fifth person, his weight is again 80 kilos. So this is the weight of five people in the room with me, including mine. I think I'll be over here in the 80 kilos category. So, here are 5 people with me, how do I calculate the average of them? Simply what I will do is that I can just add all these things up that is 70 plus 130, 200, 250, 320 and 400."
+    },
+    {
+      "id": "cue-139",
+      "timestamp": "02:19",
+      "seconds": 139,
+      "text": "So I can just divide 400 kilos by 5 and I will simply get the average weight of this room at 80 kilograms, right? So average weight of a person in this room is 80 kgs. So when it comes to moving average, the idea is a bit similar that we draw a line which calculates the averages of the last period of prices. So why is it known as moving? Because it is calculating the average of particular periods of price, particular periods of price. And what periods? So this depends. So this is the time period and this period can be chosen based on the moving average that you're using."
+    },
+    {
+      "id": "cue-179",
+      "timestamp": "02:59",
+      "seconds": 179,
+      "text": "So in the book that we read, profiting from bull and bear markets, so that book talks about 30 weekly moving average. Later in the podcast, he also talks about 40 weekly moving average. For shorter term price trends, we'll also look at 10 weekly moving average. So, what is periods? So, simply over it. So, time period for calculating moving averages, right, could either vary. So suppose if I simply say, I'm calculating a 10 weekly moving average, if I'm calculating a 10 weekly moving average, let's assume."
+    },
+    {
+      "id": "cue-210",
+      "timestamp": "03:30",
+      "seconds": 210,
+      "text": "So what this means is that the price or the average player price of last 10 trading weeks. So how many days are there in a week? That is Monday to Friday, five days in a week. So if someone says 10 weekly moving average or if someone says 50 day moving average, then more or less it means the same thing. Just remember this so that all your doubts get starts getting cleared from here only. If someone says 10 weekly moving average, then it is equivalent to 50 day moving average. Right? Now, if someone says 40 weekly moving average, right? So how many trading days are there in a week?"
+    },
+    {
+      "id": "cue-247",
+      "timestamp": "04:07",
+      "seconds": 247,
+      "text": "Simple answer is that there are 5 trading days in a week. So if there is a 40 weekly moving average, then how many days does it imply? It simply implies last 200 trading days. What is the moving average of price of last 200 of trading days? This is the simplest meaning of moving average. So why is it known as moving? Because the days keep on evolving. So basically the time keeps on moving. So today if it is Monday, then tomorrow it will be Tuesday. So the day changes, then your moving average calculation also it changes."
+    },
+    {
+      "id": "cue-284",
+      "timestamp": "04:44",
+      "seconds": 284,
+      "text": "So again, the calculation is moving always because as a trading day keeps changing your moving average calculation also changes right and how does the moving average starts getting calculated. So right you calculate the you calculate these averages and then those averages join themselves and you can see your line going upward and it will start showing you a simple trend."
+    },
+    {
+      "id": "cue-305",
+      "timestamp": "05:05",
+      "seconds": 305,
+      "text": "So moving average that is shaping upwards will sign to that the stock is in a bullish trend because the average prices of the stock, the average calculation of the price of the stock, it is showing that the stock is in an upward direction because the average is increasing at all the time periods right. So this is simply the meaning of a bullish moving average. So how does a bullish moving average get formed?"
+    },
+    {
+      "id": "cue-327",
+      "timestamp": "05:27",
+      "seconds": 327,
+      "text": "So a simple meaning it's over 10 weekly moving average calculate or if it's a 50 day moving average so it simply means that every day the prices have been increasing right so the average is getting much much higher so this is why the moving average starts pointing upwards when does the moving average starts pointing downwards when the prices starts and when the prices starts falling right so when will the average weight of this room fall simply just assume this example So when will the average weight of this room fall? Simply just assume this example."
+    },
+    {
+      "id": "cue-354",
+      "timestamp": "05:54",
+      "seconds": 354,
+      "text": "So when will the average weight of this room fall? Simple thing is average weight of this room will fall. If suppose instead of this 130 kilo guy, instead of this guy gets replaced with someone who is 80 kilos, right? So it will mean that now 350 kilos of weight is there in the room and five people are there. So average weight will fall to 70 kgs, right? So again, your moving average will start pointing downwards. So we look at multiple examples. So before going forward, why and when is moving average used? When is moving average used? Simple question. Moving average, when is it used? Right?"
+    },
+    {
+      "id": "cue-396",
+      "timestamp": "06:36",
+      "seconds": 396,
+      "text": "So when is a moving average used? Just a second, I'll make it much more clear. Just a second, I'll make it much more clearer, right? So when is a moving average used? I'll just write when. So when we read about stage analysis or when we did stage analysis, so there are three or four areas where a moving average can be used. First thing is a moving average can be used to find out if the stock is forming a base or not. If the moving average is still pointing downwards, then it will mean that the stock hasn't formed a base."
+    },
+    {
+      "id": "cue-424",
+      "timestamp": "07:04",
+      "seconds": 424,
+      "text": "So first thing that a moving average can be used is to find if a stock has formed a base or if the stock has started moving into a sideways trend, it has stopped a downwards trend. Second to detect an upward trend, moving averages can be used, right? That is the second usage of a moving average. Third usage of a moving average is to detect a downward trend. When the moving average starts shaping downwards, then a moving average can be used, right? This is the third case."
+    },
+    {
+      "id": "cue-453",
+      "timestamp": "07:33",
+      "seconds": 453,
+      "text": "To check if a stock has entered from stage 1 to stage 2, even in this scenario, a moving average can be used and it will start pointing upwards. So again, all the uses will start coming from here only. So, Golden crossover and cross down we will also discuss because that is also a bullish or a bearish sign that we will try to use on multiple charts. So, this is where moving averages are used. Now, one more definition because these are all our concepts. So, hopefully they become very clear to us is that which type of moving averages are there."
+    },
+    {
+      "id": "cue-485",
+      "timestamp": "08:05",
+      "seconds": 485,
+      "text": "So first type of moving average is a simple moving average. First type of moving average is a simple moving average. Second type of moving average is an exponential moving average and which one will we use? We will see that. So a simple moving average is simply the calculation suppose if you are calculating last 50 days of like if you are using 50 days simple moving average, it will mean is the average of last 50 days of trade, of last 50 days of price. So it will simply calculate the average of last 50 days of price."
+    },
+    {
+      "id": "cue-523",
+      "timestamp": "08:43",
+      "seconds": 523,
+      "text": "So it won't give importance like more and more importance or it will not give any weightage to any particular time period. So basically your last 50 days of your average price that is what simple moving average will tell us right. So last 50 days what were the prices each and every day. So once we calculate the averages out of it So we get to know the simple moving average. So just remember this, it doesn't bother with any weightage given to recent prices or prices long back like prices on the beginning of the first day of this 50 day calculation."
+    },
+    {
+      "id": "cue-554",
+      "timestamp": "09:14",
+      "seconds": 554,
+      "text": "It will simply just calculate the average of last 50 days of like stop price. So this is 50 day simple moving average. What is an exponential moving average? So now let's assume the first data trade, well up trading, kha jab up suppose ka the, if you're calculating your moving average today, like 50 day exponential moving average is getting calculated today. So your first day of price of that 50 day was, let's say, so assume 70, right? And you're 49th day of price, 49th day, we are calculating on the end of 50th day right? So 49th day of price that is basically yesterday right let's assume."
+    },
+    {
+      "id": "cue-592",
+      "timestamp": "09:52",
+      "seconds": 592,
+      "text": "So 49th day of price the price was at 110. So in an exponential moving average it won't be like moving average key. Basically what ends up happening in a moving average is that basically your simple moving average gets calculated. So recent prices aren't given much more weightage. In an exponential moving average, this 110 rupees will be given more weightage in the calculation of the EMA or the calculation of exponential moving average. So, the recent prices are given more and more weightage as compared to older prices."
+    },
+    {
+      "id": "cue-628",
+      "timestamp": "10:28",
+      "seconds": 628,
+      "text": "So, we will see or actually when we do this entire class, so we will be using exponential moving average more versus simple moving average. Simple reason because when we look at 30 weekly exponential moving average or 40 weekly exponential moving average, that is 150 days or 200 days of moving average."
+    },
+    {
+      "id": "cue-646",
+      "timestamp": "10:46",
+      "seconds": 646,
+      "text": "So sometimes you will see that if a stock has become overvalued and it starts falling, if you keep waiting for a simple moving average, then the, and then the cuts are really, really deep, but exponential moving average will bake in the recent price action much, much sooner as compared to a simple moving average. So this is what the simple meaning of an exponential moving average and a simple moving average is. You can pause the session and you can just basically note down all the learnings over here. Until now we have discussed the meaning of moving average."
+    },
+    {
+      "id": "cue-673",
+      "timestamp": "11:13",
+      "seconds": 673,
+      "text": "We have discussed why it is known as a moving average because it is calculated for different time periods. Then we have also discussed the meaning of simple moving average and exponential moving average and exponential moving average will give more weightage to the recent prices as compared to a simple moving average, which will simply calculate the moving average of the entire time period. So, where we use some exponential factor, which leads to like giving more weightage to the recent price action. So, all the recent prices."
+    },
+    {
+      "id": "cue-702",
+      "timestamp": "11:42",
+      "seconds": 702,
+      "text": "So, this was the definition of like moving average and we'll now go to trading view and straight away what we'll do is that we'll learn how we can apply this on trading view and now we can use this in our journey for entry and exits. So now we come to trading view and we'll look at different types of exponential moving averages that you have to use or different time periods of EMA that you have to use. So I'll just simply come and just open let's say a stock chart of let's say open Equitas, small finance bank or we'll also look at different companies."
+    },
+    {
+      "id": "cue-738",
+      "timestamp": "12:18",
+      "seconds": 738,
+      "text": "So we'll also look at it in the example of cyclicals as well. So moving averages generally have to use it with basically on weekly charts, not on monthly charts. So use it on weekly charts and on weekly charts, simply now go to indicators and just write EMA over here. So your moving average exponential will open up and moving average exponential is jc-cultiv. So for settings, just go to time frame. So time frame, if the time frame is same as the chart, then it means that the time frame of chart is weekly. So this is why the time frame of your moving average is also weekly, right?"
+    },
+    {
+      "id": "cue-770",
+      "timestamp": "12:50",
+      "seconds": 770,
+      "text": "So there are three moving averages that we have to use. So some people use also EMA 12, some also use EMA 21, but I am suggesting that you should use EMA 10, EMA 30 and EMA 40 max to max. So these are the four weekly moving averages that you can use. EMA 10, EMA 30, and EMA 40. So over here, I'll just simply write first EMA 10. The moment I do EMA 10, that is 10 weekly moving average, that is exponential moving average 10. And I can over it simply just change the style."
+    },
+    {
+      "id": "cue-807",
+      "timestamp": "13:27",
+      "seconds": 807,
+      "text": "I'll just make the line a bit thicker and I'll just change the color to let's say, let's say a better color, let's change it to black. The moment I just close it over here, so this will have your exponential moving average of a 10 week will look like. So 10 week means 50 trading days."
+    },
+    {
+      "id": "cue-825",
+      "timestamp": "13:45",
+      "seconds": 825,
+      "text": "The moment it starts pointing upwards, then it means that it's the start of a bullish trend for the stock right so it's the start of a bullish trend for a stock so instead of exponential moving average 10 suppose if you want to give it much more leeway then also 13 can be used it's if you use 13 then you will see that a gap also gets created. So this means a start of a bullish trend for a stock when it starts pointing upwards. But as we learned in stage analysis, to stage analysis, which moving average to be used is 30 weekly moving average."
+    },
+    {
+      "id": "cue-859",
+      "timestamp": "14:19",
+      "seconds": 859,
+      "text": "In the moment I do 30 weekly moving average, so you'll just see the armpit not much base formation has happened as the stock also fell drastically. But definitely there has been a stage 2 breakout in the stock, especially with the high volumes, and also that your 30 weekly exponential moving average has also started pointing upwards if you just look at this. So once the moving average starts pointing upwards it means that it goes into a bullish trend. Now simply 30 weekly exponential moving average Now let's apply it to multiple businesses."
+    },
+    {
+      "id": "cue-889",
+      "timestamp": "14:49",
+      "seconds": 889,
+      "text": "Let's go to something like your Bhanzali engineering, which is a cyclical business. And you'll just look at this, that how it can be wonderfully applied over there. Just give me a moment, all right. So somewhere, suppose if you were just using 30 weekly exponential moving average, so what would have happened is that first thing is clear, very, very clear that 30 weekly exponential moving average or any moving average, if you're following it as an entry and exit signal, then it will only work in an upwards market. It won't work in a sideways market."
+    },
+    {
+      "id": "cue-922",
+      "timestamp": "15:22",
+      "seconds": 922,
+      "text": "In a sideways market, it will help you to get an idea where the stock has started consolidating or started forming a new base. Just look at this. So entry gets triggered over here. So this is again stage one from stage one to stage two and also then your exit gets triggered over here right so this is an idea of 30 weekly exponential moving average so entry somewhere close to your like just look at the price somewhere close to 44 rupees and exit somewhere close to 180 rupees it gets triggered. But this is the usage of exponential moving average on weekly charts, right?"
+    },
+    {
+      "id": "cue-953",
+      "timestamp": "15:53",
+      "seconds": 953,
+      "text": "So just over here in the past as well if you just look at this, right, your entry gets triggered somewhere close to 24 rupees and exit gets triggered somewhere close to 165 rupees, the moment 30 weekly exponential moving average starts pointing downwards. If you want to like automate this as well, you can simply go to your settings and settings may you can just simply like create like add alerts. You can just simply create an ad alert is that is that crossing, you can just simply go to 30 MA, right?"
+    },
+    {
+      "id": "cue-981",
+      "timestamp": "16:21",
+      "seconds": 981,
+      "text": "And you can just create the alert and a and an alert will get created is that whenever your 30 weekly moving average gets crossed on the downside or the upside, you will get an email or an SMS notification as well. So this is one of the usages of weekly exponential moving average. That is, we studied 30 weekly exponential moving average. So now what else we can do, especially in cyclical businesses, this weekly moving average will help you a lot. Is that now let's go to the case of any other cyclical company, let's go to rain industries, right?"
+    },
+    {
+      "id": "cue-1015",
+      "timestamp": "16:55",
+      "seconds": 1015,
+      "text": "So another example is that of a cyclical business, is that of rain industries, right? So rain industries may you see that like your, your trend gets started at 83, then once your exit happens over there, so this is the problem with moving averages is that whenever your trend becomes like if it becomes up and down, so you will get whipsawed out of the position."
+    },
+    {
+      "id": "cue-1034",
+      "timestamp": "17:14",
+      "seconds": 1034,
+      "text": "But over here you will see is that again from 100 your entry gets triggered and here your permanent exit gets triggered at 209 rupees but before that over here if you just check is that from 35 rupees right your exit straight away gets triggered at 332 rupees which is also known as a start of stage four. Just simply look at this. Just a entry gets triggered over there or entry gets triggered over there. So where you can get some leeway as well. You can just check for two, three weeks if the price is falling or not."
+    },
+    {
+      "id": "cue-1063",
+      "timestamp": "17:43",
+      "seconds": 1063,
+      "text": "Once if it takes like a comfort over there or if it will like take support from the 30 weekly exponential moving average. But the moment EMA starts pointing downwards, right? So this is the start of stage four. This is the start of stage four. Simply it's the start of stage four and this can be used as a selling pointer as well. So this is the usage of exponential moving average. Now, suppose if you have a, so there are two types of portfolio that you have, right?"
+    },
+    {
+      "id": "cue-1090",
+      "timestamp": "18:10",
+      "seconds": 1090,
+      "text": "One is a core portfolio that you can create, that of solid companies which have high ROC, high cash lows, which we have already learned in how to screen different types of companies, right? Then the second type of portfolio that you'll always have is a satellite portfolio where you'll also be taking much riskier bets where you'll be like taking cyclical bets and stuff. Well, there this 30 weekly exponential moving average can be used as a wonderful indicator for timing your exits. So once it starts pointing downwards, then your exits can be timed over there. So another example over it."
+    },
+    {
+      "id": "cue-1121",
+      "timestamp": "18:41",
+      "seconds": 1121,
+      "text": "So I'll just show you the power of it, like over a Hiranba. So just opening Hiranba industries and you will just find that ever since the company IPO'd it's 30 weekly exponential moving average The moment it completed like 30 weeks post listing you'll just find is that it's 30 weekly Exponential moving average has always been pointing downwards, right? So it can save you a lot of pain as well There has been no base formation in the stock that the stock never formed a base, right?"
+    },
+    {
+      "id": "cue-1149",
+      "timestamp": "19:09",
+      "seconds": 1149,
+      "text": "And if it's accompanied by high volumes also over here if you just check so there is a gap down in the price over it So it just means that it's a falling sword and falling sword if you just catch it it can be really really painful. So this is an idea of using exponential moving averages for avoiding falling swords as well. Or if you see an idea of exponential moving average, so where to see if a base is being pumped."
+    },
+    {
+      "id": "cue-1172",
+      "timestamp": "19:32",
+      "seconds": 1172,
+      "text": "So let me open this Aarti drugs karke company if I just open this then you will see that the company like so over here right so over here you'll just see is that this was like I think mid cap stock crash but over here if you just check that the moving average started forming a base between 2019 to 2020 so at least the price movements they stabilized if you just check is that over here your it went into a sideways movement and your price movement just stabilized I'll just like just draw a rectangle for you, right? Just over there."
+    },
+    {
+      "id": "cue-1206",
+      "timestamp": "20:06",
+      "seconds": 1206,
+      "text": "Your price movement just stabilized and like you can always confirm it with the volumes, right? So once your EMA started pointing upwards, it was also led by very high volumes over there that it was also led by very high volumes over it and once your volumes like supported the price action then again it went into a stage two and then over here your final year EMA also broke down over here so again your 30 weekly EMA will also keep you in a stock but then also lead to an exit. But this is one of the systems that you can follow."
+    },
+    {
+      "id": "cue-1236",
+      "timestamp": "20:36",
+      "seconds": 1236,
+      "text": "Some people can also do what is that they can combine volatility stock with exponential moving average so that basically just over there that weekly pay you can use volatility stock on a two multiplier so that your exits come much earlier because sometimes your exponential moving average, the price will go into a consolidation or a sideways movement and it might give a late exit. But if you use volatility stop along with exponential moving average on a weekly basis, right, on a weekly chart. So you can also get exits much earlier."
+    },
+    {
+      "id": "cue-1267",
+      "timestamp": "21:07",
+      "seconds": 1267,
+      "text": "So your entry like gets triggered along with like your EMA pointing upwards, your volatility stop also gives you an entry on a weekly chart. And also they give you an exit much earlier as compared to your EMA. Similar example you can take in the case of sequence scientific right over here. So you can combine. Similar example you can take in the case of sequence scientific."
+    },
+    {
+      "id": "cue-1289",
+      "timestamp": "21:29",
+      "seconds": 1289,
+      "text": "You can combine the two and you can like peacefully exit stocks right you can avoid them holding in the stage for period just look at it over there like your entry gets triggered somewhere close to like once your EMA starts pointing upwards volatility stop like somewhere close to 82 rupees your entry gets triggered and your exit simply gets triggered at 248 to 250 rupees where both your VSTOP and EMA started pointing downwards. So what volatility stock will do is that volatility stock on a weekly chart, right?"
+    },
+    {
+      "id": "cue-1317",
+      "timestamp": "21:57",
+      "seconds": 1317,
+      "text": "Especially for cyclical companies or your satellite portfolio companies where you are much less comfortable, it will give you a much like earlier indicator for exit because this will start pointing to stage 4. This will start pointing to stage 4. See because we are using it on a weekly basis, it could also be that your chagr knowegai it might end up increasing but especially for your satellite portfolio mixing like 30 weekly EMA along with volatility stop on a weekly chart can lead to a lot of good outcomes when it especially comes to exits. Right. So another like stop chart we can take."
+    },
+    {
+      "id": "cue-1351",
+      "timestamp": "22:31",
+      "seconds": 1351,
+      "text": "I think hopefully natural capsules. And so even in natural capsules case you find that we stop actually got triggered over here your purchase got triggered somewhere close to this line 104 rupees right so 104 rupees your purchase got triggered and your exit got triggered over here that is 462 rupees. So your purchase got triggered at like 19th April 21 and your exit got triggered on 23rd May 2020 right and your moving average has actually pointed downwards now, not earlier, right?"
+    },
+    {
+      "id": "cue-1384",
+      "timestamp": "23:04",
+      "seconds": 1384,
+      "text": "So this is a mixture of two you can use, especially for your satellite portfolios or where you're not too convinced on businesses. So this is one of the uses. He we stop on a weekly basis and along with that weekly basis pay, you can use 30 weekly exponential moving average. So this will give you like very peaceful entries and peaceful exits especially when it comes to your basically satellite portfolios or positions where you are very less convinced on right. So we can also take this as an example of let's say HEG right. So HEG had a huge bull run in 2017-18, right?"
+    },
+    {
+      "id": "cue-1415",
+      "timestamp": "23:35",
+      "seconds": 1415,
+      "text": "So just over here if you check, there was a huge bull run and just check is that your EMA started pointing upwards, right from here and your like so this is when the EMA started pointing upwards and your V stop also became green so somewhere close to 160 or 176 your entry would have been triggered and your exit actually now your EMA started pointing downwards a bit later but on a weekly charge your volatility stop would have given you an exit at 3681 or 3700 rupees. So that is the power of volatility stop when it gets combined with your EMA."
+    },
+    {
+      "id": "cue-1449",
+      "timestamp": "24:09",
+      "seconds": 1449,
+      "text": "So over here, your entry won't be triggered because your EMA is still pointing downwards. So you'll just see, even though your V stop is pointing upwards, but if your EMA is pointing still downwards, so no entry will be triggered. So combining EMA with volatility stop on a weekly charts, what you need to remember is that, is that both of them should be giving an entry. Is that your EMA should be pointing upwards and your volatility stop should be green. If one is green and an EMA is still down, even then no entry will get triggered. But for exits, exits you use Vstop on your weekly charts."
+    },
+    {
+      "id": "cue-1483",
+      "timestamp": "24:43",
+      "seconds": 1483,
+      "text": "So that will give you much better exits when it's when it especially comes to your basically satellite portfolio, you'll see it in multiple companies, right? So let's take another company. So let's take any other company which was into a cyclical sector, which did really well."
+    },
+    {
+      "id": "cue-1499",
+      "timestamp": "24:59",
+      "seconds": 1499,
+      "text": "So we can take, let's take an example of, let's, I think land farmers recently listed only so let's take an example of laurus labs right so over here as well you will just see this that your exit gets triggered much earlier right your exit gets triggered at 644 rupees using Vstop and like your entry somewhere gets triggered close to 82 rupees and your exit gets triggered somewhere close to 644 rupees right. So now your e-mail started pointing downwards then it went sideways then it started pointing downwards finally stage 4 starts right."
+    },
+    {
+      "id": "cue-1531",
+      "timestamp": "25:31",
+      "seconds": 1531,
+      "text": "So this is the usage of V stop combined with 30 weekly exponential moving average you can use. But now going back to golden crossover and cross down. So what is golden crossover and what is golden cross down? I'm just closing volatility stop over here."
+    },
+    {
+      "id": "cue-1543",
+      "timestamp": "25:43",
+      "seconds": 1543,
+      "text": "So what is golden crossover and what is golden cross down is that simply golden crossover means is that the shorter duration moving average crosses the longer duration moving average from the bottom so this is the meaning of golden crossover cross down is that the shorter duration moving average crosses the longer duration moving average downwards. So that is an exit sign. So let's take an example of again Equita Small Finance Bank Maathain, right? And over here, I'll just put one more EMA that is I'll just put EMA and over here I'll just use EMA 10, right? I'll just use EMA 10."
+    },
+    {
+      "id": "cue-1581",
+      "timestamp": "26:21",
+      "seconds": 1581,
+      "text": "That is 50, like 50 days exponential moving average I'll just go to the style of the chart just thicken the line a bit right so that it becomes visible right. So what is the meaning of golden crossover? So just check this out. So this is again a strategy which is used in technical analysis that whenever the shorter duration moving average that is the 10 weekly exponential moving average which is represented by this blue line."
+    },
+    {
+      "id": "cue-1606",
+      "timestamp": "26:46",
+      "seconds": 1606,
+      "text": "What like common sensical is that when your like shorter duration moving average starts pointing upwards and crosses the longer duration moving average from downwards, right? From the down to up, right? It crosses the 50-weekly exponential, sorry, 30-weekly exponential moving average or like your like 150 days of exponential moving average. Then it represents is that the like is that the stock is gaining momentum and this is the point of crossover happening."
+    },
+    {
+      "id": "cue-1635",
+      "timestamp": "27:15",
+      "seconds": 1635,
+      "text": "This is the point of crossover happening that your 10 weekly exponential moving average has just crossed 30 weekly exponential moving average from the bottom and this again becomes a sign of buying a particular stock. So it is particularly a bullish sign whenever this happens. So it is a bullish sign whenever this happens. And when the opposite happens is that when the 10 weekly exponential moving average, now let's say crosses down the 50 weekly, the 30 weekly exponential moving average, then it will be a sign of bearishness. This can be used to filter stocks and this can be used."
+    },
+    {
+      "id": "cue-1668",
+      "timestamp": "27:48",
+      "seconds": 1668,
+      "text": "So again, entry exit clip, someone is looking at it. So some people follow this strategy, but I particularly like this strategy to just to filter stocks or screen for stocks. So let's take a look at an example where it starts pointing downwards. So let's take an example of like this business that is a Saregama, right? So you'll just see is that at 438 rupees, the 10 weekly exponential moving average crossed down the 30 weekly exponential moving average. Just look at this price. This is known as a golden cross down. All of this we are doing on weekly charts. This is known as golden cross down."
+    },
+    {
+      "id": "cue-1708",
+      "timestamp": "28:28",
+      "seconds": 1708,
+      "text": "What is this known as? It is what is this known as? This is known as golden crossover, right? This is known as golden crossover. I particularly like to check golden crossover and golden cross down, whenever basically, I particularly like to check them, especially for screening stocks. So stocks screening, I can use this concept now, just to check wherever a particular security is going into a has just done a golden crossover or golden cross down where so golden cross down is typically points to bearishness. So let's take an example."
+    },
+    {
+      "id": "cue-1743",
+      "timestamp": "29:03",
+      "seconds": 1743,
+      "text": "So DV Slabs case let's open DV laboratories and over here you just find this a second is that the golden cross down like the golden crossover happened somewhere close to 728 rupees that is in 2017 and your golden cross down happened finally at 4800 rupees that is in 20 that is in that is on 20th December 2021. So nearly for your four years there was no exit in DVs like even using golden crossover and cross down. So this is a strategy which also people use for entry and exit. But satellite portfolio may give a strategy use current is a little better."
+    },
+    {
+      "id": "cue-1778",
+      "timestamp": "29:38",
+      "seconds": 1778,
+      "text": "A simple reason because your turn will be a bit lesser. But some people who want to use it on weekly charts as well in their portfolio as well, but just be comfortable with the fact that your churn will be higher. In a satellite portfolio, if you're buying cyclical businesses, then this strategy can also work for exits as well. So let's again take an example of HEG over here. So HEG, let's take a look at the engineering."
+    },
+    {
+      "id": "cue-1801",
+      "timestamp": "30:01",
+      "seconds": 1801,
+      "text": "So HEG, just check your entry gets triggered over here that is golden crossover 167 rupees right and where does your exit get triggered so see both start pointing upwards right so both start pointing upwards both are not in a sideways direction both starts pointing upwards and where does your exit come somewhere close to 3700 and 50 or 3740 that is nearly after two years of riding your exit comes right similarly you can check this in the case of alkylamines right so alkylamines case we see golden crossover and cross down it's over here So this is where your golden like crossover happens somewhere close to this price in 2018."
+    },
+    {
+      "id": "cue-1840",
+      "timestamp": "30:40",
+      "seconds": 1840,
+      "text": "I think over here there's no stress like clear indication of a cross down still. And you just see your golden cross down happens at this price point that is 3400 rupees right this is where your like shorter moving average comprehensively goes down below the longer moving average right so ka ka poega or at this point and at this point. So this was with the exponential moving average, simple moving average class."
+    },
+    {
+      "id": "cue-1864",
+      "timestamp": "31:04",
+      "seconds": 1864,
+      "text": "And what did we learn is that if you want to buy using exponential moving average, then use the 30-weekly exponential moving average and combine it with volatility stop is that when both of them give a given entry, then you can basically buy a particular security. Agar a satellite PF meh kar rahe. And when we stop gives an exit is that is that's the point of time on a weekly chart, maybe your stage four has started in a particular security."
+    },
+    {
+      "id": "cue-1889",
+      "timestamp": "31:29",
+      "seconds": 1889,
+      "text": "Second thing that we learn for satellite portfolio, this strategy can work very well because you'll be buying commodity companies, riskier business models over there. If you're doing that in the satellite portfolio, where you have lesser conviction, at least an exit plan will always be there with you. Fourth thing that we learned is that what is a golden crossover? What is a cross down golden crossover happens when the shorter term exponential moving average crosses the longer term exponential moving average from the bottom from below, right? What is a golden cross down?"
+    },
+    {
+      "id": "cue-1916",
+      "timestamp": "31:56",
+      "seconds": 1916,
+      "text": "It is exactly the opposite of golden crossover is that when the shorter term moving average crosses down the longer term moving average from above towards the bottom right so when it crosses down like when it goes below it right so that is golden cross down and then what else did we learn is that we are doing we are applying this strategy on the weekly charts and we combine it with V stop and also we learn the difference between simple moving average and exponential moving average. Now you yourself take this as a homework and apply this like exponential moving average."
+    },
+    {
+      "id": "cue-1946",
+      "timestamp": "32:26",
+      "seconds": 1946,
+      "text": "So homework you have to apply exponential moving average like 30 weekly exponential moving average in Dixon stock price and let me know in the comment section, when you enter Dixon and when you exit according to exponential moving average 30 weekly exponential moving average combined with V stop. Also, this is the first homework Dixon case. Second homework for all of you is that you take a business, let's say you can take the business of DV's laboratories and over there. Give me an example is when did the golden crossover happen?"
+    },
+    {
+      "id": "cue-1979",
+      "timestamp": "32:59",
+      "seconds": 1979,
+      "text": "So that is an entry point and where did the golden cross down happen? So that is again a homework for you. Third homework for you is again take the business of amber enterprises weekly to aspect. When did the entry happen using your 30 weekly exponential moving average along with your V stop like V stop settings weekly pay up to use connect to multiplier and 10 length right so let me know where did the entry happen and when did the exit got get triggered and finally also you can take one more business basically One more business that you can take is that of IEX."
+    },
+    {
+      "id": "cue-2013",
+      "timestamp": "33:33",
+      "seconds": 2013,
+      "text": "So in IEX, let me know where did the golden crossover happen at what price your purchase would have been triggered and what price your selling decision would have been triggered. So this is what we learned in today's class. Hopefully you do these four homeworks and let us know to the like homework answers in the comment section below. And also let us know what were your key learnings from this class."
+    },
+    {
+      "id": "cue-2032",
+      "timestamp": "33:52",
+      "seconds": 2032,
+      "text": "Thank you so much for joining us and always remember is that if you have an exit system in place whether you're doing long-term like investing, so over there we have already learned in the first class in monthly pay we are using Vstop. If you have your satellite portfolio, then these weekly moving averages along with your Vstop can do wonders when it comes to exits. Thank you so much for joining us. Hope to see in the next class of technical analysis for long-term investors. Jai Hind."
+    }
+  ]
+}

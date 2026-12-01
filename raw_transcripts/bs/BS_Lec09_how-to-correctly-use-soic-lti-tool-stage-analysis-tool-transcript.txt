@@ -1,0 +1,314 @@
+﻿How to correctly use SOIC LTI Tool & Stage Analysis Tool
+L4- When to Hold, Buy & Sell using Technicals for Long Term!
+============================================================
+
+[00:02]
+Hi investors, welcome to SOIC technical analysis course. And what I'll do is
+that in this session, we'll be talking about the SOIC long-term indicators and
+the SOIC stage indicators. And what is to be done with both of them? And what
+are the custom tools, what are the custom ratios that you can set in both of
+them and what are the settings that we have to follow.
+
+[00:22]
+So I'll take multiple examples and hopefully after those multiple examples, the
+use case of SOIC LTI will become extremely clear to you and we'll take a lot of
+business case studies so that we are able to basically recognize the use case
+case. So I'll just turn the camera off so that you're able to fully see the
+screen and yeah with this let's start. So first thing is Once you receive the
+access to SOIC long term indicator or SOIC LTI, one thing that you have to
+remember is that you will see it in invite only scripts.
+
+[00:54]
+Suppose if you have recently subscribed to the SOIC LTI, then you also have to
+realize that you need to enter your trading view channel ID name and I'll give
+you ID name exactly down at trading view come so there are two indicators that
+we have made one is S O I C long term indicator and second is S O I C stage
+indicator so first let's start with S O I C stage indicator because this will
+give you an idea is that what stage is the stop and I'll show you the use case
+of this.
+
+[01:25]
+So let me open a stop by the name of Narayana Hathayalai over there and let me
+just open the weekly charts first and here is stage indicator so I've already
+applied the indicator so I'm just using it over here and what I'll do is that
+I'll open it right?
+
+[01:40]
+So once you look at the SOIC stage indicator so first thing that you will find
+is that so this indicator is made after inspiration from like the secret from
+profiting from bull and bear markets because this indicator clubs we stop
+relative strength versus the underlying benchmark and these are the indicators
+that I will show you how you can sort of get an idea which stage are we in. So
+this is comparative symbol. So suppose if I want to compare, let's say if I own
+a bank, right? If I want to learn the comparison of the bank from any other
+index, I can just simply change the indicator.
+
+[02:16]
+So in comparative strength, there are lengths which are set. Now suppose
+basically you are looking at weekly charts let's assume a weekly charts the
+cream you're at a shorter term time horizon to weekly charts maake up sm a
+length caner okay you can just turn it to 52. Right? It automatically sets to 12
+on monthly So why 52? Because this is comparison as compared to last one year.
+If the company has a listing history and if the background turns to green like
+the case of Narendra and Narendra, it means that the company is outperforming
+nifty right now.
+
+[02:51]
+It simply means that if the background is green, then it means relative strength
+is better than nifty of this particular stock. If the background turns red, it
+means relative strength is inferior to nifty as of now. So this is the first
+simple meaning that is relative strength. Second is V stop settings. So V stop
+settings you can sort of change from here but keep it as 10 only don't like like
+your change too much. So multiplier may I suggest you have to get 2 or 2.5.
+
+[03:21]
+So multiply either you can keep it as 2 or 2.5 and also to remember is that so
+basically this is with the Vstop Then third thing that you have to realize is
+that over here is that high settings. So high settings is basically look back
+period. So you can also remove this, you can use this. So basically whenever a
+stock hits 52 week high, then you will see this triangle coming. So this is what
+the high setting means. So this is something that can be used, this is something
+that can be removed. So again it's up to you totally because style maya ke you
+can sort of go about these things.
+
+[03:59]
+So jaisa agar me go high settings remove kanya so I can just simply click on
+shapes and remove this and also for S Y C LTI, for V stop, I can simply change
+the area like so I can make it into a line, I can make it into a dotted area, I
+can do whatever shape that I want to use, right? Cross because at the home,
+let's say, he may be lying. Let him just for simplicity. All right, over here.
+So basically what is, so I see stage indicator is teaching you where our weekly
+charts from the graph. So basically suppose someone has a shorter term time
+horizon, right?
+
+[04:38]
+So whenever it turns green, so it means that first the buy is getting triggered
+and buy cup trigger, you see this. So buy gets triggered when both volatility
+stop turn green, volatility stop turns positive and secondly the relative
+strength turns positive versus nifty. So this is when the buy gets triggered,
+you can just check over here, right? Here buy trigger is done, right?
+
+[05:04]
+Then here you can see the V stop is accelerating again there is a purchase
+you'll see that basically whenever there's a buy always relative strength and V
+stop both have to be positive and always you see it is usually followed by very
+high volumes. Now we'll be taking the high volumes. Right. Cell cup trigger or
+that simple rule of selling is, is that when we stop turns negative. So whenever
+we stop turns negative along with, along with relative strength of the stock
+falling, then it gives a sell signal.
+
+[05:36]
+So the idea is if you're looking at businesses which are cyclical and you need
+to have an exit strategy in place, then SOIC stage indicator on a weekly charts
+will help you a lot. Like there is a business here called RK Forge. There is a
+cyclical business. We don't know when the forging companies will stop doing well
+because the US can have a recessionary environment. So in such setups, this tool
+can help you a lot. In setups like Ador welding, cyclical business end. We don't
+know till how long the Kpex demand continues. Again, this will help you.
+
+[06:08]
+It will stop you out of the companies whenever they go through an accelerated
+downtrend or basically even slightly sideways trend. But this is purely meant
+for those who have shorter term time horizons. If you take it on a monthly
+chart, then you will see again it will act like S O I C long term indicators and
+it will rarely give you exits until or unless something bad happens. So now you
+can also put alerts on this. So this is with S O I C stage indicator, which is
+the first one. Or we use case if you want to check, then here in the case of
+equity, equity small finance bank.
+
+[06:40]
+And you will see weekly or monthly charts like buying over here. So I can just
+simply change the lines into crosses and you will see that the purchase got
+triggered at 56 rupees right all thomasa is going to find that the whole way
+suppose if I have a very solid conviction stock but my monthly to the key room
+but my weekly pay be a kick nuzzle is a tough key weekly okay, so that I may
+start coming week like weekly we have a big will see that the exponential moving
+average has started moving up and volumes have slowly started building. V stop
+is positive, relative strength is increasing.
+
+[07:16]
+So basically this is time series analysis. Basically you're trying to optimize
+the odds in your favor. If these three four things are meeting, so time series
+may I can go to a shorter time duration and I can end up purchasing the stock,
+whatever stock it is. But again, I have to see whatever business that I'm
+looking at.
+
+[07:45]
+And you will see as the like as Vstop accelerates so you see whenever there is
+consolidation Vstop BX sideways trend may change and the moment the price
+accelerates along with building volumes along with relative strength you see
+that the Vstop also like starts forming higher highs and you will see that the
+VSTOP also starts going up right you'll always see this right so again this is
+this is just the way to maximize your odds this is with SOIC long-term indicator
+right stage indicator here in the case of living financial services so living
+financial services may be weekly again here the 278, again buying got triggered.
+
+[08:24]
+Let's do it on the monthly basis. So in the monthly basis, your buy has been
+triggered since what? Let's take it from the upper candle. 196. Again, this is
+an example of that. And then you can see even on weekly charts, is that when the
+EMA again starts going up 30 weekly exponential moving average. So again, you
+can take a mixture of these three things, you can combine it with these
+indicators if you are doing it on a shorter term like time horizon. So this is
+with the SOIC stage indicator. Now coming to the other one that is SOIC
+long-term indicator.
+
+[08:57]
+Now SOIC long-term indicator mein 4-5 chawal cheezin jo aapko sikhne waliye jo
+humne poora course kar hai entire learning of the course are there in one S O I
+C LTI indicator. So let's assume let's say let's say I open a business and as I
+said, there are many good ones. So let me open a business, let's say by the name
+of Appcotex open, so let's say I open up business, let's say ICICI bang just to
+simplify things. Now over here, if I just put SOIC long term indicator and I go
+to monthly charts. So, SOIC long term indicator if I just go to changes and if I
+go to inputs.
+
+[09:41]
+So you will find that there is an RSI and RSI may 14 you have to keep it by
+default length right because of 14 periods RSI is calculated. So, you can read
+the book by Mr. James Wilder who gave the concept so in RSI, the bi-signal is
+always 45, right? You have to keep the bi-signal as 45 ADX, you can use or not
+choose to use. I'll explain it both. If you do it, if you take ADX to 0, it will
+remove itself. If you choose to use ADX, so put it as 20. You can keep it in the
+comparative symbol. Same idea that by length default 52, 12 on monthly.
+
+[10:25]
+If you're looking at weekly charts, then like 52 will go. If you're doing
+monthly charts, then it will come to 12. In these top settings, you can use
+length as 10 monthly length be 10 and multiplier as 2 or either 2.5 then again
+parabolic sr that is parabolic sr 0.02 0.05 as increment max value as 0.2 The
+moment you click on OK or yeah, why high settings is 52 week high. So again, for
+monthly, you use it as well. 52 weeks means one year, right? Monthly, 12 months
+is one year. The moment you turn it to OK.
+
+[10:58]
+Now, over here, just look at the difference is that this parabolic SAR is shown
+as a flag and these flags are asking you to sort of average up.
+
+[11:09]
+If again if you have done L3 of SOIC course then you will know how to value a
+company and if you think valuations are reasonable and your technicals are also
+telling you to average up so again tranches have been taken there's been a
+tranche here, one tranche here, one tranche here one here and four tranches have
+been built in position then whenever it goes to a sideways trend or a little
+down trend so basically your parabolic sr won't ask you to sort of average the
+stop. So what are the buying conditions in SOIC long term indicator? First is
+RSI crossing 45. Second is ADX crossing 20.
+
+[11:44]
+Third is we stop turning positive. Fourth is relative strength in higher than
+nifty or whatever benchmark that you're using or whatever benchmark that you're
+using. So these are the four key buying signals which get triggered and you can
+look at this. Parabolic SAR will only turn positive once all these four
+conditions are met and Parabolic SIR is for averaging up. But again remember
+before blindly using parabolic SIR, you need to remember that you should be a
+little more validating on the basis of L3. Don't just blindly keep chasing it.
+
+[12:19]
+So one thing that I have to showcase to you is that ADX cases sometimes buy
+signals late. So you can use ADX 20 or you can choose to ignore it as well. If
+you compare it with RSI45 in combination with relative strength and we stop and
+like parabolic as you are used to even then that is also very very good scenario
+but adx case may sometimes late entry be triggered as a singin case may be so
+singin case I think I've been saying a lot of time but again you were in
+consolidation but consolidation we can see that the relative strength has turned
+negative. So you can just check this out.
+
+[12:57]
+The relative strength has become negative here. Now the relative strength has
+started to increase again. And here, if you add ADX 20, then you will again,
+there is nothing here but if you use volatility stop to use, then you will
+actually understand better in life that what is different from ADX. So ADX
+sometimes will trend to V stop but you will not be able to purchase it. It is
+simply because ADX is the average direction. So it is calculation of positive
+direction and the average of negative direction.
+
+[13:29]
+If still because of the pass down trend, average looks bad so ADX won't trigger
+a purchase but if you think that fundamentally that you have done the work well
+and fundamentally you have all the things that are in the parameters you can
+simply go to this and you can turn the ADX 0 and again you will see that this
+ADX will be negative so RSI, relative strength and VSTOP and Parabolic SR these
+four things are more than enough. So adx you can turn it to zero and adx of 20
+use curse up there just as a confirmation sign that the average direction has
+really turned positive.
+
+[14:03]
+But if you look at the volumes over there, then the volumes are building, right?
+And also your parabolic SAR is trending, your relative strength is doing well,
+your RSI is doing well, right? It's above 45. And again, a buying decision gets
+sort of triggered so this is the way to use syc LTI indicator ADX you can use or
+choose to ignore it but you can keep it as 0 as well but ADX you can use as 20
+just for confirmation like ADX is still showing negative so you can see that
+when ADX is positive so again it means that the setup has become really really
+strong right now.
+
+[14:43]
+So currently I'm just removing ADX out of this so that our confusion gets
+solved. So, why is it still negative? So, fully this solves the doubt. This
+explains you the use case of SOIC long-term indicators. Over and now the company
+has done really well and monthly charts like S.Y.C.L.T.I. You could have kept on
+averaging up in a peaceful direction right? You could have averaged it in peace
+without any sort of problem right? So again volumes are good, monthly chart is
+good, relative strength is good, parabolic is good, Vstop is good, RSI is above
+45 right? So simply you can choose to do these.
+
+[15:25]
+Basically use this tool for such purpose. Same example I will use again. Simple
+use case again similarly if I come to Shivalik bi-metal over here again same use
+case you will find noise free compounding because your selling signal is intact
+like whenever a sell gets triggered So here I see in the TV's case, TV's
+laboratories in the TV's case, just like you were taken out of the downtrend and
+recently relative strength has become the positive of the TV's, so again worth
+tracking What is happening in the business? It is possible because the base of
+last year has been reduced.
+
+[16:04]
+Again, the company might start reporting good growth. But again, we need to have
+a valuation mindset. Then if we use such tools, our hit rates will go through
+the roof. Except for the case of the South Indian Bank. South Indian Bank's case
+did stop you out. And again, weekly charts, if I just look at it. So again,
+weekly charts, there was a sell and now a buying got triggered. And also it's
+with parabolic SIR, higher relative strength, good volumes and also fundamental
+news that a new MD has been filed with RBI and it will be revealed soon.
+
+[16:37]
+So this is the use case of SOIC LTI when mixed with fundamentals you will become
+an unstoppable machine basically it will help you to sort of basically manage
+risk and also because this is the first candle of we stopped earning positive so
+looks very very interesting right so this is a use case of s o I c l t I s o I c
+stage analysis hopefully there will be no confusion after this and hopefully you
+understand key settings use kharong may personally adx zero karke chalron but a
+kisi ko adx 20 use khan hai to you can use it But that will give you a very late
+confirmation.
+
+[17:11]
+So this is why I am using it as 0 right now. Because we have mixed parabolic SCR
+and other tools with it. Right. So hopefully it is very well understood and
+hopefully you will apply this in your learning journey. So I'll just turn the
+camera on and over here. So with this, I'll just conclude Keep comparative
+strength. You can use. Then we use so I saw that RSI use or a relative strength
+user a V stop use or a parabolic SCR user.
+
+[17:36]
+ADX is something that you can make it optional in your SOIC long term indicator
+or SOIC stage analysis with relative strength and like the volatility stop are
+the combination of both So hopefully your doubts are clear and hopefully see you
+in those sessions of SOIC membership. Thank you so much for watching this. And
+if your doubts are clear, just drop a helios in the comment section of the
+course and if you are watching on YouTube, then drop a helios on YouTube. And
+for those who have subscribed to SOIC membership for one year, for them, it's
+like a separate subscription.
+
+[18:10]
+For those who are three year members, it is included in your membership. And
+also even for one year subscribers, the value is much higher than whatever the
+subscription amount is because you basically have to pay a trading beauty
+because all indicators get clubbed in one. And how to open it? Just remember,
+invite only scripts. Thank you so much for joining us. Hopefully real life use
+case with multiple case studies, you are able to understand right now. Hopefully
+real life use case with multiple case studies you are able to understand right
+now. Thank you so much for joining us once again.
+
+[18:38]
+Hope to see you in the next session. Jai Hind.

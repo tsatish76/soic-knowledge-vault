@@ -40,6 +40,7 @@ Within the **TVGP (Theme, Valuation, Growth, Promoter)** framework, this module 
     <p class="lecture-focus">Hunting 14 &quot;NEW&quot; catalysts, S-curves, value-chain bottlenecks, and Scan Match + 2-4-6-8 sizing</p>
     <div class="lecture-links">
       <a class="lecture-btn primary" href="./FAS_Lec01_Report">📖 Read Report →</a>
+      <a class="lecture-btn secondary" href="/transcripts/fas/FAS_Lec01">🎙️ Transcript</a>
     </div>
   </div>
   <div class="lecture-card">
@@ -54,6 +55,7 @@ Within the **TVGP (Theme, Valuation, Growth, Promoter)** framework, this module 
     <p class="lecture-focus">Industry-first Stage 2 scans, StockScans quantitative breakouts, full-text PDF/PPT search, and P2P peer selection</p>
     <div class="lecture-links">
       <a class="lecture-btn primary" href="./FAS_Lec02_Report">📖 Read Report →</a>
+      <a class="lecture-btn secondary" href="/transcripts/fas/FAS_Lec02">🎙️ Transcript</a>
     </div>
   </div>
   <div class="lecture-card">
@@ -68,6 +70,7 @@ Within the **TVGP (Theme, Valuation, Growth, Promoter)** framework, this module 
     <p class="lecture-focus">Global Stage 2 scans (TradingView, IBD 50), Perplexity Max weekly automation, and Substack/X deep dives</p>
     <div class="lecture-links">
       <a class="lecture-btn primary" href="./FAS_Lec03_Report">📖 Read Report →</a>
+      <a class="lecture-btn secondary" href="/transcripts/fas/FAS_Lec03">🎙️ Transcript</a>
     </div>
   </div>
   <div class="lecture-card">
@@ -83,6 +86,7 @@ Within the **TVGP (Theme, Valuation, Growth, Promoter)** framework, this module 
     <p class="lecture-focus">Free Screener.in CANSLIM queries, volume rocketing, MarketSmith Blue Dot, 26W/21D RS, and Google Alerts</p>
     <div class="lecture-links">
       <a class="lecture-btn primary" href="./FAS_Lec04_Report">📖 Read Report →</a>
+      <a class="lecture-btn secondary" href="/transcripts/fas/FAS_Lec04">🎙️ Transcript</a>
     </div>
   </div>
   <div class="lecture-card">
@@ -97,6 +101,7 @@ Within the **TVGP (Theme, Valuation, Growth, Promoter)** framework, this module 
     <p class="lecture-focus">Defining the framework first via Weinstein 30W/40W EMA stages, O&#x27;Neil price-volume matrix, and tightening patterns</p>
     <div class="lecture-links">
       <a class="lecture-btn primary" href="./FAS_Lec05_Report">📖 Read Report →</a>
+      <a class="lecture-btn secondary" href="/transcripts/fas/FAS_Lec05">🎙️ Transcript</a>
     </div>
   </div>
 </div>

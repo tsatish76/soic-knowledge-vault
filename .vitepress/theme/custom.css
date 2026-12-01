@@ -239,9 +239,19 @@
     font-size: 0.86rem !important;
   }
 
-  .VPSidebarItem.is-active > .item .text {
+  .VPSidebarItem.is-active > .item .text,
+  .VPSidebarItem.level-0.has-active > .item .text {
     color: var(--vp-c-brand-1, #10b981) !important;
     font-weight: 600 !important;
+  }
+
+  /* Compact, scannable accordion spacing (especially for Transcripts 7-course list) */
+  .VPSidebarItem.level-0 {
+    padding-bottom: 10px !important;
+  }
+
+  .VPSidebarItem.level-0.collapsed {
+    padding-bottom: 4px !important;
   }
 
   /* Option A2: Collapsed Mini-Rail State */
@@ -289,14 +299,30 @@
 
   .VPDoc.has-sidebar .content-container {
     max-width: 1060px !important;
+    margin: 0 auto !important;
   }
 
   .VPDoc:not(.has-sidebar) .content-container {
     max-width: 1180px !important;
+    margin: 0 auto !important;
   }
 }
 
 @media (min-width: 1440px) {
+  /* Anchor sidebar cleanly to left edge across ultra-wide monitors so resizer and centered docks stay aligned */
+  .VPSidebar {
+    padding-left: 20px !important;
+    padding-right: 16px !important;
+    width: var(--vp-sidebar-width) !important;
+  }
+  .VPContent.has-sidebar {
+    padding-left: var(--vp-sidebar-width) !important;
+    padding-right: 0 !important;
+  }
+  .VPSidebar .group {
+    width: 100% !important;
+  }
+
   html.sidebar-collapsed .VPSidebar {
     padding-left: 6px !important;
     padding-right: 6px !important;

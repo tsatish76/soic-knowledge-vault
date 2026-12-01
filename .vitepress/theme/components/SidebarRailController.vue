@@ -2,6 +2,7 @@
 import { ref, computed, onMounted, onUnmounted, watch, nextTick } from 'vue'
 import { useRoute, inBrowser } from 'vitepress'
 import { useSidebar } from 'vitepress/theme'
+import manifestData from '../../transcripts-manifest.json'
 
 const route = useRoute()
 const { sidebarGroups } = useSidebar()
@@ -14,8 +15,34 @@ const isDragging = ref(false)
 const hoveredItem = ref(null)
 const tooltipStyle = ref({ top: '0px', left: '0px' })
 
-// Extract items for the mini-rail from active sidebar groups
+const TRANSCRIPT_COURSE_ORDER = ['chk', 'cc', 'fa', 'vp', 'bf', 'bs', 'fas']
+const TRANSCRIPT_COURSE_LABELS = {
+  chk: { code: 'CHK', name: 'TVGP Framework Checklist' },
+  cc: { code: 'CC', name: 'TVGP Crash Course' },
+  fa: { code: 'FA', name: 'Fundamental Analysis' },
+  vp: { code: 'V&P', name: 'Valuation & Strategy' },
+  bf: { code: 'BF', name: 'Behavioural Finance' },
+  bs: { code: 'BS', name: 'Buy Sell' },
+  fas: { code: 'FAS', name: 'Filter A Stock' }
+}
+
+const isTranscriptsMode = computed(() => route.path.startsWith('/transcripts'))
+
+const activeTranscriptSub = computed(() => {
+  const m = route.path.match(/^\/transcripts\/([a-z0-9]+)\//i)
+  return m ? m[1].toLowerCase() : null
+})
+
+function isLinkActive(link) {
+  if (!link || !inBrowser) return false
+  const cur = route.path.replace(/\.html$/, '').replace(/\/$/, '')
+  const tgt = link.replace(/\.html$/, '').replace(/\/$/, '')
+  return cur === tgt
+}
+
+// Mini-rail items for regular Course pages (/courses/...)
 const miniRailItems = computed(() => {
+  if (isTranscriptsMode.value) return []
   if (!sidebarGroups.value || sidebarGroups.value.length === 0) return []
 
   const list = []
@@ -24,7 +51,6 @@ const miniRailItems = computed(() => {
     if (!group || !group.items) return
 
     group.items.forEach(item => {
-      // Check if it's Overview (D3)
       if (/overview|\(D3\)/i.test(item.text)) {
         list.push({
           type: 'overview',
@@ -33,9 +59,7 @@ const miniRailItems = computed(() => {
           link: item.link,
           isActive: isLinkActive(item.link)
         })
-      }
-      // Check if it's Summary Reference Cards (D2)
-      else if (/summary|\(D2\)/i.test(item.text)) {
+      } else if (/summary|\(D2\)/i.test(item.text)) {
         list.push({
           type: 'summary',
           badge: 'D2',
@@ -43,9 +67,7 @@ const miniRailItems = computed(() => {
           link: item.link,
           isActive: isLinkActive(item.link)
         })
-      }
-      // Check if it's Detailed Lecture Reports (D1) or nested groups
-      else if (item.items && item.items.length > 0) {
+      } else if (item.items && item.items.length > 0) {
         item.items.forEach((child, index) => {
           const lecMatch = child.text.match(/Lec\s*(\d+)/i)
           const lecNum = lecMatch
@@ -60,10 +82,7 @@ const miniRailItems = computed(() => {
           })
         })
       } else if (item.link) {
-        // Standalone links (e.g. Verification Queue, Transcripts Library)
-        const shortCode = /transcript/i.test(item.text)
-          ? 'TR'
-          : /verification/i.test(item.text)
+        const shortCode = /verification/i.test(item.text)
           ? 'QA'
           : item.text.replace(/^[^\w\d]+/, '').slice(0, 2).toUpperCase()
         list.push({
@@ -80,6 +99,53 @@ const miniRailItems = computed(() => {
   return list
 })
 
+// Mini-rail items for Transcripts mode (/transcripts/...)
+const transcriptHubItem = computed(() => ({
+  type: 'hub',
+  badge: 'HUB',
+  fullTitle: 'Transcripts Library (All Courses)',
+  link: '/transcripts/',
+  isActive: isLinkActive('/transcripts/')
+}))
+
+const activeTranscriptLectures = computed(() => {
+  const sub = activeTranscriptSub.value
+  if (!sub || !manifestData[sub]) return []
+
+  const meta = TRANSCRIPT_COURSE_LABELS[sub] || { code: sub.toUpperCase(), name: sub.toUpperCase() }
+  return manifestData[sub].map((t, idx) => {
+    const m = t.lectureId.match(/lec(\d+)/i)
+    const num = m ? m[1].padStart(2, '0') : String(idx + 1).padStart(2, '0')
+    const cleanTitle = String(t.lectureTitle || '')
+      .replace(/^\d{2}\.\d{2}\.\d{2}\s+/, '')
+      .replace(/\s*\|\s*/g, ' — ')
+      .trim()
+
+    return {
+      type: 'lecture',
+      badge: num,
+      fullTitle: `${meta.code} · Lec ${num}: ${cleanTitle}`,
+      link: t.pageUrl,
+      isActive: isLinkActive(t.pageUrl)
+    }
+  })
+})
+
+const transcriptCourseJumpers = computed(() => {
+  return TRANSCRIPT_COURSE_ORDER.filter(sub => manifestData[sub] && manifestData[sub].length > 0).map(sub => {
+    const meta = TRANSCRIPT_COURSE_LABELS[sub]
+    const first = manifestData[sub][0]
+    return {
+      type: 'course',
+      sub,
+      badge: meta.code,
+      fullTitle: `${meta.name} (${manifestData[sub].length} transcripts)`,
+      link: first.pageUrl,
+      isActive: activeTranscriptSub.value === sub
+    }
+  })
+})
+
 const hasTierItems = computed(() =>
   miniRailItems.value.some(i => i.type === 'overview' || i.type === 'summary' || i.type === 'standalone')
 )
@@ -87,13 +153,6 @@ const hasTierItems = computed(() =>
 const hasLectureItems = computed(() =>
   miniRailItems.value.some(i => i.type === 'lecture')
 )
-
-function isLinkActive(link) {
-  if (!link || !inBrowser) return false
-  const cur = route.path.replace(/\.html$/, '').replace(/\/$/, '')
-  const tgt = link.replace(/\.html$/, '').replace(/\/$/, '')
-  return cur === tgt
-}
 
 function toggleCollapse() {
   isCollapsed.value = !isCollapsed.value
@@ -112,6 +171,10 @@ function applySidebarState() {
     localStorage.setItem('soic-sidebar-collapsed', 'true')
     siblingGroups.forEach(g => {
       g.style.setProperty('display', 'none', 'important')
+    })
+    nextTick(() => {
+      const activeBadge = document.querySelector('.soic-mini-rail .is-active')
+      activeBadge?.scrollIntoView({ block: 'nearest' })
     })
   } else {
     document.documentElement.classList.remove('sidebar-collapsed')
@@ -178,7 +241,6 @@ function onKeydown(e) {
   }
 }
 
-// Attach native HTML title attributes to all sidebar links so full titles are accessible
 function enrichSidebarItemTitles() {
   if (!inBrowser) return
   nextTick(() => {
@@ -193,6 +255,7 @@ function enrichSidebarItemTitles() {
 }
 
 watch(() => route.path, () => {
+  hoveredItem.value = null
   nextTick(() => {
     applySidebarState()
     enrichSidebarItemTitles()
@@ -232,7 +295,9 @@ onUnmounted(() => {
   <div class="soic-sidebar-controller" :class="{ 'is-collapsed': isCollapsed }">
     <!-- Top Bar in Expanded Mode -->
     <div v-if="!isCollapsed" class="soic-expanded-topbar">
-      <div class="sidebar-heading">Vault Navigation</div>
+      <div class="sidebar-heading">
+        {{ isTranscriptsMode ? 'Audio Transcripts' : 'Vault Navigation' }}
+      </div>
       <button
         class="soic-collapse-btn"
         @click="toggleCollapse"
@@ -248,9 +313,9 @@ onUnmounted(() => {
       </button>
     </div>
 
-    <!-- Mini-Rail Dock in Collapsed Mode (Option A2) -->
+    <!-- Mini-Rail Dock in Collapsed Mode -->
     <div v-else class="soic-mini-rail">
-      <!-- Expand Button at top of dock (PanelLeftOpen SVG) -->
+      <!-- Expand Button at top of dock -->
       <button
         class="soic-expand-btn"
         @click="toggleCollapse"
@@ -264,71 +329,36 @@ onUnmounted(() => {
         </svg>
       </button>
 
-      <div v-if="hasTierItems" class="rail-divider"></div>
-
-      <!-- D3 (Overview), D2 (Summary Reference Cards), & Standalone Short Form Tiles -->
-      <div v-if="hasTierItems" class="rail-tier-group">
-        <template v-for="item in miniRailItems" :key="item.link">
-          <!-- Short-form D3 Overview Badge (Compass/Map Vector SVG) -->
-          <a
-            v-if="item.type === 'overview'"
-            :href="item.link"
-            class="rail-badge action-badge d3-badge"
-            :class="{ 'is-active': item.isActive }"
-            @mouseenter="onHoverBadge($event, item)"
-            @mouseleave="onLeaveBadge"
-            aria-label="Sub-Course Overview (D3)"
-          >
-            <svg class="tier-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="9" />
-              <polygon points="15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5 15.5 8.5" />
-            </svg>
-            <span class="badge-code">D3</span>
-          </a>
-
-          <!-- Short-form D2 Summary Reference Cards Badge (Zap Vector SVG) -->
-          <a
-            v-else-if="item.type === 'summary'"
-            :href="item.link"
-            class="rail-badge action-badge d2-badge"
-            :class="{ 'is-active': item.isActive }"
-            @mouseenter="onHoverBadge($event, item)"
-            @mouseleave="onLeaveBadge"
-            aria-label="Summary Reference Cards (D2)"
-          >
-            <svg class="tier-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
-            </svg>
-            <span class="badge-code">D2</span>
-          </a>
-
-          <!-- Standalone Tile (Transcripts Library / Verification Queue) -->
-          <a
-            v-else-if="item.type === 'standalone'"
-            :href="item.link"
-            class="rail-badge action-badge standalone-badge"
-            :class="{ 'is-active': item.isActive }"
-            @mouseenter="onHoverBadge($event, item)"
-            @mouseleave="onLeaveBadge"
-            :aria-label="item.fullTitle"
-          >
-            <svg class="tier-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
-            </svg>
-            <span class="badge-code">{{ item.badge }}</span>
-          </a>
-        </template>
-      </div>
-
-      <template v-if="hasLectureItems">
+      <!-- TRANSCRIPTS MODE MINI-RAIL -->
+      <template v-if="isTranscriptsMode">
         <div class="rail-divider"></div>
-        <div class="rail-section-tag">LECS</div>
 
-        <!-- D1 Detailed Lectures (01, 02, 03, ...) Short Form Badges -->
-        <div class="rail-lectures-scroll">
-          <template v-for="item in miniRailItems" :key="item.link">
+        <!-- HUB Tile -->
+        <a
+          :href="transcriptHubItem.link"
+          class="rail-badge action-badge d3-badge"
+          :class="{ 'is-active': transcriptHubItem.isActive }"
+          @mouseenter="onHoverBadge($event, transcriptHubItem)"
+          @mouseleave="onLeaveBadge"
+          aria-label="Transcripts Library Hub"
+        >
+          <svg class="tier-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z" />
+            <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+            <line x1="12" x2="12" y1="19" y2="22" />
+          </svg>
+          <span class="badge-code">HUB</span>
+        </a>
+
+        <!-- Active Course Lecture Numbers (when reading a lecture) -->
+        <template v-if="activeTranscriptLectures.length > 0">
+          <div class="rail-divider"></div>
+          <div class="rail-section-tag">{{ TRANSCRIPT_COURSE_LABELS[activeTranscriptSub]?.code || 'LECS' }}</div>
+
+          <div class="rail-lectures-scroll">
             <a
-              v-if="item.type === 'lecture'"
+              v-for="item in activeTranscriptLectures"
+              :key="item.link"
               :href="item.link"
               class="rail-badge lecture-badge"
               :class="{ 'is-active': item.isActive }"
@@ -338,8 +368,104 @@ onUnmounted(() => {
             >
               <span>{{ item.badge }}</span>
             </a>
+          </div>
+        </template>
+
+        <!-- Course Selector Switcher Pills -->
+        <div class="rail-divider"></div>
+        <div class="rail-section-tag">CRS</div>
+
+        <div class="rail-lectures-scroll">
+          <a
+            v-for="c in transcriptCourseJumpers"
+            :key="c.sub"
+            :href="c.link"
+            class="rail-badge course-jump-badge"
+            :class="{ 'is-active': c.isActive }"
+            @mouseenter="onHoverBadge($event, c)"
+            @mouseleave="onLeaveBadge"
+            :aria-label="c.fullTitle"
+          >
+            <span>{{ c.badge }}</span>
+          </a>
+        </div>
+      </template>
+
+      <!-- COURSE MODE MINI-RAIL -->
+      <template v-else>
+        <div v-if="hasTierItems" class="rail-divider"></div>
+
+        <!-- D3 (Overview), D2 (Summary Reference Cards), & Standalone Short Form Tiles -->
+        <div v-if="hasTierItems" class="rail-tier-group">
+          <template v-for="item in miniRailItems" :key="item.link">
+            <a
+              v-if="item.type === 'overview'"
+              :href="item.link"
+              class="rail-badge action-badge d3-badge"
+              :class="{ 'is-active': item.isActive }"
+              @mouseenter="onHoverBadge($event, item)"
+              @mouseleave="onLeaveBadge"
+              aria-label="Sub-Course Overview (D3)"
+            >
+              <svg class="tier-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <polygon points="15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5 15.5 8.5" />
+              </svg>
+              <span class="badge-code">D3</span>
+            </a>
+
+            <a
+              v-else-if="item.type === 'summary'"
+              :href="item.link"
+              class="rail-badge action-badge d2-badge"
+              :class="{ 'is-active': item.isActive }"
+              @mouseenter="onHoverBadge($event, item)"
+              @mouseleave="onLeaveBadge"
+              aria-label="Summary Reference Cards (D2)"
+            >
+              <svg class="tier-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+              </svg>
+              <span class="badge-code">D2</span>
+            </a>
+
+            <a
+              v-else-if="item.type === 'standalone'"
+              :href="item.link"
+              class="rail-badge action-badge standalone-badge"
+              :class="{ 'is-active': item.isActive }"
+              @mouseenter="onHoverBadge($event, item)"
+              @mouseleave="onLeaveBadge"
+              :aria-label="item.fullTitle"
+            >
+              <svg class="tier-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+              </svg>
+              <span class="badge-code">{{ item.badge }}</span>
+            </a>
           </template>
         </div>
+
+        <template v-if="hasLectureItems">
+          <div class="rail-divider"></div>
+          <div class="rail-section-tag">LECS</div>
+
+          <div class="rail-lectures-scroll">
+            <template v-for="item in miniRailItems" :key="item.link">
+              <a
+                v-if="item.type === 'lecture'"
+                :href="item.link"
+                class="rail-badge lecture-badge"
+                :class="{ 'is-active': item.isActive }"
+                @mouseenter="onHoverBadge($event, item)"
+                @mouseleave="onLeaveBadge"
+                :aria-label="item.fullTitle"
+              >
+                <span>{{ item.badge }}</span>
+              </a>
+            </template>
+          </div>
+        </template>
       </template>
     </div>
 
@@ -352,7 +478,7 @@ onUnmounted(() => {
       title="Drag to resize sidebar • Double-click to reset"
     ></div>
 
-    <!-- Floating Tooltip Card for Mini-Rail Badges (Fixed Positioning) -->
+    <!-- Floating Tooltip Card for Mini-Rail Badges -->
     <Teleport to="body">
       <div
         v-if="isCollapsed && hoveredItem"
@@ -363,8 +489,8 @@ onUnmounted(() => {
           <span
             class="tooltip-badge"
             :class="{
-              'd3-tag': hoveredItem.type === 'overview',
-              'd2-tag': hoveredItem.type === 'summary'
+              'd3-tag': hoveredItem.type === 'overview' || hoveredItem.type === 'hub',
+              'd2-tag': hoveredItem.type === 'summary' || hoveredItem.type === 'course'
             }"
           >
             {{ hoveredItem.badge }}
@@ -375,8 +501,14 @@ onUnmounted(() => {
                 ? 'Sub-Course Overview'
                 : hoveredItem.type === 'summary'
                 ? 'Summary Reference Cards'
+                : hoveredItem.type === 'hub'
+                ? 'Transcripts Library'
+                : hoveredItem.type === 'course'
+                ? 'Course Transcripts'
                 : hoveredItem.type === 'standalone'
                 ? 'Vault Section'
+                : isTranscriptsMode
+                ? 'Audio Transcript'
                 : 'Detailed Lecture Report'
             }}
           </span>
@@ -543,7 +675,7 @@ onUnmounted(() => {
   line-height: 1;
 }
 
-/* D3 Overview Short Form Badge */
+/* D3 Overview / Hub Badge */
 .d3-badge {
   background: rgba(6, 182, 212, 0.08);
   border: 1px solid rgba(6, 182, 212, 0.24);
@@ -673,6 +805,42 @@ onUnmounted(() => {
   color: #34d399 !important;
   border-color: #10b981 !important;
   box-shadow: inset 0 0 0 1px rgba(52, 211, 153, 0.3);
+}
+
+/* Course Selector Pills (Transcripts Collapsed Rail) */
+.course-jump-badge {
+  width: 42px;
+  height: 30px;
+  border-radius: 7px;
+  background: var(--vp-c-bg-soft, #f8fafc);
+  border: 1px solid var(--vp-c-border, #e2e8f0);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--vp-c-text-2, #475569);
+}
+
+.dark .course-jump-badge {
+  background: rgba(15, 23, 42, 0.75);
+  border-color: #1e293b;
+  color: #94a3b8;
+}
+
+.course-jump-badge:hover {
+  border-color: var(--vp-c-brand-1, #10b981);
+  color: var(--vp-c-brand-1, #10b981);
+}
+
+.course-jump-badge.is-active {
+  background: rgba(245, 158, 11, 0.16) !important;
+  border-color: #f59e0b !important;
+  color: #b45309 !important;
+}
+
+.dark .course-jump-badge.is-active {
+  background: rgba(245, 158, 11, 0.18) !important;
+  border-color: #fbbf24 !important;
+  color: #fde68a !important;
 }
 
 /* Resizer Handle */

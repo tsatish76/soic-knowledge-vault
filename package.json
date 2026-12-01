@@ -12,7 +12,7 @@
     "docs:dev": "node --max-old-space-size=8192 node_modules/vitepress/bin/vitepress.js dev",
     "docs:build": "node --max-old-space-size=8192 node_modules/vitepress/bin/vitepress.js build",
     "docs:preview": "vitepress preview",
-    "sync": "node scripts/sync.js && node scripts/parse_transcripts.js && node scripts/linkify_reports.js",
+    "sync": "node scripts/parse_transcripts.js && node scripts/sync.js && node scripts/linkify_reports.js",
     "parse:transcripts": "node scripts/parse_transcripts.js",
     "linkify": "node scripts/linkify_reports.js",
     "build": "npm run sync && npm run docs:build"

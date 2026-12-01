@@ -130,23 +130,23 @@
               "link": "/courses/cc/CC_Lec02_Report"
             },
             {
-              "text": "Lec 03: Technical Meets Fundamentals: Price-Volume Action, Relative Strength (RS), Stage Analysis, Moving Averages, Volatility Stop (V-Stop) & Exit Strategies for Long-Term Investors (Crash Course Class 5\\)",
+              "text": "Lec 03: Technical Meets Fundamentals: Price-Volume Action, Relative Strength (RS), Stage Analysis, Moving Averages, Volatility Stop (V-Stop) & Exit Strategies for Long-Term Investors (Crash Course Class 5)",
               "link": "/courses/cc/CC_Lec03_Report"
             },
             {
-              "text": "Lec 04: Joining the Financial Statements: Connecting the Income Statement, Balance Sheet & Cash Flow Statement Through Practical Case Studies, Operating Leverage, Working Capital Cycles & Capital Allocation (Crash Course Class 6\\)",
+              "text": "Lec 04: Joining the Financial Statements: Connecting the Income Statement, Balance Sheet & Cash Flow Statement Through Practical Case Studies, Operating Leverage, Working Capital Cycles & Capital Allocation (Crash Course Class 6)",
               "link": "/courses/cc/CC_Lec04_Report"
             },
             {
-              "text": "Lec 05: SOIC Method Explained: Valuation Part 1 — Why Valuations Matter, P/E Re-Rating & De-Rating, Overhang of Overpaying, Intrinsic vs. Transactional Value & Forward P/E (Crash Course Class 7\\)",
+              "text": "Lec 05: SOIC Method Explained: Valuation Part 1 — Why Valuations Matter, P/E Re-Rating & De-Rating, Overhang of Overpaying, Intrinsic vs. Transactional Value & Forward P/E (Crash Course Class 7)",
               "link": "/courses/cc/CC_Lec05_Report"
             },
             {
-              "text": "Lec 06: SOIC Method Explained: Valuation Part 2 — Re-Rating Catalysts, Delayed Gratification, PEG Ratio, EV/EBITDA, Sum-of-the-Parts (SOTP) & Sectoral Multiples (Crash Course Class 8\\)",
+              "text": "Lec 06: SOIC Method Explained: Valuation Part 2 — Re-Rating Catalysts, Delayed Gratification, PEG Ratio, EV/EBITDA, Sum-of-the-Parts (SOTP) & Sectoral Multiples (Crash Course Class 8)",
               "link": "/courses/cc/CC_Lec06_Report"
             },
             {
-              "text": "Lec 07: Valuations Decoded (Valuation Part 3\\) — BAP Portfolio Traps, Capital Cycle, Bull/Bear/Base Modeling, Discounted Cash Flow (DCF), Reverse DCF, Late-Stage Bases & Exit Strategies (Crash Course Class 9\\)",
+              "text": "Lec 07: Valuations Decoded (Valuation Part 3) — BAP Portfolio Traps, Capital Cycle, Bull/Bear/Base Modeling, Discounted Cash Flow (DCF), Reverse DCF, Late-Stage Bases & Exit Strategies (Crash Course Class 9)",
               "link": "/courses/cc/CC_Lec07_Report"
             }
           ]
@@ -195,7 +195,7 @@
               "link": "/courses/chk/CHK_Lec06_Report"
             },
             {
-              "text": "Lec 07: Screening Non-Linear Businesses & Identifying Growth Catalysts [[0:00:06–1:38:43](/transcripts/chk/CHK_Lec07?t=6)]",
+              "text": "Lec 07: Screening Non-Linear Businesses & Identifying Growth Catalysts",
               "link": "/courses/chk/CHK_Lec07_Report"
             },
             {
@@ -248,7 +248,7 @@
               "link": "/courses/fa/FA_Lec01_Report"
             },
             {
-              "text": "Lec 02: Mastering Financial Statements: Balance Sheet, Income Statement Frameworks & Ratios [[0:00:08–2:47:22](/transcripts/fa/FA_Lec02?t=8)]",
+              "text": "Lec 02: Mastering Financial Statements: Balance Sheet, Income Statement Frameworks & Ratios",
               "link": "/courses/fa/FA_Lec02_Report"
             },
             {
@@ -264,7 +264,7 @@
               "link": "/courses/fa/FA_Lec05_Report"
             },
             {
-              "text": "Lec 06: Market Capsule, Sectoral Rotations, Screening Strategies & Q&A Session [[00:00:00–01:57:02](/transcripts/fa/FA_Lec06?t=0)]",
+              "text": "Lec 06: Market Capsule, Sectoral Rotations, Screening Strategies & Q&A Session",
               "link": "/courses/fa/FA_Lec06_Report"
             }
           ]
@@ -346,7 +346,7 @@
               "link": "/courses/vp/VP_Lec05_Report"
             },
             {
-              "text": "Lec 06: Valuation Across Industries: Sector-Specific Multiples, Margin Cycles & Practical Frameworks [[00:00:00–02:31:21](/transcripts/vp/VP_Lec06?t=0)]",
+              "text": "Lec 06: Valuation Across Industries: Sector-Specific Multiples, Margin Cycles & Practical Frameworks",
               "link": "/courses/vp/VP_Lec06_Report"
             },
             {
@@ -384,58 +384,594 @@
     },
     {
       "text": "CHK: TVGP Framework Checklist",
-      "collapsed": false,
+      "collapsed": true,
       "items": [
         {
-          "text": "CHK_Lec01: Class 1 Theme Part 1",
+          "text": "Lec 01: Class 1 Theme Part 1",
           "link": "/transcripts/chk/CHK_Lec01"
         },
         {
-          "text": "CHK_Lec02: Class 2 Theme Part 2",
+          "text": "Lec 02: Class 2 Theme Part 2",
           "link": "/transcripts/chk/CHK_Lec02"
         },
         {
-          "text": "CHK_Lec03: Class 3 Theme Part 3",
+          "text": "Lec 03: Class 3 Theme Part 3",
           "link": "/transcripts/chk/CHK_Lec03"
         },
         {
-          "text": "CHK_Lec04: Class 4 Spotting Growth Businesses Part 1",
+          "text": "Lec 04: Class 4 Spotting Growth Businesses Part 1",
           "link": "/transcripts/chk/CHK_Lec04"
         },
         {
-          "text": "CHK_Lec05: Class 5 Spotting Growth Businesses Part 2",
+          "text": "Lec 05: Class 5 Spotting Growth Businesses Part 2",
           "link": "/transcripts/chk/CHK_Lec05"
         },
         {
-          "text": "CHK_Lec06: Class 6 Bonus: Spotting \"J Curves\"",
+          "text": "Lec 06: Class 6 Bonus: Spotting \"J Curves\"",
           "link": "/transcripts/chk/CHK_Lec06"
         },
         {
-          "text": "CHK_Lec07: Class 7 Screening Non-Linear Businesses",
+          "text": "Lec 07: Class 7 Screening Non-Linear Businesses",
           "link": "/transcripts/chk/CHK_Lec07"
         },
         {
-          "text": "CHK_Lec08: Class 8 Read Management Like A Fund Manager",
+          "text": "Lec 08: Class 8 Read Management Like A Fund Manager",
           "link": "/transcripts/chk/CHK_Lec08"
         },
         {
-          "text": "CHK_Lec09: Class 9 Part 1 Valuations",
+          "text": "Lec 09: Class 9 Part 1 Valuations",
           "link": "/transcripts/chk/CHK_Lec09"
         },
         {
-          "text": "CHK_Lec10: Class 10 Part 2 Valuation",
+          "text": "Lec 10: Class 10 Part 2 Valuation",
           "link": "/transcripts/chk/CHK_Lec10"
         },
         {
-          "text": "CHK_Lec11: Class 11 Part 3 Valuation",
+          "text": "Lec 11: Class 11 Part 3 Valuation",
           "link": "/transcripts/chk/CHK_Lec11"
         },
         {
-          "text": "CHK_Lec12: Class 12 Part 1 Financial Modelling",
+          "text": "Lec 12: Class 12 Part 1 Financial Modelling",
           "link": "/transcripts/chk/CHK_Lec12"
         },
         {
-          "text": "CHK_Lec13: Class 13 Part 2 Financial Modelling",
+          "text": "Lec 13: Class 13 Part 2 Financial Modelling",
+          "link": "/transcripts/chk/CHK_Lec13"
+        }
+      ]
+    },
+    {
+      "text": "CC: TVGP Crash Course",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Class 3 — Finding Multibaggers! Fundamental Analysis",
+          "link": "/transcripts/cc/CC_Lec01"
+        },
+        {
+          "text": "Lec 02: Class 4 — Tools To Find Multibaggers",
+          "link": "/transcripts/cc/CC_Lec02"
+        },
+        {
+          "text": "Lec 03: Class 5 — SOIC Exit Strategies",
+          "link": "/transcripts/cc/CC_Lec03"
+        },
+        {
+          "text": "Lec 04: Class 6 — Joining the Financial Statements",
+          "link": "/transcripts/cc/CC_Lec04"
+        },
+        {
+          "text": "Lec 05: Class 7 — SOIC Method Explained : Valuation Part 1",
+          "link": "/transcripts/cc/CC_Lec05"
+        },
+        {
+          "text": "Lec 06: Class 8 — SOIC Method Explained — Valuation Part 2",
+          "link": "/transcripts/cc/CC_Lec06"
+        },
+        {
+          "text": "Lec 07: Class 9 — Valuations Decoded (Valuations Part 3)",
+          "link": "/transcripts/cc/CC_Lec07"
+        }
+      ]
+    },
+    {
+      "text": "FA: Mastering Fundamental Analysis",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Class 1 Fundamental Analysis",
+          "link": "/transcripts/fa/FA_Lec01"
+        },
+        {
+          "text": "Lec 02: Class 2 Financial Statements",
+          "link": "/transcripts/fa/FA_Lec02"
+        },
+        {
+          "text": "Lec 03: Class 3 Cash Flow Statement",
+          "link": "/transcripts/fa/FA_Lec03"
+        },
+        {
+          "text": "Lec 04: Class 4 How to Filter Epic Stocks",
+          "link": "/transcripts/fa/FA_Lec04"
+        },
+        {
+          "text": "Lec 05: Class 5 Research a Stock from Scratch",
+          "link": "/transcripts/fa/FA_Lec05"
+        },
+        {
+          "text": "Lec 06: Q&A Session",
+          "link": "/transcripts/fa/FA_Lec06"
+        }
+      ]
+    },
+    {
+      "text": "V&P: Corporate Valuation & Strategy",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 02: Why Valuation Matters + Odd Meter!",
+          "link": "/transcripts/vp/VP_Lec02"
+        },
+        {
+          "text": "Lec 03: Art of Business Valuation-Different Methods",
+          "link": "/transcripts/vp/VP_Lec03"
+        },
+        {
+          "text": "Lec 04: How Buffett Actually Invests? Valuation Methods",
+          "link": "/transcripts/vp/VP_Lec04"
+        },
+        {
+          "text": "Lec 05: Portfolio Allocation Approach",
+          "link": "/transcripts/vp/VP_Lec05"
+        },
+        {
+          "text": "Lec 06: Part 1 Valuation Across Industries",
+          "link": "/transcripts/vp/VP_Lec06"
+        },
+        {
+          "text": "Lec 07: Part 2 Finding Intrinsic Value Across Sectors",
+          "link": "/transcripts/vp/VP_Lec07"
+        },
+        {
+          "text": "Lec 08: Part 1 Financial Modelling",
+          "link": "/transcripts/vp/VP_Lec08"
+        },
+        {
+          "text": "Lec 09: Part 2 Financial Modelling",
+          "link": "/transcripts/vp/VP_Lec09"
+        }
+      ]
+    },
+    {
+      "text": "BF: Behavioural Finance",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Part 1: System 1 Can Shake You OUT!!",
+          "link": "/transcripts/bf/BF_Lec01"
+        },
+        {
+          "text": "Lec 02: Part 2: System 2 will Clear the Air",
+          "link": "/transcripts/bf/BF_Lec02"
+        },
+        {
+          "text": "Lec 03: Part 3: Do you suffer from FOMO?!",
+          "link": "/transcripts/bf/BF_Lec03"
+        },
+        {
+          "text": "Lec 04: Part 4: The Power of Incentives",
+          "link": "/transcripts/bf/BF_Lec04"
+        }
+      ]
+    },
+    {
+      "text": "BS: Buy Sell (When to Buy & Sell)",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Holy Grail of Buying & Selling- SOIC Way",
+          "link": "/transcripts/bs/BS_Lec01"
+        },
+        {
+          "text": "Lec 02: Moving Averages, ADX, RSI, Comparative Strength",
+          "link": "/transcripts/bs/BS_Lec02"
+        },
+        {
+          "text": "Lec 03: How Relative Strength combined with VStop used to buy stock!",
+          "link": "/transcripts/bs/BS_Lec03"
+        },
+        {
+          "text": "Lec 04: When to Buy, Pyramid & Sell",
+          "link": "/transcripts/bs/BS_Lec04"
+        },
+        {
+          "text": "Lec 05: Moving Ave - Entry Exit for Satellite PF",
+          "link": "/transcripts/bs/BS_Lec05"
+        },
+        {
+          "text": "Lec 06: Volumes - Power of Volumes Study",
+          "link": "/transcripts/bs/BS_Lec06"
+        },
+        {
+          "text": "Lec 07: When & How to Enter a Stock",
+          "link": "/transcripts/bs/BS_Lec07"
+        },
+        {
+          "text": "Lec 08: Master Sectoral Rotation",
+          "link": "/transcripts/bs/BS_Lec08"
+        },
+        {
+          "text": "Lec 09: How to correctly use SOIC LTI Tool & Stage Analysis Tool",
+          "link": "/transcripts/bs/BS_Lec09"
+        },
+        {
+          "text": "Lec 10: When to Buy a Stock",
+          "link": "/transcripts/bs/BS_Lec10"
+        },
+        {
+          "text": "Lec 11: Different Strategies to Enter Businesses",
+          "link": "/transcripts/bs/BS_Lec11"
+        },
+        {
+          "text": "Lec 12: Framework on How to Sell Stocks",
+          "link": "/transcripts/bs/BS_Lec12"
+        }
+      ]
+    },
+    {
+      "text": "FAS: Filter A Stock",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Identifying Growth Catalysts with StockScans",
+          "link": "/transcripts/fas/FAS_Lec01"
+        },
+        {
+          "text": "Lec 02: Screen Domestic Businesses",
+          "link": "/transcripts/fas/FAS_Lec02"
+        },
+        {
+          "text": "Lec 03: Screen International Businesses",
+          "link": "/transcripts/fas/FAS_Lec03"
+        },
+        {
+          "text": "Lec 04: Tools To Find Epic Stocks",
+          "link": "/transcripts/fas/FAS_Lec04"
+        },
+        {
+          "text": "Lec 05: Learn Stage Analysis to Avoid Falling Knives",
+          "link": "/transcripts/fas/FAS_Lec05"
+        }
+      ]
+    }
+  ],
+  "/transcripts/chk/": [
+    {
+      "text": "🎙️ Transcripts Library",
+      "link": "/transcripts/"
+    },
+    {
+      "text": "CHK: TVGP Framework Checklist",
+      "collapsed": false,
+      "items": [
+        {
+          "text": "Lec 01: Class 1 Theme Part 1",
+          "link": "/transcripts/chk/CHK_Lec01"
+        },
+        {
+          "text": "Lec 02: Class 2 Theme Part 2",
+          "link": "/transcripts/chk/CHK_Lec02"
+        },
+        {
+          "text": "Lec 03: Class 3 Theme Part 3",
+          "link": "/transcripts/chk/CHK_Lec03"
+        },
+        {
+          "text": "Lec 04: Class 4 Spotting Growth Businesses Part 1",
+          "link": "/transcripts/chk/CHK_Lec04"
+        },
+        {
+          "text": "Lec 05: Class 5 Spotting Growth Businesses Part 2",
+          "link": "/transcripts/chk/CHK_Lec05"
+        },
+        {
+          "text": "Lec 06: Class 6 Bonus: Spotting \"J Curves\"",
+          "link": "/transcripts/chk/CHK_Lec06"
+        },
+        {
+          "text": "Lec 07: Class 7 Screening Non-Linear Businesses",
+          "link": "/transcripts/chk/CHK_Lec07"
+        },
+        {
+          "text": "Lec 08: Class 8 Read Management Like A Fund Manager",
+          "link": "/transcripts/chk/CHK_Lec08"
+        },
+        {
+          "text": "Lec 09: Class 9 Part 1 Valuations",
+          "link": "/transcripts/chk/CHK_Lec09"
+        },
+        {
+          "text": "Lec 10: Class 10 Part 2 Valuation",
+          "link": "/transcripts/chk/CHK_Lec10"
+        },
+        {
+          "text": "Lec 11: Class 11 Part 3 Valuation",
+          "link": "/transcripts/chk/CHK_Lec11"
+        },
+        {
+          "text": "Lec 12: Class 12 Part 1 Financial Modelling",
+          "link": "/transcripts/chk/CHK_Lec12"
+        },
+        {
+          "text": "Lec 13: Class 13 Part 2 Financial Modelling",
+          "link": "/transcripts/chk/CHK_Lec13"
+        }
+      ]
+    },
+    {
+      "text": "CC: TVGP Crash Course",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Class 3 — Finding Multibaggers! Fundamental Analysis",
+          "link": "/transcripts/cc/CC_Lec01"
+        },
+        {
+          "text": "Lec 02: Class 4 — Tools To Find Multibaggers",
+          "link": "/transcripts/cc/CC_Lec02"
+        },
+        {
+          "text": "Lec 03: Class 5 — SOIC Exit Strategies",
+          "link": "/transcripts/cc/CC_Lec03"
+        },
+        {
+          "text": "Lec 04: Class 6 — Joining the Financial Statements",
+          "link": "/transcripts/cc/CC_Lec04"
+        },
+        {
+          "text": "Lec 05: Class 7 — SOIC Method Explained : Valuation Part 1",
+          "link": "/transcripts/cc/CC_Lec05"
+        },
+        {
+          "text": "Lec 06: Class 8 — SOIC Method Explained — Valuation Part 2",
+          "link": "/transcripts/cc/CC_Lec06"
+        },
+        {
+          "text": "Lec 07: Class 9 — Valuations Decoded (Valuations Part 3)",
+          "link": "/transcripts/cc/CC_Lec07"
+        }
+      ]
+    },
+    {
+      "text": "FA: Mastering Fundamental Analysis",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Class 1 Fundamental Analysis",
+          "link": "/transcripts/fa/FA_Lec01"
+        },
+        {
+          "text": "Lec 02: Class 2 Financial Statements",
+          "link": "/transcripts/fa/FA_Lec02"
+        },
+        {
+          "text": "Lec 03: Class 3 Cash Flow Statement",
+          "link": "/transcripts/fa/FA_Lec03"
+        },
+        {
+          "text": "Lec 04: Class 4 How to Filter Epic Stocks",
+          "link": "/transcripts/fa/FA_Lec04"
+        },
+        {
+          "text": "Lec 05: Class 5 Research a Stock from Scratch",
+          "link": "/transcripts/fa/FA_Lec05"
+        },
+        {
+          "text": "Lec 06: Q&A Session",
+          "link": "/transcripts/fa/FA_Lec06"
+        }
+      ]
+    },
+    {
+      "text": "V&P: Corporate Valuation & Strategy",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 02: Why Valuation Matters + Odd Meter!",
+          "link": "/transcripts/vp/VP_Lec02"
+        },
+        {
+          "text": "Lec 03: Art of Business Valuation-Different Methods",
+          "link": "/transcripts/vp/VP_Lec03"
+        },
+        {
+          "text": "Lec 04: How Buffett Actually Invests? Valuation Methods",
+          "link": "/transcripts/vp/VP_Lec04"
+        },
+        {
+          "text": "Lec 05: Portfolio Allocation Approach",
+          "link": "/transcripts/vp/VP_Lec05"
+        },
+        {
+          "text": "Lec 06: Part 1 Valuation Across Industries",
+          "link": "/transcripts/vp/VP_Lec06"
+        },
+        {
+          "text": "Lec 07: Part 2 Finding Intrinsic Value Across Sectors",
+          "link": "/transcripts/vp/VP_Lec07"
+        },
+        {
+          "text": "Lec 08: Part 1 Financial Modelling",
+          "link": "/transcripts/vp/VP_Lec08"
+        },
+        {
+          "text": "Lec 09: Part 2 Financial Modelling",
+          "link": "/transcripts/vp/VP_Lec09"
+        }
+      ]
+    },
+    {
+      "text": "BF: Behavioural Finance",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Part 1: System 1 Can Shake You OUT!!",
+          "link": "/transcripts/bf/BF_Lec01"
+        },
+        {
+          "text": "Lec 02: Part 2: System 2 will Clear the Air",
+          "link": "/transcripts/bf/BF_Lec02"
+        },
+        {
+          "text": "Lec 03: Part 3: Do you suffer from FOMO?!",
+          "link": "/transcripts/bf/BF_Lec03"
+        },
+        {
+          "text": "Lec 04: Part 4: The Power of Incentives",
+          "link": "/transcripts/bf/BF_Lec04"
+        }
+      ]
+    },
+    {
+      "text": "BS: Buy Sell (When to Buy & Sell)",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Holy Grail of Buying & Selling- SOIC Way",
+          "link": "/transcripts/bs/BS_Lec01"
+        },
+        {
+          "text": "Lec 02: Moving Averages, ADX, RSI, Comparative Strength",
+          "link": "/transcripts/bs/BS_Lec02"
+        },
+        {
+          "text": "Lec 03: How Relative Strength combined with VStop used to buy stock!",
+          "link": "/transcripts/bs/BS_Lec03"
+        },
+        {
+          "text": "Lec 04: When to Buy, Pyramid & Sell",
+          "link": "/transcripts/bs/BS_Lec04"
+        },
+        {
+          "text": "Lec 05: Moving Ave - Entry Exit for Satellite PF",
+          "link": "/transcripts/bs/BS_Lec05"
+        },
+        {
+          "text": "Lec 06: Volumes - Power of Volumes Study",
+          "link": "/transcripts/bs/BS_Lec06"
+        },
+        {
+          "text": "Lec 07: When & How to Enter a Stock",
+          "link": "/transcripts/bs/BS_Lec07"
+        },
+        {
+          "text": "Lec 08: Master Sectoral Rotation",
+          "link": "/transcripts/bs/BS_Lec08"
+        },
+        {
+          "text": "Lec 09: How to correctly use SOIC LTI Tool & Stage Analysis Tool",
+          "link": "/transcripts/bs/BS_Lec09"
+        },
+        {
+          "text": "Lec 10: When to Buy a Stock",
+          "link": "/transcripts/bs/BS_Lec10"
+        },
+        {
+          "text": "Lec 11: Different Strategies to Enter Businesses",
+          "link": "/transcripts/bs/BS_Lec11"
+        },
+        {
+          "text": "Lec 12: Framework on How to Sell Stocks",
+          "link": "/transcripts/bs/BS_Lec12"
+        }
+      ]
+    },
+    {
+      "text": "FAS: Filter A Stock",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Identifying Growth Catalysts with StockScans",
+          "link": "/transcripts/fas/FAS_Lec01"
+        },
+        {
+          "text": "Lec 02: Screen Domestic Businesses",
+          "link": "/transcripts/fas/FAS_Lec02"
+        },
+        {
+          "text": "Lec 03: Screen International Businesses",
+          "link": "/transcripts/fas/FAS_Lec03"
+        },
+        {
+          "text": "Lec 04: Tools To Find Epic Stocks",
+          "link": "/transcripts/fas/FAS_Lec04"
+        },
+        {
+          "text": "Lec 05: Learn Stage Analysis to Avoid Falling Knives",
+          "link": "/transcripts/fas/FAS_Lec05"
+        }
+      ]
+    }
+  ],
+  "/transcripts/cc/": [
+    {
+      "text": "🎙️ Transcripts Library",
+      "link": "/transcripts/"
+    },
+    {
+      "text": "CHK: TVGP Framework Checklist",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Class 1 Theme Part 1",
+          "link": "/transcripts/chk/CHK_Lec01"
+        },
+        {
+          "text": "Lec 02: Class 2 Theme Part 2",
+          "link": "/transcripts/chk/CHK_Lec02"
+        },
+        {
+          "text": "Lec 03: Class 3 Theme Part 3",
+          "link": "/transcripts/chk/CHK_Lec03"
+        },
+        {
+          "text": "Lec 04: Class 4 Spotting Growth Businesses Part 1",
+          "link": "/transcripts/chk/CHK_Lec04"
+        },
+        {
+          "text": "Lec 05: Class 5 Spotting Growth Businesses Part 2",
+          "link": "/transcripts/chk/CHK_Lec05"
+        },
+        {
+          "text": "Lec 06: Class 6 Bonus: Spotting \"J Curves\"",
+          "link": "/transcripts/chk/CHK_Lec06"
+        },
+        {
+          "text": "Lec 07: Class 7 Screening Non-Linear Businesses",
+          "link": "/transcripts/chk/CHK_Lec07"
+        },
+        {
+          "text": "Lec 08: Class 8 Read Management Like A Fund Manager",
+          "link": "/transcripts/chk/CHK_Lec08"
+        },
+        {
+          "text": "Lec 09: Class 9 Part 1 Valuations",
+          "link": "/transcripts/chk/CHK_Lec09"
+        },
+        {
+          "text": "Lec 10: Class 10 Part 2 Valuation",
+          "link": "/transcripts/chk/CHK_Lec10"
+        },
+        {
+          "text": "Lec 11: Class 11 Part 3 Valuation",
+          "link": "/transcripts/chk/CHK_Lec11"
+        },
+        {
+          "text": "Lec 12: Class 12 Part 1 Financial Modelling",
+          "link": "/transcripts/chk/CHK_Lec12"
+        },
+        {
+          "text": "Lec 13: Class 13 Part 2 Financial Modelling",
           "link": "/transcripts/chk/CHK_Lec13"
         }
       ]
@@ -445,31 +981,299 @@
       "collapsed": false,
       "items": [
         {
-          "text": "CC_Lec01: Class 3 | Finding Multibaggers! Fundamental Analysis",
+          "text": "Lec 01: Class 3 — Finding Multibaggers! Fundamental Analysis",
           "link": "/transcripts/cc/CC_Lec01"
         },
         {
-          "text": "CC_Lec02: Class 4 | Tools To Find Multibaggers",
+          "text": "Lec 02: Class 4 — Tools To Find Multibaggers",
           "link": "/transcripts/cc/CC_Lec02"
         },
         {
-          "text": "CC_Lec03: Class 5 | SOIC Exit Strategies",
+          "text": "Lec 03: Class 5 — SOIC Exit Strategies",
           "link": "/transcripts/cc/CC_Lec03"
         },
         {
-          "text": "CC_Lec04: Class 6 | Joining the Financial Statements",
+          "text": "Lec 04: Class 6 — Joining the Financial Statements",
           "link": "/transcripts/cc/CC_Lec04"
         },
         {
-          "text": "CC_Lec05: Class 7 | SOIC Method Explained : Valuation Part 1",
+          "text": "Lec 05: Class 7 — SOIC Method Explained : Valuation Part 1",
           "link": "/transcripts/cc/CC_Lec05"
         },
         {
-          "text": "CC_Lec06: Class 8 | SOIC Method Explained | Valuation Part 2",
+          "text": "Lec 06: Class 8 — SOIC Method Explained — Valuation Part 2",
           "link": "/transcripts/cc/CC_Lec06"
         },
         {
-          "text": "CC_Lec07: Class 9 | Valuations Decoded (Valuations Part 3)",
+          "text": "Lec 07: Class 9 — Valuations Decoded (Valuations Part 3)",
+          "link": "/transcripts/cc/CC_Lec07"
+        }
+      ]
+    },
+    {
+      "text": "FA: Mastering Fundamental Analysis",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Class 1 Fundamental Analysis",
+          "link": "/transcripts/fa/FA_Lec01"
+        },
+        {
+          "text": "Lec 02: Class 2 Financial Statements",
+          "link": "/transcripts/fa/FA_Lec02"
+        },
+        {
+          "text": "Lec 03: Class 3 Cash Flow Statement",
+          "link": "/transcripts/fa/FA_Lec03"
+        },
+        {
+          "text": "Lec 04: Class 4 How to Filter Epic Stocks",
+          "link": "/transcripts/fa/FA_Lec04"
+        },
+        {
+          "text": "Lec 05: Class 5 Research a Stock from Scratch",
+          "link": "/transcripts/fa/FA_Lec05"
+        },
+        {
+          "text": "Lec 06: Q&A Session",
+          "link": "/transcripts/fa/FA_Lec06"
+        }
+      ]
+    },
+    {
+      "text": "V&P: Corporate Valuation & Strategy",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 02: Why Valuation Matters + Odd Meter!",
+          "link": "/transcripts/vp/VP_Lec02"
+        },
+        {
+          "text": "Lec 03: Art of Business Valuation-Different Methods",
+          "link": "/transcripts/vp/VP_Lec03"
+        },
+        {
+          "text": "Lec 04: How Buffett Actually Invests? Valuation Methods",
+          "link": "/transcripts/vp/VP_Lec04"
+        },
+        {
+          "text": "Lec 05: Portfolio Allocation Approach",
+          "link": "/transcripts/vp/VP_Lec05"
+        },
+        {
+          "text": "Lec 06: Part 1 Valuation Across Industries",
+          "link": "/transcripts/vp/VP_Lec06"
+        },
+        {
+          "text": "Lec 07: Part 2 Finding Intrinsic Value Across Sectors",
+          "link": "/transcripts/vp/VP_Lec07"
+        },
+        {
+          "text": "Lec 08: Part 1 Financial Modelling",
+          "link": "/transcripts/vp/VP_Lec08"
+        },
+        {
+          "text": "Lec 09: Part 2 Financial Modelling",
+          "link": "/transcripts/vp/VP_Lec09"
+        }
+      ]
+    },
+    {
+      "text": "BF: Behavioural Finance",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Part 1: System 1 Can Shake You OUT!!",
+          "link": "/transcripts/bf/BF_Lec01"
+        },
+        {
+          "text": "Lec 02: Part 2: System 2 will Clear the Air",
+          "link": "/transcripts/bf/BF_Lec02"
+        },
+        {
+          "text": "Lec 03: Part 3: Do you suffer from FOMO?!",
+          "link": "/transcripts/bf/BF_Lec03"
+        },
+        {
+          "text": "Lec 04: Part 4: The Power of Incentives",
+          "link": "/transcripts/bf/BF_Lec04"
+        }
+      ]
+    },
+    {
+      "text": "BS: Buy Sell (When to Buy & Sell)",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Holy Grail of Buying & Selling- SOIC Way",
+          "link": "/transcripts/bs/BS_Lec01"
+        },
+        {
+          "text": "Lec 02: Moving Averages, ADX, RSI, Comparative Strength",
+          "link": "/transcripts/bs/BS_Lec02"
+        },
+        {
+          "text": "Lec 03: How Relative Strength combined with VStop used to buy stock!",
+          "link": "/transcripts/bs/BS_Lec03"
+        },
+        {
+          "text": "Lec 04: When to Buy, Pyramid & Sell",
+          "link": "/transcripts/bs/BS_Lec04"
+        },
+        {
+          "text": "Lec 05: Moving Ave - Entry Exit for Satellite PF",
+          "link": "/transcripts/bs/BS_Lec05"
+        },
+        {
+          "text": "Lec 06: Volumes - Power of Volumes Study",
+          "link": "/transcripts/bs/BS_Lec06"
+        },
+        {
+          "text": "Lec 07: When & How to Enter a Stock",
+          "link": "/transcripts/bs/BS_Lec07"
+        },
+        {
+          "text": "Lec 08: Master Sectoral Rotation",
+          "link": "/transcripts/bs/BS_Lec08"
+        },
+        {
+          "text": "Lec 09: How to correctly use SOIC LTI Tool & Stage Analysis Tool",
+          "link": "/transcripts/bs/BS_Lec09"
+        },
+        {
+          "text": "Lec 10: When to Buy a Stock",
+          "link": "/transcripts/bs/BS_Lec10"
+        },
+        {
+          "text": "Lec 11: Different Strategies to Enter Businesses",
+          "link": "/transcripts/bs/BS_Lec11"
+        },
+        {
+          "text": "Lec 12: Framework on How to Sell Stocks",
+          "link": "/transcripts/bs/BS_Lec12"
+        }
+      ]
+    },
+    {
+      "text": "FAS: Filter A Stock",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Identifying Growth Catalysts with StockScans",
+          "link": "/transcripts/fas/FAS_Lec01"
+        },
+        {
+          "text": "Lec 02: Screen Domestic Businesses",
+          "link": "/transcripts/fas/FAS_Lec02"
+        },
+        {
+          "text": "Lec 03: Screen International Businesses",
+          "link": "/transcripts/fas/FAS_Lec03"
+        },
+        {
+          "text": "Lec 04: Tools To Find Epic Stocks",
+          "link": "/transcripts/fas/FAS_Lec04"
+        },
+        {
+          "text": "Lec 05: Learn Stage Analysis to Avoid Falling Knives",
+          "link": "/transcripts/fas/FAS_Lec05"
+        }
+      ]
+    }
+  ],
+  "/transcripts/fa/": [
+    {
+      "text": "🎙️ Transcripts Library",
+      "link": "/transcripts/"
+    },
+    {
+      "text": "CHK: TVGP Framework Checklist",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Class 1 Theme Part 1",
+          "link": "/transcripts/chk/CHK_Lec01"
+        },
+        {
+          "text": "Lec 02: Class 2 Theme Part 2",
+          "link": "/transcripts/chk/CHK_Lec02"
+        },
+        {
+          "text": "Lec 03: Class 3 Theme Part 3",
+          "link": "/transcripts/chk/CHK_Lec03"
+        },
+        {
+          "text": "Lec 04: Class 4 Spotting Growth Businesses Part 1",
+          "link": "/transcripts/chk/CHK_Lec04"
+        },
+        {
+          "text": "Lec 05: Class 5 Spotting Growth Businesses Part 2",
+          "link": "/transcripts/chk/CHK_Lec05"
+        },
+        {
+          "text": "Lec 06: Class 6 Bonus: Spotting \"J Curves\"",
+          "link": "/transcripts/chk/CHK_Lec06"
+        },
+        {
+          "text": "Lec 07: Class 7 Screening Non-Linear Businesses",
+          "link": "/transcripts/chk/CHK_Lec07"
+        },
+        {
+          "text": "Lec 08: Class 8 Read Management Like A Fund Manager",
+          "link": "/transcripts/chk/CHK_Lec08"
+        },
+        {
+          "text": "Lec 09: Class 9 Part 1 Valuations",
+          "link": "/transcripts/chk/CHK_Lec09"
+        },
+        {
+          "text": "Lec 10: Class 10 Part 2 Valuation",
+          "link": "/transcripts/chk/CHK_Lec10"
+        },
+        {
+          "text": "Lec 11: Class 11 Part 3 Valuation",
+          "link": "/transcripts/chk/CHK_Lec11"
+        },
+        {
+          "text": "Lec 12: Class 12 Part 1 Financial Modelling",
+          "link": "/transcripts/chk/CHK_Lec12"
+        },
+        {
+          "text": "Lec 13: Class 13 Part 2 Financial Modelling",
+          "link": "/transcripts/chk/CHK_Lec13"
+        }
+      ]
+    },
+    {
+      "text": "CC: TVGP Crash Course",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Class 3 — Finding Multibaggers! Fundamental Analysis",
+          "link": "/transcripts/cc/CC_Lec01"
+        },
+        {
+          "text": "Lec 02: Class 4 — Tools To Find Multibaggers",
+          "link": "/transcripts/cc/CC_Lec02"
+        },
+        {
+          "text": "Lec 03: Class 5 — SOIC Exit Strategies",
+          "link": "/transcripts/cc/CC_Lec03"
+        },
+        {
+          "text": "Lec 04: Class 6 — Joining the Financial Statements",
+          "link": "/transcripts/cc/CC_Lec04"
+        },
+        {
+          "text": "Lec 05: Class 7 — SOIC Method Explained : Valuation Part 1",
+          "link": "/transcripts/cc/CC_Lec05"
+        },
+        {
+          "text": "Lec 06: Class 8 — SOIC Method Explained — Valuation Part 2",
+          "link": "/transcripts/cc/CC_Lec06"
+        },
+        {
+          "text": "Lec 07: Class 9 — Valuations Decoded (Valuations Part 3)",
           "link": "/transcripts/cc/CC_Lec07"
         }
       ]
@@ -479,27 +1283,295 @@
       "collapsed": false,
       "items": [
         {
-          "text": "FA_Lec01: Class 1 Fundamental Analysis",
+          "text": "Lec 01: Class 1 Fundamental Analysis",
           "link": "/transcripts/fa/FA_Lec01"
         },
         {
-          "text": "FA_Lec02: Class 2 Financial Statements",
+          "text": "Lec 02: Class 2 Financial Statements",
           "link": "/transcripts/fa/FA_Lec02"
         },
         {
-          "text": "FA_Lec03: Class 3 Cash Flow Statement",
+          "text": "Lec 03: Class 3 Cash Flow Statement",
           "link": "/transcripts/fa/FA_Lec03"
         },
         {
-          "text": "FA_Lec04: Class 4 How to Filter Epic Stocks",
+          "text": "Lec 04: Class 4 How to Filter Epic Stocks",
           "link": "/transcripts/fa/FA_Lec04"
         },
         {
-          "text": "FA_Lec05: Class 5 Research a Stock from Scratch",
+          "text": "Lec 05: Class 5 Research a Stock from Scratch",
           "link": "/transcripts/fa/FA_Lec05"
         },
         {
-          "text": "FA_Lec06: Q&A Session",
+          "text": "Lec 06: Q&A Session",
+          "link": "/transcripts/fa/FA_Lec06"
+        }
+      ]
+    },
+    {
+      "text": "V&P: Corporate Valuation & Strategy",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 02: Why Valuation Matters + Odd Meter!",
+          "link": "/transcripts/vp/VP_Lec02"
+        },
+        {
+          "text": "Lec 03: Art of Business Valuation-Different Methods",
+          "link": "/transcripts/vp/VP_Lec03"
+        },
+        {
+          "text": "Lec 04: How Buffett Actually Invests? Valuation Methods",
+          "link": "/transcripts/vp/VP_Lec04"
+        },
+        {
+          "text": "Lec 05: Portfolio Allocation Approach",
+          "link": "/transcripts/vp/VP_Lec05"
+        },
+        {
+          "text": "Lec 06: Part 1 Valuation Across Industries",
+          "link": "/transcripts/vp/VP_Lec06"
+        },
+        {
+          "text": "Lec 07: Part 2 Finding Intrinsic Value Across Sectors",
+          "link": "/transcripts/vp/VP_Lec07"
+        },
+        {
+          "text": "Lec 08: Part 1 Financial Modelling",
+          "link": "/transcripts/vp/VP_Lec08"
+        },
+        {
+          "text": "Lec 09: Part 2 Financial Modelling",
+          "link": "/transcripts/vp/VP_Lec09"
+        }
+      ]
+    },
+    {
+      "text": "BF: Behavioural Finance",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Part 1: System 1 Can Shake You OUT!!",
+          "link": "/transcripts/bf/BF_Lec01"
+        },
+        {
+          "text": "Lec 02: Part 2: System 2 will Clear the Air",
+          "link": "/transcripts/bf/BF_Lec02"
+        },
+        {
+          "text": "Lec 03: Part 3: Do you suffer from FOMO?!",
+          "link": "/transcripts/bf/BF_Lec03"
+        },
+        {
+          "text": "Lec 04: Part 4: The Power of Incentives",
+          "link": "/transcripts/bf/BF_Lec04"
+        }
+      ]
+    },
+    {
+      "text": "BS: Buy Sell (When to Buy & Sell)",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Holy Grail of Buying & Selling- SOIC Way",
+          "link": "/transcripts/bs/BS_Lec01"
+        },
+        {
+          "text": "Lec 02: Moving Averages, ADX, RSI, Comparative Strength",
+          "link": "/transcripts/bs/BS_Lec02"
+        },
+        {
+          "text": "Lec 03: How Relative Strength combined with VStop used to buy stock!",
+          "link": "/transcripts/bs/BS_Lec03"
+        },
+        {
+          "text": "Lec 04: When to Buy, Pyramid & Sell",
+          "link": "/transcripts/bs/BS_Lec04"
+        },
+        {
+          "text": "Lec 05: Moving Ave - Entry Exit for Satellite PF",
+          "link": "/transcripts/bs/BS_Lec05"
+        },
+        {
+          "text": "Lec 06: Volumes - Power of Volumes Study",
+          "link": "/transcripts/bs/BS_Lec06"
+        },
+        {
+          "text": "Lec 07: When & How to Enter a Stock",
+          "link": "/transcripts/bs/BS_Lec07"
+        },
+        {
+          "text": "Lec 08: Master Sectoral Rotation",
+          "link": "/transcripts/bs/BS_Lec08"
+        },
+        {
+          "text": "Lec 09: How to correctly use SOIC LTI Tool & Stage Analysis Tool",
+          "link": "/transcripts/bs/BS_Lec09"
+        },
+        {
+          "text": "Lec 10: When to Buy a Stock",
+          "link": "/transcripts/bs/BS_Lec10"
+        },
+        {
+          "text": "Lec 11: Different Strategies to Enter Businesses",
+          "link": "/transcripts/bs/BS_Lec11"
+        },
+        {
+          "text": "Lec 12: Framework on How to Sell Stocks",
+          "link": "/transcripts/bs/BS_Lec12"
+        }
+      ]
+    },
+    {
+      "text": "FAS: Filter A Stock",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Identifying Growth Catalysts with StockScans",
+          "link": "/transcripts/fas/FAS_Lec01"
+        },
+        {
+          "text": "Lec 02: Screen Domestic Businesses",
+          "link": "/transcripts/fas/FAS_Lec02"
+        },
+        {
+          "text": "Lec 03: Screen International Businesses",
+          "link": "/transcripts/fas/FAS_Lec03"
+        },
+        {
+          "text": "Lec 04: Tools To Find Epic Stocks",
+          "link": "/transcripts/fas/FAS_Lec04"
+        },
+        {
+          "text": "Lec 05: Learn Stage Analysis to Avoid Falling Knives",
+          "link": "/transcripts/fas/FAS_Lec05"
+        }
+      ]
+    }
+  ],
+  "/transcripts/vp/": [
+    {
+      "text": "🎙️ Transcripts Library",
+      "link": "/transcripts/"
+    },
+    {
+      "text": "CHK: TVGP Framework Checklist",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Class 1 Theme Part 1",
+          "link": "/transcripts/chk/CHK_Lec01"
+        },
+        {
+          "text": "Lec 02: Class 2 Theme Part 2",
+          "link": "/transcripts/chk/CHK_Lec02"
+        },
+        {
+          "text": "Lec 03: Class 3 Theme Part 3",
+          "link": "/transcripts/chk/CHK_Lec03"
+        },
+        {
+          "text": "Lec 04: Class 4 Spotting Growth Businesses Part 1",
+          "link": "/transcripts/chk/CHK_Lec04"
+        },
+        {
+          "text": "Lec 05: Class 5 Spotting Growth Businesses Part 2",
+          "link": "/transcripts/chk/CHK_Lec05"
+        },
+        {
+          "text": "Lec 06: Class 6 Bonus: Spotting \"J Curves\"",
+          "link": "/transcripts/chk/CHK_Lec06"
+        },
+        {
+          "text": "Lec 07: Class 7 Screening Non-Linear Businesses",
+          "link": "/transcripts/chk/CHK_Lec07"
+        },
+        {
+          "text": "Lec 08: Class 8 Read Management Like A Fund Manager",
+          "link": "/transcripts/chk/CHK_Lec08"
+        },
+        {
+          "text": "Lec 09: Class 9 Part 1 Valuations",
+          "link": "/transcripts/chk/CHK_Lec09"
+        },
+        {
+          "text": "Lec 10: Class 10 Part 2 Valuation",
+          "link": "/transcripts/chk/CHK_Lec10"
+        },
+        {
+          "text": "Lec 11: Class 11 Part 3 Valuation",
+          "link": "/transcripts/chk/CHK_Lec11"
+        },
+        {
+          "text": "Lec 12: Class 12 Part 1 Financial Modelling",
+          "link": "/transcripts/chk/CHK_Lec12"
+        },
+        {
+          "text": "Lec 13: Class 13 Part 2 Financial Modelling",
+          "link": "/transcripts/chk/CHK_Lec13"
+        }
+      ]
+    },
+    {
+      "text": "CC: TVGP Crash Course",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Class 3 — Finding Multibaggers! Fundamental Analysis",
+          "link": "/transcripts/cc/CC_Lec01"
+        },
+        {
+          "text": "Lec 02: Class 4 — Tools To Find Multibaggers",
+          "link": "/transcripts/cc/CC_Lec02"
+        },
+        {
+          "text": "Lec 03: Class 5 — SOIC Exit Strategies",
+          "link": "/transcripts/cc/CC_Lec03"
+        },
+        {
+          "text": "Lec 04: Class 6 — Joining the Financial Statements",
+          "link": "/transcripts/cc/CC_Lec04"
+        },
+        {
+          "text": "Lec 05: Class 7 — SOIC Method Explained : Valuation Part 1",
+          "link": "/transcripts/cc/CC_Lec05"
+        },
+        {
+          "text": "Lec 06: Class 8 — SOIC Method Explained — Valuation Part 2",
+          "link": "/transcripts/cc/CC_Lec06"
+        },
+        {
+          "text": "Lec 07: Class 9 — Valuations Decoded (Valuations Part 3)",
+          "link": "/transcripts/cc/CC_Lec07"
+        }
+      ]
+    },
+    {
+      "text": "FA: Mastering Fundamental Analysis",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Class 1 Fundamental Analysis",
+          "link": "/transcripts/fa/FA_Lec01"
+        },
+        {
+          "text": "Lec 02: Class 2 Financial Statements",
+          "link": "/transcripts/fa/FA_Lec02"
+        },
+        {
+          "text": "Lec 03: Class 3 Cash Flow Statement",
+          "link": "/transcripts/fa/FA_Lec03"
+        },
+        {
+          "text": "Lec 04: Class 4 How to Filter Epic Stocks",
+          "link": "/transcripts/fa/FA_Lec04"
+        },
+        {
+          "text": "Lec 05: Class 5 Research a Stock from Scratch",
+          "link": "/transcripts/fa/FA_Lec05"
+        },
+        {
+          "text": "Lec 06: Q&A Session",
           "link": "/transcripts/fa/FA_Lec06"
         }
       ]
@@ -509,36 +1581,942 @@
       "collapsed": false,
       "items": [
         {
-          "text": "VP_Lec02: Why Valuation Matters + Odd Meter!",
+          "text": "Lec 02: Why Valuation Matters + Odd Meter!",
           "link": "/transcripts/vp/VP_Lec02"
         },
         {
-          "text": "VP_Lec03: Art of Business Valuation-Different Methods",
+          "text": "Lec 03: Art of Business Valuation-Different Methods",
           "link": "/transcripts/vp/VP_Lec03"
         },
         {
-          "text": "VP_Lec04: How Buffett Actually Invests? Valuation Methods",
+          "text": "Lec 04: How Buffett Actually Invests? Valuation Methods",
           "link": "/transcripts/vp/VP_Lec04"
         },
         {
-          "text": "VP_Lec05: Portfolio Allocation Approach",
+          "text": "Lec 05: Portfolio Allocation Approach",
           "link": "/transcripts/vp/VP_Lec05"
         },
         {
-          "text": "VP_Lec06: Part 1 Valuation Across Industries",
+          "text": "Lec 06: Part 1 Valuation Across Industries",
           "link": "/transcripts/vp/VP_Lec06"
         },
         {
-          "text": "VP_Lec07: Part 2 Finding Intrinsic Value Across Sectors",
+          "text": "Lec 07: Part 2 Finding Intrinsic Value Across Sectors",
           "link": "/transcripts/vp/VP_Lec07"
         },
         {
-          "text": "VP_Lec08: Part 1 Financial Modelling",
+          "text": "Lec 08: Part 1 Financial Modelling",
           "link": "/transcripts/vp/VP_Lec08"
         },
         {
-          "text": "VP_Lec09: Part 2 Financial Modelling",
+          "text": "Lec 09: Part 2 Financial Modelling",
           "link": "/transcripts/vp/VP_Lec09"
+        }
+      ]
+    },
+    {
+      "text": "BF: Behavioural Finance",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Part 1: System 1 Can Shake You OUT!!",
+          "link": "/transcripts/bf/BF_Lec01"
+        },
+        {
+          "text": "Lec 02: Part 2: System 2 will Clear the Air",
+          "link": "/transcripts/bf/BF_Lec02"
+        },
+        {
+          "text": "Lec 03: Part 3: Do you suffer from FOMO?!",
+          "link": "/transcripts/bf/BF_Lec03"
+        },
+        {
+          "text": "Lec 04: Part 4: The Power of Incentives",
+          "link": "/transcripts/bf/BF_Lec04"
+        }
+      ]
+    },
+    {
+      "text": "BS: Buy Sell (When to Buy & Sell)",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Holy Grail of Buying & Selling- SOIC Way",
+          "link": "/transcripts/bs/BS_Lec01"
+        },
+        {
+          "text": "Lec 02: Moving Averages, ADX, RSI, Comparative Strength",
+          "link": "/transcripts/bs/BS_Lec02"
+        },
+        {
+          "text": "Lec 03: How Relative Strength combined with VStop used to buy stock!",
+          "link": "/transcripts/bs/BS_Lec03"
+        },
+        {
+          "text": "Lec 04: When to Buy, Pyramid & Sell",
+          "link": "/transcripts/bs/BS_Lec04"
+        },
+        {
+          "text": "Lec 05: Moving Ave - Entry Exit for Satellite PF",
+          "link": "/transcripts/bs/BS_Lec05"
+        },
+        {
+          "text": "Lec 06: Volumes - Power of Volumes Study",
+          "link": "/transcripts/bs/BS_Lec06"
+        },
+        {
+          "text": "Lec 07: When & How to Enter a Stock",
+          "link": "/transcripts/bs/BS_Lec07"
+        },
+        {
+          "text": "Lec 08: Master Sectoral Rotation",
+          "link": "/transcripts/bs/BS_Lec08"
+        },
+        {
+          "text": "Lec 09: How to correctly use SOIC LTI Tool & Stage Analysis Tool",
+          "link": "/transcripts/bs/BS_Lec09"
+        },
+        {
+          "text": "Lec 10: When to Buy a Stock",
+          "link": "/transcripts/bs/BS_Lec10"
+        },
+        {
+          "text": "Lec 11: Different Strategies to Enter Businesses",
+          "link": "/transcripts/bs/BS_Lec11"
+        },
+        {
+          "text": "Lec 12: Framework on How to Sell Stocks",
+          "link": "/transcripts/bs/BS_Lec12"
+        }
+      ]
+    },
+    {
+      "text": "FAS: Filter A Stock",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Identifying Growth Catalysts with StockScans",
+          "link": "/transcripts/fas/FAS_Lec01"
+        },
+        {
+          "text": "Lec 02: Screen Domestic Businesses",
+          "link": "/transcripts/fas/FAS_Lec02"
+        },
+        {
+          "text": "Lec 03: Screen International Businesses",
+          "link": "/transcripts/fas/FAS_Lec03"
+        },
+        {
+          "text": "Lec 04: Tools To Find Epic Stocks",
+          "link": "/transcripts/fas/FAS_Lec04"
+        },
+        {
+          "text": "Lec 05: Learn Stage Analysis to Avoid Falling Knives",
+          "link": "/transcripts/fas/FAS_Lec05"
+        }
+      ]
+    }
+  ],
+  "/transcripts/bf/": [
+    {
+      "text": "🎙️ Transcripts Library",
+      "link": "/transcripts/"
+    },
+    {
+      "text": "CHK: TVGP Framework Checklist",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Class 1 Theme Part 1",
+          "link": "/transcripts/chk/CHK_Lec01"
+        },
+        {
+          "text": "Lec 02: Class 2 Theme Part 2",
+          "link": "/transcripts/chk/CHK_Lec02"
+        },
+        {
+          "text": "Lec 03: Class 3 Theme Part 3",
+          "link": "/transcripts/chk/CHK_Lec03"
+        },
+        {
+          "text": "Lec 04: Class 4 Spotting Growth Businesses Part 1",
+          "link": "/transcripts/chk/CHK_Lec04"
+        },
+        {
+          "text": "Lec 05: Class 5 Spotting Growth Businesses Part 2",
+          "link": "/transcripts/chk/CHK_Lec05"
+        },
+        {
+          "text": "Lec 06: Class 6 Bonus: Spotting \"J Curves\"",
+          "link": "/transcripts/chk/CHK_Lec06"
+        },
+        {
+          "text": "Lec 07: Class 7 Screening Non-Linear Businesses",
+          "link": "/transcripts/chk/CHK_Lec07"
+        },
+        {
+          "text": "Lec 08: Class 8 Read Management Like A Fund Manager",
+          "link": "/transcripts/chk/CHK_Lec08"
+        },
+        {
+          "text": "Lec 09: Class 9 Part 1 Valuations",
+          "link": "/transcripts/chk/CHK_Lec09"
+        },
+        {
+          "text": "Lec 10: Class 10 Part 2 Valuation",
+          "link": "/transcripts/chk/CHK_Lec10"
+        },
+        {
+          "text": "Lec 11: Class 11 Part 3 Valuation",
+          "link": "/transcripts/chk/CHK_Lec11"
+        },
+        {
+          "text": "Lec 12: Class 12 Part 1 Financial Modelling",
+          "link": "/transcripts/chk/CHK_Lec12"
+        },
+        {
+          "text": "Lec 13: Class 13 Part 2 Financial Modelling",
+          "link": "/transcripts/chk/CHK_Lec13"
+        }
+      ]
+    },
+    {
+      "text": "CC: TVGP Crash Course",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Class 3 — Finding Multibaggers! Fundamental Analysis",
+          "link": "/transcripts/cc/CC_Lec01"
+        },
+        {
+          "text": "Lec 02: Class 4 — Tools To Find Multibaggers",
+          "link": "/transcripts/cc/CC_Lec02"
+        },
+        {
+          "text": "Lec 03: Class 5 — SOIC Exit Strategies",
+          "link": "/transcripts/cc/CC_Lec03"
+        },
+        {
+          "text": "Lec 04: Class 6 — Joining the Financial Statements",
+          "link": "/transcripts/cc/CC_Lec04"
+        },
+        {
+          "text": "Lec 05: Class 7 — SOIC Method Explained : Valuation Part 1",
+          "link": "/transcripts/cc/CC_Lec05"
+        },
+        {
+          "text": "Lec 06: Class 8 — SOIC Method Explained — Valuation Part 2",
+          "link": "/transcripts/cc/CC_Lec06"
+        },
+        {
+          "text": "Lec 07: Class 9 — Valuations Decoded (Valuations Part 3)",
+          "link": "/transcripts/cc/CC_Lec07"
+        }
+      ]
+    },
+    {
+      "text": "FA: Mastering Fundamental Analysis",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Class 1 Fundamental Analysis",
+          "link": "/transcripts/fa/FA_Lec01"
+        },
+        {
+          "text": "Lec 02: Class 2 Financial Statements",
+          "link": "/transcripts/fa/FA_Lec02"
+        },
+        {
+          "text": "Lec 03: Class 3 Cash Flow Statement",
+          "link": "/transcripts/fa/FA_Lec03"
+        },
+        {
+          "text": "Lec 04: Class 4 How to Filter Epic Stocks",
+          "link": "/transcripts/fa/FA_Lec04"
+        },
+        {
+          "text": "Lec 05: Class 5 Research a Stock from Scratch",
+          "link": "/transcripts/fa/FA_Lec05"
+        },
+        {
+          "text": "Lec 06: Q&A Session",
+          "link": "/transcripts/fa/FA_Lec06"
+        }
+      ]
+    },
+    {
+      "text": "V&P: Corporate Valuation & Strategy",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 02: Why Valuation Matters + Odd Meter!",
+          "link": "/transcripts/vp/VP_Lec02"
+        },
+        {
+          "text": "Lec 03: Art of Business Valuation-Different Methods",
+          "link": "/transcripts/vp/VP_Lec03"
+        },
+        {
+          "text": "Lec 04: How Buffett Actually Invests? Valuation Methods",
+          "link": "/transcripts/vp/VP_Lec04"
+        },
+        {
+          "text": "Lec 05: Portfolio Allocation Approach",
+          "link": "/transcripts/vp/VP_Lec05"
+        },
+        {
+          "text": "Lec 06: Part 1 Valuation Across Industries",
+          "link": "/transcripts/vp/VP_Lec06"
+        },
+        {
+          "text": "Lec 07: Part 2 Finding Intrinsic Value Across Sectors",
+          "link": "/transcripts/vp/VP_Lec07"
+        },
+        {
+          "text": "Lec 08: Part 1 Financial Modelling",
+          "link": "/transcripts/vp/VP_Lec08"
+        },
+        {
+          "text": "Lec 09: Part 2 Financial Modelling",
+          "link": "/transcripts/vp/VP_Lec09"
+        }
+      ]
+    },
+    {
+      "text": "BF: Behavioural Finance",
+      "collapsed": false,
+      "items": [
+        {
+          "text": "Lec 01: Part 1: System 1 Can Shake You OUT!!",
+          "link": "/transcripts/bf/BF_Lec01"
+        },
+        {
+          "text": "Lec 02: Part 2: System 2 will Clear the Air",
+          "link": "/transcripts/bf/BF_Lec02"
+        },
+        {
+          "text": "Lec 03: Part 3: Do you suffer from FOMO?!",
+          "link": "/transcripts/bf/BF_Lec03"
+        },
+        {
+          "text": "Lec 04: Part 4: The Power of Incentives",
+          "link": "/transcripts/bf/BF_Lec04"
+        }
+      ]
+    },
+    {
+      "text": "BS: Buy Sell (When to Buy & Sell)",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Holy Grail of Buying & Selling- SOIC Way",
+          "link": "/transcripts/bs/BS_Lec01"
+        },
+        {
+          "text": "Lec 02: Moving Averages, ADX, RSI, Comparative Strength",
+          "link": "/transcripts/bs/BS_Lec02"
+        },
+        {
+          "text": "Lec 03: How Relative Strength combined with VStop used to buy stock!",
+          "link": "/transcripts/bs/BS_Lec03"
+        },
+        {
+          "text": "Lec 04: When to Buy, Pyramid & Sell",
+          "link": "/transcripts/bs/BS_Lec04"
+        },
+        {
+          "text": "Lec 05: Moving Ave - Entry Exit for Satellite PF",
+          "link": "/transcripts/bs/BS_Lec05"
+        },
+        {
+          "text": "Lec 06: Volumes - Power of Volumes Study",
+          "link": "/transcripts/bs/BS_Lec06"
+        },
+        {
+          "text": "Lec 07: When & How to Enter a Stock",
+          "link": "/transcripts/bs/BS_Lec07"
+        },
+        {
+          "text": "Lec 08: Master Sectoral Rotation",
+          "link": "/transcripts/bs/BS_Lec08"
+        },
+        {
+          "text": "Lec 09: How to correctly use SOIC LTI Tool & Stage Analysis Tool",
+          "link": "/transcripts/bs/BS_Lec09"
+        },
+        {
+          "text": "Lec 10: When to Buy a Stock",
+          "link": "/transcripts/bs/BS_Lec10"
+        },
+        {
+          "text": "Lec 11: Different Strategies to Enter Businesses",
+          "link": "/transcripts/bs/BS_Lec11"
+        },
+        {
+          "text": "Lec 12: Framework on How to Sell Stocks",
+          "link": "/transcripts/bs/BS_Lec12"
+        }
+      ]
+    },
+    {
+      "text": "FAS: Filter A Stock",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Identifying Growth Catalysts with StockScans",
+          "link": "/transcripts/fas/FAS_Lec01"
+        },
+        {
+          "text": "Lec 02: Screen Domestic Businesses",
+          "link": "/transcripts/fas/FAS_Lec02"
+        },
+        {
+          "text": "Lec 03: Screen International Businesses",
+          "link": "/transcripts/fas/FAS_Lec03"
+        },
+        {
+          "text": "Lec 04: Tools To Find Epic Stocks",
+          "link": "/transcripts/fas/FAS_Lec04"
+        },
+        {
+          "text": "Lec 05: Learn Stage Analysis to Avoid Falling Knives",
+          "link": "/transcripts/fas/FAS_Lec05"
+        }
+      ]
+    }
+  ],
+  "/transcripts/bs/": [
+    {
+      "text": "🎙️ Transcripts Library",
+      "link": "/transcripts/"
+    },
+    {
+      "text": "CHK: TVGP Framework Checklist",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Class 1 Theme Part 1",
+          "link": "/transcripts/chk/CHK_Lec01"
+        },
+        {
+          "text": "Lec 02: Class 2 Theme Part 2",
+          "link": "/transcripts/chk/CHK_Lec02"
+        },
+        {
+          "text": "Lec 03: Class 3 Theme Part 3",
+          "link": "/transcripts/chk/CHK_Lec03"
+        },
+        {
+          "text": "Lec 04: Class 4 Spotting Growth Businesses Part 1",
+          "link": "/transcripts/chk/CHK_Lec04"
+        },
+        {
+          "text": "Lec 05: Class 5 Spotting Growth Businesses Part 2",
+          "link": "/transcripts/chk/CHK_Lec05"
+        },
+        {
+          "text": "Lec 06: Class 6 Bonus: Spotting \"J Curves\"",
+          "link": "/transcripts/chk/CHK_Lec06"
+        },
+        {
+          "text": "Lec 07: Class 7 Screening Non-Linear Businesses",
+          "link": "/transcripts/chk/CHK_Lec07"
+        },
+        {
+          "text": "Lec 08: Class 8 Read Management Like A Fund Manager",
+          "link": "/transcripts/chk/CHK_Lec08"
+        },
+        {
+          "text": "Lec 09: Class 9 Part 1 Valuations",
+          "link": "/transcripts/chk/CHK_Lec09"
+        },
+        {
+          "text": "Lec 10: Class 10 Part 2 Valuation",
+          "link": "/transcripts/chk/CHK_Lec10"
+        },
+        {
+          "text": "Lec 11: Class 11 Part 3 Valuation",
+          "link": "/transcripts/chk/CHK_Lec11"
+        },
+        {
+          "text": "Lec 12: Class 12 Part 1 Financial Modelling",
+          "link": "/transcripts/chk/CHK_Lec12"
+        },
+        {
+          "text": "Lec 13: Class 13 Part 2 Financial Modelling",
+          "link": "/transcripts/chk/CHK_Lec13"
+        }
+      ]
+    },
+    {
+      "text": "CC: TVGP Crash Course",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Class 3 — Finding Multibaggers! Fundamental Analysis",
+          "link": "/transcripts/cc/CC_Lec01"
+        },
+        {
+          "text": "Lec 02: Class 4 — Tools To Find Multibaggers",
+          "link": "/transcripts/cc/CC_Lec02"
+        },
+        {
+          "text": "Lec 03: Class 5 — SOIC Exit Strategies",
+          "link": "/transcripts/cc/CC_Lec03"
+        },
+        {
+          "text": "Lec 04: Class 6 — Joining the Financial Statements",
+          "link": "/transcripts/cc/CC_Lec04"
+        },
+        {
+          "text": "Lec 05: Class 7 — SOIC Method Explained : Valuation Part 1",
+          "link": "/transcripts/cc/CC_Lec05"
+        },
+        {
+          "text": "Lec 06: Class 8 — SOIC Method Explained — Valuation Part 2",
+          "link": "/transcripts/cc/CC_Lec06"
+        },
+        {
+          "text": "Lec 07: Class 9 — Valuations Decoded (Valuations Part 3)",
+          "link": "/transcripts/cc/CC_Lec07"
+        }
+      ]
+    },
+    {
+      "text": "FA: Mastering Fundamental Analysis",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Class 1 Fundamental Analysis",
+          "link": "/transcripts/fa/FA_Lec01"
+        },
+        {
+          "text": "Lec 02: Class 2 Financial Statements",
+          "link": "/transcripts/fa/FA_Lec02"
+        },
+        {
+          "text": "Lec 03: Class 3 Cash Flow Statement",
+          "link": "/transcripts/fa/FA_Lec03"
+        },
+        {
+          "text": "Lec 04: Class 4 How to Filter Epic Stocks",
+          "link": "/transcripts/fa/FA_Lec04"
+        },
+        {
+          "text": "Lec 05: Class 5 Research a Stock from Scratch",
+          "link": "/transcripts/fa/FA_Lec05"
+        },
+        {
+          "text": "Lec 06: Q&A Session",
+          "link": "/transcripts/fa/FA_Lec06"
+        }
+      ]
+    },
+    {
+      "text": "V&P: Corporate Valuation & Strategy",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 02: Why Valuation Matters + Odd Meter!",
+          "link": "/transcripts/vp/VP_Lec02"
+        },
+        {
+          "text": "Lec 03: Art of Business Valuation-Different Methods",
+          "link": "/transcripts/vp/VP_Lec03"
+        },
+        {
+          "text": "Lec 04: How Buffett Actually Invests? Valuation Methods",
+          "link": "/transcripts/vp/VP_Lec04"
+        },
+        {
+          "text": "Lec 05: Portfolio Allocation Approach",
+          "link": "/transcripts/vp/VP_Lec05"
+        },
+        {
+          "text": "Lec 06: Part 1 Valuation Across Industries",
+          "link": "/transcripts/vp/VP_Lec06"
+        },
+        {
+          "text": "Lec 07: Part 2 Finding Intrinsic Value Across Sectors",
+          "link": "/transcripts/vp/VP_Lec07"
+        },
+        {
+          "text": "Lec 08: Part 1 Financial Modelling",
+          "link": "/transcripts/vp/VP_Lec08"
+        },
+        {
+          "text": "Lec 09: Part 2 Financial Modelling",
+          "link": "/transcripts/vp/VP_Lec09"
+        }
+      ]
+    },
+    {
+      "text": "BF: Behavioural Finance",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Part 1: System 1 Can Shake You OUT!!",
+          "link": "/transcripts/bf/BF_Lec01"
+        },
+        {
+          "text": "Lec 02: Part 2: System 2 will Clear the Air",
+          "link": "/transcripts/bf/BF_Lec02"
+        },
+        {
+          "text": "Lec 03: Part 3: Do you suffer from FOMO?!",
+          "link": "/transcripts/bf/BF_Lec03"
+        },
+        {
+          "text": "Lec 04: Part 4: The Power of Incentives",
+          "link": "/transcripts/bf/BF_Lec04"
+        }
+      ]
+    },
+    {
+      "text": "BS: Buy Sell (When to Buy & Sell)",
+      "collapsed": false,
+      "items": [
+        {
+          "text": "Lec 01: Holy Grail of Buying & Selling- SOIC Way",
+          "link": "/transcripts/bs/BS_Lec01"
+        },
+        {
+          "text": "Lec 02: Moving Averages, ADX, RSI, Comparative Strength",
+          "link": "/transcripts/bs/BS_Lec02"
+        },
+        {
+          "text": "Lec 03: How Relative Strength combined with VStop used to buy stock!",
+          "link": "/transcripts/bs/BS_Lec03"
+        },
+        {
+          "text": "Lec 04: When to Buy, Pyramid & Sell",
+          "link": "/transcripts/bs/BS_Lec04"
+        },
+        {
+          "text": "Lec 05: Moving Ave - Entry Exit for Satellite PF",
+          "link": "/transcripts/bs/BS_Lec05"
+        },
+        {
+          "text": "Lec 06: Volumes - Power of Volumes Study",
+          "link": "/transcripts/bs/BS_Lec06"
+        },
+        {
+          "text": "Lec 07: When & How to Enter a Stock",
+          "link": "/transcripts/bs/BS_Lec07"
+        },
+        {
+          "text": "Lec 08: Master Sectoral Rotation",
+          "link": "/transcripts/bs/BS_Lec08"
+        },
+        {
+          "text": "Lec 09: How to correctly use SOIC LTI Tool & Stage Analysis Tool",
+          "link": "/transcripts/bs/BS_Lec09"
+        },
+        {
+          "text": "Lec 10: When to Buy a Stock",
+          "link": "/transcripts/bs/BS_Lec10"
+        },
+        {
+          "text": "Lec 11: Different Strategies to Enter Businesses",
+          "link": "/transcripts/bs/BS_Lec11"
+        },
+        {
+          "text": "Lec 12: Framework on How to Sell Stocks",
+          "link": "/transcripts/bs/BS_Lec12"
+        }
+      ]
+    },
+    {
+      "text": "FAS: Filter A Stock",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Identifying Growth Catalysts with StockScans",
+          "link": "/transcripts/fas/FAS_Lec01"
+        },
+        {
+          "text": "Lec 02: Screen Domestic Businesses",
+          "link": "/transcripts/fas/FAS_Lec02"
+        },
+        {
+          "text": "Lec 03: Screen International Businesses",
+          "link": "/transcripts/fas/FAS_Lec03"
+        },
+        {
+          "text": "Lec 04: Tools To Find Epic Stocks",
+          "link": "/transcripts/fas/FAS_Lec04"
+        },
+        {
+          "text": "Lec 05: Learn Stage Analysis to Avoid Falling Knives",
+          "link": "/transcripts/fas/FAS_Lec05"
+        }
+      ]
+    }
+  ],
+  "/transcripts/fas/": [
+    {
+      "text": "🎙️ Transcripts Library",
+      "link": "/transcripts/"
+    },
+    {
+      "text": "CHK: TVGP Framework Checklist",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Class 1 Theme Part 1",
+          "link": "/transcripts/chk/CHK_Lec01"
+        },
+        {
+          "text": "Lec 02: Class 2 Theme Part 2",
+          "link": "/transcripts/chk/CHK_Lec02"
+        },
+        {
+          "text": "Lec 03: Class 3 Theme Part 3",
+          "link": "/transcripts/chk/CHK_Lec03"
+        },
+        {
+          "text": "Lec 04: Class 4 Spotting Growth Businesses Part 1",
+          "link": "/transcripts/chk/CHK_Lec04"
+        },
+        {
+          "text": "Lec 05: Class 5 Spotting Growth Businesses Part 2",
+          "link": "/transcripts/chk/CHK_Lec05"
+        },
+        {
+          "text": "Lec 06: Class 6 Bonus: Spotting \"J Curves\"",
+          "link": "/transcripts/chk/CHK_Lec06"
+        },
+        {
+          "text": "Lec 07: Class 7 Screening Non-Linear Businesses",
+          "link": "/transcripts/chk/CHK_Lec07"
+        },
+        {
+          "text": "Lec 08: Class 8 Read Management Like A Fund Manager",
+          "link": "/transcripts/chk/CHK_Lec08"
+        },
+        {
+          "text": "Lec 09: Class 9 Part 1 Valuations",
+          "link": "/transcripts/chk/CHK_Lec09"
+        },
+        {
+          "text": "Lec 10: Class 10 Part 2 Valuation",
+          "link": "/transcripts/chk/CHK_Lec10"
+        },
+        {
+          "text": "Lec 11: Class 11 Part 3 Valuation",
+          "link": "/transcripts/chk/CHK_Lec11"
+        },
+        {
+          "text": "Lec 12: Class 12 Part 1 Financial Modelling",
+          "link": "/transcripts/chk/CHK_Lec12"
+        },
+        {
+          "text": "Lec 13: Class 13 Part 2 Financial Modelling",
+          "link": "/transcripts/chk/CHK_Lec13"
+        }
+      ]
+    },
+    {
+      "text": "CC: TVGP Crash Course",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Class 3 — Finding Multibaggers! Fundamental Analysis",
+          "link": "/transcripts/cc/CC_Lec01"
+        },
+        {
+          "text": "Lec 02: Class 4 — Tools To Find Multibaggers",
+          "link": "/transcripts/cc/CC_Lec02"
+        },
+        {
+          "text": "Lec 03: Class 5 — SOIC Exit Strategies",
+          "link": "/transcripts/cc/CC_Lec03"
+        },
+        {
+          "text": "Lec 04: Class 6 — Joining the Financial Statements",
+          "link": "/transcripts/cc/CC_Lec04"
+        },
+        {
+          "text": "Lec 05: Class 7 — SOIC Method Explained : Valuation Part 1",
+          "link": "/transcripts/cc/CC_Lec05"
+        },
+        {
+          "text": "Lec 06: Class 8 — SOIC Method Explained — Valuation Part 2",
+          "link": "/transcripts/cc/CC_Lec06"
+        },
+        {
+          "text": "Lec 07: Class 9 — Valuations Decoded (Valuations Part 3)",
+          "link": "/transcripts/cc/CC_Lec07"
+        }
+      ]
+    },
+    {
+      "text": "FA: Mastering Fundamental Analysis",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Class 1 Fundamental Analysis",
+          "link": "/transcripts/fa/FA_Lec01"
+        },
+        {
+          "text": "Lec 02: Class 2 Financial Statements",
+          "link": "/transcripts/fa/FA_Lec02"
+        },
+        {
+          "text": "Lec 03: Class 3 Cash Flow Statement",
+          "link": "/transcripts/fa/FA_Lec03"
+        },
+        {
+          "text": "Lec 04: Class 4 How to Filter Epic Stocks",
+          "link": "/transcripts/fa/FA_Lec04"
+        },
+        {
+          "text": "Lec 05: Class 5 Research a Stock from Scratch",
+          "link": "/transcripts/fa/FA_Lec05"
+        },
+        {
+          "text": "Lec 06: Q&A Session",
+          "link": "/transcripts/fa/FA_Lec06"
+        }
+      ]
+    },
+    {
+      "text": "V&P: Corporate Valuation & Strategy",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 02: Why Valuation Matters + Odd Meter!",
+          "link": "/transcripts/vp/VP_Lec02"
+        },
+        {
+          "text": "Lec 03: Art of Business Valuation-Different Methods",
+          "link": "/transcripts/vp/VP_Lec03"
+        },
+        {
+          "text": "Lec 04: How Buffett Actually Invests? Valuation Methods",
+          "link": "/transcripts/vp/VP_Lec04"
+        },
+        {
+          "text": "Lec 05: Portfolio Allocation Approach",
+          "link": "/transcripts/vp/VP_Lec05"
+        },
+        {
+          "text": "Lec 06: Part 1 Valuation Across Industries",
+          "link": "/transcripts/vp/VP_Lec06"
+        },
+        {
+          "text": "Lec 07: Part 2 Finding Intrinsic Value Across Sectors",
+          "link": "/transcripts/vp/VP_Lec07"
+        },
+        {
+          "text": "Lec 08: Part 1 Financial Modelling",
+          "link": "/transcripts/vp/VP_Lec08"
+        },
+        {
+          "text": "Lec 09: Part 2 Financial Modelling",
+          "link": "/transcripts/vp/VP_Lec09"
+        }
+      ]
+    },
+    {
+      "text": "BF: Behavioural Finance",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Part 1: System 1 Can Shake You OUT!!",
+          "link": "/transcripts/bf/BF_Lec01"
+        },
+        {
+          "text": "Lec 02: Part 2: System 2 will Clear the Air",
+          "link": "/transcripts/bf/BF_Lec02"
+        },
+        {
+          "text": "Lec 03: Part 3: Do you suffer from FOMO?!",
+          "link": "/transcripts/bf/BF_Lec03"
+        },
+        {
+          "text": "Lec 04: Part 4: The Power of Incentives",
+          "link": "/transcripts/bf/BF_Lec04"
+        }
+      ]
+    },
+    {
+      "text": "BS: Buy Sell (When to Buy & Sell)",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Holy Grail of Buying & Selling- SOIC Way",
+          "link": "/transcripts/bs/BS_Lec01"
+        },
+        {
+          "text": "Lec 02: Moving Averages, ADX, RSI, Comparative Strength",
+          "link": "/transcripts/bs/BS_Lec02"
+        },
+        {
+          "text": "Lec 03: How Relative Strength combined with VStop used to buy stock!",
+          "link": "/transcripts/bs/BS_Lec03"
+        },
+        {
+          "text": "Lec 04: When to Buy, Pyramid & Sell",
+          "link": "/transcripts/bs/BS_Lec04"
+        },
+        {
+          "text": "Lec 05: Moving Ave - Entry Exit for Satellite PF",
+          "link": "/transcripts/bs/BS_Lec05"
+        },
+        {
+          "text": "Lec 06: Volumes - Power of Volumes Study",
+          "link": "/transcripts/bs/BS_Lec06"
+        },
+        {
+          "text": "Lec 07: When & How to Enter a Stock",
+          "link": "/transcripts/bs/BS_Lec07"
+        },
+        {
+          "text": "Lec 08: Master Sectoral Rotation",
+          "link": "/transcripts/bs/BS_Lec08"
+        },
+        {
+          "text": "Lec 09: How to correctly use SOIC LTI Tool & Stage Analysis Tool",
+          "link": "/transcripts/bs/BS_Lec09"
+        },
+        {
+          "text": "Lec 10: When to Buy a Stock",
+          "link": "/transcripts/bs/BS_Lec10"
+        },
+        {
+          "text": "Lec 11: Different Strategies to Enter Businesses",
+          "link": "/transcripts/bs/BS_Lec11"
+        },
+        {
+          "text": "Lec 12: Framework on How to Sell Stocks",
+          "link": "/transcripts/bs/BS_Lec12"
+        }
+      ]
+    },
+    {
+      "text": "FAS: Filter A Stock",
+      "collapsed": false,
+      "items": [
+        {
+          "text": "Lec 01: Identifying Growth Catalysts with StockScans",
+          "link": "/transcripts/fas/FAS_Lec01"
+        },
+        {
+          "text": "Lec 02: Screen Domestic Businesses",
+          "link": "/transcripts/fas/FAS_Lec02"
+        },
+        {
+          "text": "Lec 03: Screen International Businesses",
+          "link": "/transcripts/fas/FAS_Lec03"
+        },
+        {
+          "text": "Lec 04: Tools To Find Epic Stocks",
+          "link": "/transcripts/fas/FAS_Lec04"
+        },
+        {
+          "text": "Lec 05: Learn Stage Analysis to Avoid Falling Knives",
+          "link": "/transcripts/fas/FAS_Lec05"
         }
       ]
     }
