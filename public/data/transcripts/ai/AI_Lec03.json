@@ -1,0 +1,486 @@
+{
+  "lectureId": "AI_Lec03",
+  "subcourse": "ai",
+  "rawFilename": "Lec03_using-prompts-transcript.txt",
+  "lectureTitle": "Using Prompts",
+  "courseTitle": "SOIC Labs: Become an AI-Powered Investor",
+  "totalDurationSeconds": 2683,
+  "totalDurationFormatted": "44:43",
+  "totalCues": 79,
+  "cues": [
+    {
+      "id": "cue-6",
+      "timestamp": "00:06",
+      "seconds": 6,
+      "text": "Now just going towards the first aspect of how you can simplify the screening activity in different companies. I have integrated stock scans with a lot of people like Claude. What do you do here? Well, Let me just show this to you. I come to the sidebar once because it was a bit of a huge thing just to wear it. So what I did is I just got stock scans. Let me show you the stock scans first. Simply, you can open any particular scan. Suppose you want to see a scan of a bulk block deal. You like a couple of companies, right?"
+    },
+    {
+      "id": "cue-47",
+      "timestamp": "00:47",
+      "seconds": 47,
+      "text": "So what you can do is that you can download it from here, you can download the companies, so as soon as you download it, a CSV file is downloaded, what can you do after downloading the CSV file, You can upload this file here in the cloud Like I uploaded it in the cloud So I am operating in projects I have uploaded the file here I have made a template here I will be posting a bunch of stocks which have entered stage 2 make a one page growth thesis on them using the following prompt. Prompt is the same as the one page prompt. Just to get an idea that is any one of the businesses worth my time."
+    },
+    {
+      "id": "cue-86",
+      "timestamp": "01:26",
+      "seconds": 86,
+      "text": "So I give them, give that a prompt and it was like 22 companies pay. So I did it on 22 companies and then make HTML page. So this is the page that it created for me from the same as the growth pointers, right? The one page growth prompt, but the end page made right? So this is how it looks like. So what I can do from this page is that I can just search for a company that is coming in it. So any example can be taken. Like in Act, Solaris is coming in it. I can just open it and the core growth triggers of it."
+    },
+    {
+      "id": "cue-120",
+      "timestamp": "02:00",
+      "seconds": 120,
+      "text": "What commissioning is happening, how much hybrid portfolio is being paid, how much Kpex deployment is being done. If there is a company to be created, then the company that is coming in it, then what are the fundamental thesis pointers that all I can easily get to know via this So you can do a screening activity like you can go to the stock scans and suppose the volume rocketing scans are there So you can just put it there and you can get an idea of what is going on in the fundamental thesis This is another use cases that you can do."
+    },
+    {
+      "id": "cue-154",
+      "timestamp": "02:34",
+      "seconds": 154,
+      "text": "If you are using Ether energy, you will see that the volumes of Ether energy are exploding. So, in Yashnay, Yashnay team, they are making the Vahan data. So, they are making the Vahan data tool. So, everyday on a daily basis, we get an idea of how much sales are being made on a daily basis."
+    },
+    {
+      "id": "cue-171",
+      "timestamp": "02:51",
+      "seconds": 171,
+      "text": "So, that is something that he is doing it is his use case I will ask him to post that in the prompt section as well so again you can download these files here if you use stocks and hands if you don't then you can use S Y C, try 10 coupon code and subscribe you can use any tool you can download it from here, you can upload it in the cloud and you can give this a command I'll say here you can use projects, you can create a new project and next time I will put it here, I can give it a date this is as of 29th March, this is as of 29th March same this I can do for once a week is an activity that I can do the short term business I have been looking for the business I was looking for again I can just do this as a better discipline activity for doing screening like the strides for us, what is going on in strides for us over the next 3 years then I can just take one business and do more deep dive research on that This is the idea that you can use this as a supplement for screening because you will like some of the businesses where the growth rate is high so this is where a few businesses that it has flagged out for research it flagged out Genesos it flagged out Dalme Sugar, Firminta Biotech, Pyromul Finance and Acme Solit but it has just flagged them out as an example One I think Naman had also made it So Naman inserted this CSV sheet and he just gave it a prompt So this was a prompt he gave it and this was a prompt for stage 2 So this prompt I will share with you So what you will follow is the primary trigger Stage 2 can do the reason for the stock enter graph and the strict or rule violation data and deliverable key triggers is the key trigger."
+    },
+    {
+      "id": "cue-282",
+      "timestamp": "04:42",
+      "seconds": 282,
+      "text": "This prompt is given and These are the stocks which again it threw up that these are the stocks which are in stage 2 and these are the key triggers and this like scan we took again from the stock scans I did just uploaded the CSV file from here I did the CSV file I think, I did it from my laptop So we just uploaded the CSV file of stage 2 stocks and from the 197 stocks it just shortlisted some of the stocks where the strength is the highest right so this is the entire sheet that got made just over there So to do a quick glance through, the top 20 stocks according to Claude Nikle, where technically the strength is the highest, so their triggers are the summary and they are all scanned in front of you, which is the stage 2 scan."
+    },
+    {
+      "id": "cue-333",
+      "timestamp": "05:33",
+      "seconds": 333,
+      "text": "So this is the beauty of using this. So, here, detailed 1122 paragraph, notes are also in the case. Again, this screening activity is a very good thing. You can do this if you want. You can do this in value stocks as well. Like in value stocks, again, our filters are just over here."
+    },
+    {
+      "id": "cue-351",
+      "timestamp": "05:51",
+      "seconds": 351,
+      "text": "If you come in stocks cans, you can do it in the value stocks, in the fundamentals, where you can do it in the businesses where the margins are increasing, and you can even edit and create this P ratio chart You can add that P should be less than 25 times 30 times So all those things can be done and you can just upload it there and you can get an idea as well What can be the key trigger of this company?"
+    },
+    {
+      "id": "cue-375",
+      "timestamp": "06:15",
+      "seconds": 375,
+      "text": "You can do projects in a cloud so that you can do activities for screening every week So you have a whole created folder created, if this is in the screen this is the business If you take it for research, this is also one of the use cases This is for screening activity something that can be used Now we will move towards the next leg of the curve, which is when it comes to bull versus bear versus base case scenario analysis."
+    },
+    {
+      "id": "cue-401",
+      "timestamp": "06:41",
+      "seconds": 401,
+      "text": "We will go to the bull-bear-base case scenario analysis and we we will learn financial modeling in bull bear based scenario analysis so this is just a concept of creating a financial model so this is the complete like your financial model, this is the prompt these are the two prompts that are there right, so you can take these prompts and you can put it so, I'll just take one of the prompts and I'll just include it over there so, one is for peer to peer financial analysis you can compare it with the peers and one is for financial analysis you can just take the screenshot there you can just do a control C and a control V you can paste it here let me just show you one case study we did a company here called Gravita India I'll just show that to you this is the entire prompt that has been created, right?"
+    },
+    {
+      "id": "cue-458",
+      "timestamp": "07:38",
+      "seconds": 458,
+      "text": "So this prompt you can use. So here, like, here we put the problem of Gravity India. So this is how it created. It went through all the latest con calls, all the investor presentations. If you are doing this on chat gpt, you will have to put sources. You can also give the same prompt on there. And then it created this model."
+    },
+    {
+      "id": "cue-477",
+      "timestamp": "07:57",
+      "seconds": 477,
+      "text": "Like the same, I just gave them the prompt that I've shared with you in the Google Sheet So, Control C, Control V, they have added the name of the ticker and it just created this bullware-based scenario analysis using the recent conference call and the recent investor presentation and the annual reports and this is how it looks like let me just open one of these models in front of you so that you get a better idea Now, it will be open on Excel because I have mentioned it specifically in the prompt I want Excel on Google spreadsheet, it will also open on Google spreadsheet So, if you want to open on Google spreadsheet, you can open it on Google spreadsheet Let us just open here, pop-up is blocked This is how it looks like, just over here So, this is how it will look like."
+    },
+    {
+      "id": "cue-516",
+      "timestamp": "08:36",
+      "seconds": 516,
+      "text": "These are the key statements and the key assumptions. Investor presentation of conference calls. These are the key valuation assumptions here."
+    },
+    {
+      "id": "cue-525",
+      "timestamp": "08:45",
+      "seconds": 525,
+      "text": "That this will be the capacity of the company the revenue growth will be so much and the value added products can increase like non-label revenue mix can also increase and behind that, each and every line item of assumption is written over it you will appreciate this fact you can get the assumption level type line item what is the assumption in this business what is the capacity target RMI acquisition which is a copper capacity acquired its turnover is 910 crores So the turnover of 910 crores will be the same as next year Lead business is 100% hedged, margin guidance is Rs.19-20 per kilo Then all the..."
+    },
+    {
+      "id": "cue-564",
+      "timestamp": "09:24",
+      "seconds": 564,
+      "text": "Like... ...The Kpex of 1200 crores And 1500 crores plus working capital over the next 2-3 years So internal accruals are limited to debt Now on this basis, it has created a base case, bull case, bear case and a weighted valuation method what is weighted valuation method, it has clubbed all three and took an average of them Now this is how the model looks like. Now just see and appreciate the model how detailed it is. Because when I put it in prompt, what is the detailed model? I don't even need the reason behind each and every PNL 9 item."
+    },
+    {
+      "id": "cue-598",
+      "timestamp": "09:58",
+      "seconds": 598,
+      "text": "In the base case, Revenue, Growth, Capacity, Ramp Up, RMI, Consolidation, FI 27."
+    },
+    {
+      "id": "cue-604",
+      "timestamp": "10:04",
+      "seconds": 604,
+      "text": "So again, the rate of change of growth was positive over the next 2 years Revenue of 4565 crores FY 29-8900 crores Again, this is an example and RMIL Copper Acquisition which is doing Added 950 crores to next year's revenue So this is a capacity utilization, the gross profit margin is increasing because the value added product mix will go up and the EBITDA margin will also improve because of operating leverage, but RMIL could be dilutive initially then the led guy, but here the assumption can be improvement and then here these are the assumptions on the volume front, now it has been built into the profit and loss statement."
+    },
+    {
+      "id": "cue-643",
+      "timestamp": "10:43",
+      "seconds": 643,
+      "text": "Now this sometimes takes hours of effort but now just see if they it arrived to the EBITDA margin and it just arrived to the CAGR Kittas at EBITDA and it came towards PBT interest cost assumptions like first principles basis depreciation assumption on the basis of CAPEX it has built from first principles itself, then the assumption of TBT is here, then the Pat Math is that the company's Pat is 325 crores in FY26, over the next three years, possibly around 722 crores, profit after tax."
+    },
+    {
+      "id": "cue-676",
+      "timestamp": "11:16",
+      "seconds": 676,
+      "text": "And right and on the multiple of today's, 14.3 times P multiple or 18.6 times P ratio the company trade Fy 28 pay so you have been mentioned about 30 P military cap side money at 25 P military cap side military That is again that is outside the purview of the course but I am teaching you how to make yourself. If you are a company, if you want to make a valuation model, you can make it from here. You can make a bull case."
+    },
+    {
+      "id": "cue-701",
+      "timestamp": "11:41",
+      "seconds": 701,
+      "text": "In bull case, then the pad growth will be more than 32% type and your estimates of P ratio are the same as 30 or 25 times you can also mention that you have to take the bull case, the bear case, after reading the company so I think for that you need to have foundation principles of fundamental analysis and finance which I teach in the SOIC course and in the bear case, maybe it has there so In the bear case, it has 12% EPS Kagger And then in weighted evaluation, it has decided to mix the three It has decided a weighted fair value estimate On FI-29 basis So the key risk to monitor care that also it has mentioned over and right."
+    },
+    {
+      "id": "cue-740",
+      "timestamp": "12:20",
+      "seconds": 740,
+      "text": "So, but do you think it is literally a work of an analyst which is has done with a one prompt? What do you think folks? Has it done the work of a complete analyst in one prompt? I mean, you can do all these spreadsheets if you can link the sales in it. Right. So, then you can, like, I'll say that when you are in business, you are in a step. I have studied business, right? Now, Mohit Ji, your question is how to know the demand of products for the company."
+    },
+    {
+      "id": "cue-766",
+      "timestamp": "12:46",
+      "seconds": 766,
+      "text": "You can ask that to the LLM itself when you are researching but I will say that before you come to this step of building bullbear based scenario analysis you must have studied the company you can't just use an LLM to build this because it can also fool you you should know the story of the company at least you should have an idea of where the company operates and in which sector it operates so exactly what I have done is I have made another problem of peer to peer you can also compare it with peers and if you see here it becomes an interactive dashboard where the company's path is going now you can put it on the same chat GPT but you have to put all the links in chat GPT."
+    },
+    {
+      "id": "cue-806",
+      "timestamp": "13:26",
+      "seconds": 806,
+      "text": "Then peer to peer to peer, so this is also a prompt which is here. So this just compares the peers. So this is like an equity analyst bullbear based scenario analysis and also sorry this is a prompt. He just do an analysis versus the peers create a star rating system. He appears as a comparison key differentiation here. We'll grow. So this is another prompt that is for peers. So I'll just upload this on the Google Sheet itself that you can access later."
+    },
+    {
+      "id": "cue-836",
+      "timestamp": "13:56",
+      "seconds": 836,
+      "text": "So I have made peer to peer analysis click prompt just to get an idea that if I compare it with POS in terms of the valuation, then the company can't trade in the thought process In capacities, so again, here, Gravita versus Pondy versus JNV Cyclic And the revenue of the last 3 years is 63% Pondy has 33% in FY25, 53% of JNV Cyclic and then their nuances are written like where the company is operating so data source is used, so it is mentioned here till 9 months FI 26 January source is listed, so it is not up so 3 years ago, but not 5-6 years ago, last 3 years, the data is valuation gap analysis, Pocl, Gravita trades at a marginal premium of 4%, because Gravita has a superior margin profile."
+    },
+    {
+      "id": "cue-887",
+      "timestamp": "14:47",
+      "seconds": 887,
+      "text": "Gen recycling trades at a premium to all these companies. But it has a lower pat margin and a higher debt to equity. EV2 Vita like the companies are similar but Pondii Oxides EV2 EVita is the cheapest. Relative positioning."
+    },
+    {
+      "id": "cue-904",
+      "timestamp": "15:04",
+      "seconds": 904,
+      "text": "Deep value plus margin expansion story Pondii oxide High growth plus high base story Gravity is a garb Again, I am not saying that it's risk is the best Because we are not into we are just teaching you how these prompts work and re-rating triggers you know businesses make you know that is also mentioned there is a peer to peer analysis that you can do so you can take this prompt mention all the peers company name the peers are mentioned peer one peer two key to the name mention and you can get an idea of what company does and which somebody scores a card which company is best on revenue growth, which company is on margin or profitability and then just gives you an idea of which company is trading at this time So just a thought process of simple framework peer-to-peer analysis that you cannot do."
+    },
+    {
+      "id": "cue-950",
+      "timestamp": "15:50",
+      "seconds": 950,
+      "text": "And just helps you with research books. The company operates in a certain industry. So just gives you an overall idea. I have included this also in the library of prompts that is bullbear based scenario analysis on valuation front and bullbear based scenario analysis using a peer to peer comparison that risk reward concept can be best in peer and just to get an idea of which company is operating on which point. So that gives you a wonderful thought process. How can you compare this? We have just learnt the peer-to-peer evaluation."
+    },
+    {
+      "id": "cue-983",
+      "timestamp": "16:23",
+      "seconds": 983,
+      "text": "Now I will move towards the last two aspects which we will learn today. Before in the next class, we will build a screener from scratch. In the next class, we will also go through industry research reports of different sectors and technical analysis for the next class Those will be the three aspects And we will also learn how to integrate some of these agents into different tools If you want to use a cloud in Excel, how can you do that? We will keep for next class, right? That will also be a 2-2.5 class. But last, I will teach you two things."
+    },
+    {
+      "id": "cue-1015",
+      "timestamp": "16:55",
+      "seconds": 1015,
+      "text": "How to build detailed research reports, then I will give you homework as well. Then we will do Watchlist Plus, how to buy updates of your company. Till now, are you finding a lot more use cases than you originally imagined accuracy of results, Rohit ji again you should be company-based when I am saying you should be company-based before coming to bullbear based scenario then you will be able to use it otherwise it can fool you like I have read about businesses I am asking about them so that I know what the management has been saying or what could become to a fruition perfect."
+    },
+    {
+      "id": "cue-1055",
+      "timestamp": "17:35",
+      "seconds": 1055,
+      "text": "In the next class, we will teach you know how to integrate the connectors. Now coming to the prompt of detailed industry research report. Just coming to the prompt of detailed industry research report and this coming to like business report, business analysis may. So now this is towards coming to the last prompts, right. And this is what the prompt is. And this is a business analysis prompt. I've just given this prompt on a company by the name of NH. You can take this prompt and you can give it on any industry or any company. This is what the prompt is. Just go through it carefully."
+    },
+    {
+      "id": "cue-1091",
+      "timestamp": "18:11",
+      "seconds": 1091,
+      "text": "You are a world-class equity analyst conducting deep fundamental research on any company that you can name here. Your goal is to produce an institution-grade investment memo that leaves no stone unturned. What is the business and the business model? Where does it fit in the value chain between the suppliers and customers, explained to a layman? What is each business segment about? Break down the revenue contribution. What are the key products? What is the go-to market strategy? Identify the critical dependencies in the business model. What is the value chain?"
+    },
+    {
+      "id": "cue-1121",
+      "timestamp": "18:41",
+      "seconds": 1121,
+      "text": "Then industry and competitive positioning. Like what is the competitive landscape in the industry?"
+    },
+    {
+      "id": "cue-1125",
+      "timestamp": "18:45",
+      "seconds": 1125,
+      "text": "Analyzed through Michael Porter's five forces lens like supply side power care demand side power care all those things technology shift a few new customers or substitute product again all those things it will do then peer comparison is included to another program that already industry deep dive report me included Product and revenue concentration analysis Pipeline and future growth visibility I have taught you one page of future growth I have already included it in it What can lead to the growth of this business What is KPI, business performance Then extract the most important questions asked by analysts in the con call this gives us an idea of the market's focus on street what are the analysts most bullish and bearish about?"
+    },
+    {
+      "id": "cue-1168",
+      "timestamp": "19:28",
+      "seconds": 1168,
+      "text": "Management commentary, Identify tone shifts versus the previous quarters Management track record, again the promoter track record is mentioned over here What was mentioned earlier Capital allocation How is the capital allocation over the years? Then the red flags were also included for NSEC analysis Shareholding analysis Guidance and future outlook Variant perception that there is something new in the company. And then this bull bear base scenario analysis, which we learned separately, we included in this. And then finally, key quotes."
+    },
+    {
+      "id": "cue-1199",
+      "timestamp": "19:59",
+      "seconds": 1199,
+      "text": "This is the evidence of this analysis, that the company's conference call and output format we mentioned. If fluff go wide, prioritize inside density, write in a structured professional investor memo format, be critical not agreeable, write detailed answer with context not small bullet points, write L with a clear actionable investment conclusion, highlight red flags and clearly distinguish between facts and your interpretation and opinion. Right, the facts were jada stick kijiye. This is something that we gave it in a prompt and this came up with a detailed research report."
+    },
+    {
+      "id": "cue-1229",
+      "timestamp": "20:29",
+      "seconds": 1229,
+      "text": "Let it just open, right? So this is the detailed investment memo it opened and right so I think just over here the detailed investment memo is me and I think you can do it for any company and again the business model breakdown This is again as of Q3 latest data that updated. You have to do better. You can add sources of data and you can just check. Answer is that it is equivalent to someone who has read the company or the industry, right? So, the competitive positioning will tell you where does it operate in."
+    },
+    {
+      "id": "cue-1268",
+      "timestamp": "21:08",
+      "seconds": 1268,
+      "text": "So, it has the lowest ARPOB among the major chains, like lowest average revenue per occupied bed, but compensates to higher volumes and surgical intensity. So, the company is more of cluster based consolidation. So, Bangalore, Kolkata, Delhi, here, consolidation of the company and in UK, the company is doing acquisition. So, peer to peer comparison, you will see. Right end, start, start, if I come down, I will show you something. Let me just come towards this. Like this is a earning call. The most important questions that are asked by the analysts will be mentioned here."
+    },
+    {
+      "id": "cue-1297",
+      "timestamp": "21:37",
+      "seconds": 1297,
+      "text": "You will be mentioned in the promoter assessment as well. Like a legal issue, like on many doctors' chains. This is an issue that is filed by some case. So it is written here that material reputation is the common for large hospital change. So it has also given you a context of large hospital change. It is common to do this. So this is the capital allocation discipline."
+    },
+    {
+      "id": "cue-1319",
+      "timestamp": "21:59",
+      "seconds": 1319,
+      "text": "Whether they have allocated the capital well, so they have given you a historical track record of capital allocation then red flag assessment analysis we have here right so they have mentioned that and scenario building is also there so which I think if you want to do it in more detail then that is for a like a valuation prompt you can include it in this so then it will do it in a even more detailed format variant perception and the depreciated positives at UK optionality that you can turn around faster capital efficiency superior at 24% ROCA which is the best amongst listed hospital stays despite having the lowest ARP over right Technical analysis we have been included the weekly bearish trend secondary 10 neutral to slightly bullish in near term and key support levels we mentioned and key resistance level we mentioned right volumes we mentioned technical verdict or is up be a right so again key triggers to track or next two to four quarters and key management codes we have a mentioned it so if you see go business analysis karna and poori ki poori agar apko risk rewards samajnya kisi company ki which we have read to institutional grade equity research report banwana from something like using this prompt is like is a very interesting thought experiment that you can do you can do it by N number of companies right So this is for one of the companies that I've done actually we have done it for almost 80 to 90 companies and this gives you a first detailed insight."
+    },
+    {
+      "id": "cue-1406",
+      "timestamp": "23:26",
+      "seconds": 1406,
+      "text": "So just gives you a complete idea about the company right. Now this is the complete prompt that we will just share it with you. You can go through it. Another one of the prompts which has been made by the one of the team members. So it is there. So I'll just show you the report case. So this is another report that came out. There's two more here. This is how the entire report looks like. So this is done by Simrath. So you can just check. So he created a report on Inox India. The data sources are there. All investor presentations, annual reports and stuff."
+    },
+    {
+      "id": "cue-1441",
+      "timestamp": "24:01",
+      "seconds": 1441,
+      "text": "And this also is a report which is quite detailed and just gives you a complete idea about the future guidance, outlook, business analysis and just broadly of framework."
+    },
+    {
+      "id": "cue-1455",
+      "timestamp": "24:15",
+      "seconds": 1455,
+      "text": "So in the next class, we will teach you how to screen in international stocks and add the same report prompt so that you can get detailed insight from international businesses as well because sometimes it is tough for us to research upon them But till now, do you think it will be epic for you to use these tools You will have foreign sake, valuation, business analysis, industry analysis Everything is in a report of 13-14 pages I will say do this as a homework As soon as the prom video is uploaded, you will get a prom library file As soon as you open it, you will get access from it, Mr."
+    },
+    {
+      "id": "cue-1492",
+      "timestamp": "24:52",
+      "seconds": 1492,
+      "text": "Dhritji The part of the course is included in the AC, it will be uploaded When you get access to the course, you will get the upload in it You will get it in the recording, you will get it on email Similar prompts for Puneet ji international business is clavium similar prompts for business analysis agents of connectors we are taking it to the next Sunday class because already this new new log into think information will be heavy for them. If I take it on that, then I think I can make it. But for everyone, it will become quite heavy, I feel. Similar Prompte Simlet is a similar thing."
+    },
+    {
+      "id": "cue-1526",
+      "timestamp": "25:26",
+      "seconds": 1526,
+      "text": "I just converted it in PDF. So it's a similar thing. Michael portal, variant perception, business deep dive, right? So similar prompt, right? I just refined it a little bit by putting it in the cloud, that's it. And put a little thought process in it, right? Cloud, right? So I'll just come towards the last one that is, this is creating tasks in different LLMs. So let me just go towards Safari again. I'll come back to Safari and this different tasks that you can create. Let me show you the perplexity here. And if you look at the perplexity, like what I've done is that this created this task."
+    },
+    {
+      "id": "cue-1567",
+      "timestamp": "26:07",
+      "seconds": 1567,
+      "text": "So if you check it, I asked the perplexity I will show you by opening the Plexity and if you will see in the Plexity, what I have done is that gave this created this task, right? So if you will check it, I asked Plexity again, Plexity means a finance option, it is quite interesting. Right, so I want you to do a task of updating me with latest business corporate and industry news and announcements related to my watchlist on every Saturday. How will you do it? You can take this question and you can ask it to Jim and I. You can ask this question to chat GPT. You can ask this question to Claude."
+    },
+    {
+      "id": "cue-1591",
+      "timestamp": "26:31",
+      "seconds": 1591,
+      "text": "Take this similar question and ask it. And after that, upload the watchlist. But what is interesting in the flexibility is that it already has a watchlist option in finance. So here I uploaded a watchlist of 4-5 stocks. So here it is a finance dashboard in the flexibility. So what is happening in which companies, so the watchlist news comes to news here. But still, I said, I created a task that Saturday, right? So on every Saturday, just give me the insight that what development is in my company and I need a newsletter, newsletter format."
+    },
+    {
+      "id": "cue-1623",
+      "timestamp": "27:03",
+      "seconds": 1623,
+      "text": "So delivery format and I said, we'll go through your watch list and can it be sent via email So you can do this on each and every LLM, you can do this Some LLM like on chat GBT, you get a notification on the chat gbt app every saturday Can fix a time Where as I fixed the time here I fixed it around 9am saturday And just to show you how the email comes I think it will be here So this is the weekly briefing email Right. So this is how the it comes I got all the watchlists. Information is coming. Like Gpil has announced 7000 crore Kpx It comes right."
+    },
+    {
+      "id": "cue-1662",
+      "timestamp": "27:42",
+      "seconds": 1662,
+      "text": "As a gravity idea like so there has been a like change in some government like some government has done some changes. Recycling plants are operating at low capacity. So again, it has mentioned that there is something new which has happened in the industry outlook. Significant leakage is in India's lead acid battery recycling you do informal sector and fake EPR certificates. The formal recycling plants are operating at lower capacity utilization. There is an article in which I will be updated about the business. So just over here. In that article, I have sent it in short format."
+    },
+    {
+      "id": "cue-1700",
+      "timestamp": "28:20",
+      "seconds": 1700,
+      "text": "So if you can upload it well and good, if you can upload it in your Excel file in tools, whatever is happening on Saturday, business news, corporate action news, industry specific news, PLS, what's happening in PLS, you will also get that In Nvidia, I have also added PLS In PLS, the deal of 8 billion dollars in ASML SKINX supports HBM, demand thesis that benefits Nvidia So again, this gives you an answer, the sources we mentioned, I can even go on the source. I can even ask it, you made this, there is something in the source. Now this is a recurring task, it will continue till I ask it to end."
+    },
+    {
+      "id": "cue-1738",
+      "timestamp": "28:58",
+      "seconds": 1738,
+      "text": "And if I use the perplexity, it will be seen on the top right that it is a watchlist and it is a schedule task. This task will continue till I ask it to end it. I can do it for any international stock, I can do it for any domestic stock, I can do it for any number of stocks. It will just create a schedule out of it. Publicity finance feature is also available here. You can watch the news daily. It is free, you can use it for free. But you can watch daily news here. So again, I think something that is epic, I suppose I can just check the business development."
+    },
+    {
+      "id": "cue-1779",
+      "timestamp": "29:39",
+      "seconds": 1779,
+      "text": "I don't see the price for it as much as it sounds. But yeah, it is something that is great like the market summary or market make a cheque map care to something that you can check it. So this is there. So they have one buffet cabin. They have created this LLM so you can ask one buffet to get answers. It though it is just a basis on that."
+    },
+    {
+      "id": "cue-1801",
+      "timestamp": "30:01",
+      "seconds": 1801,
+      "text": "So something that is interesting to use and you can do this on different LLMs also and you can assign it a role of one buffet you are one buffet I've come to you as a student I will ask you questions ask it in a it will answer you can ask questions and it will answer in the one buffet with you giving it a persona right that is also something that is doable right again So this is with this one last thing which I'll explain What we have done is that the guidance tracker to make it even more fine tuned So what we have done is that we have gone through all the conference calls of last 5 years and in Stock Scans, we have inculcated guidance tracker like the members of Stock Scans, SOIC members when you see the guidance tracker all in progress met, you will get everything from here so that is there And this is it with the class folks."
+    },
+    {
+      "id": "cue-1865",
+      "timestamp": "31:05",
+      "seconds": 1865,
+      "text": "I think hopefully you understood a lot more and you'll watch the recording and we teach at S O I C. This is what we teach day and night. Like so, teaching is our passion."
+    },
+    {
+      "id": "cue-1875",
+      "timestamp": "31:15",
+      "seconds": 1875,
+      "text": "Like everything else is secondary for us teaching comes first so you can subscribe to learn dot s o I c dot in using a can go to s o I c membership and you can use a coupon code right so you can get a 17% off this maybe I'm a call be bundled include Karadiyar which includes also stock scans also gets included in this so you can get a discount on the combined bundle as well so S Y C scans kya use khar satya right so you can apply this and you can get a discounted offer as well right so this is it folks Hopefully you understood a lot and now we'll I'll just take a Q&A round."
+    },
+    {
+      "id": "cue-1911",
+      "timestamp": "31:51",
+      "seconds": 1911,
+      "text": "Next class, my technical analysis, screening and agents and industry deep dive reports, that is what we will take. Hopefully this much of information you will be able to basically digest it better. Well, just share the learn.soc.in link if anyone wants to be an S.O.I.C. Tribe member. So, I just shared it with you. New things in S.O.I.C. Membership, we are exploring more and more. So, we have introduced a thing by doing market signals. So, we have decoded market signals in every 14 days. So, last Sunday we did a session. This week, we did the AI course."
+    },
+    {
+      "id": "cue-1951",
+      "timestamp": "32:31",
+      "seconds": 1951,
+      "text": "Next week, we probably do a newsletter and a session soon. So that is that. So I'll just open the comment sections. If anyone has any questions, feel free to ask. Thank you so much. Hopefully you got a lot of value out of this. Just drop a helios if you got some value out of this. In one business, I'll show you how to do research from scratch. Should I do that one activity in the next session? I will take a business from scratch in the class of 2 to 1 half hours. I will take some business which I will not read from here. I will show you once. Great. We have made a value chain of HVDC."
+    },
+    {
+      "id": "cue-2001",
+      "timestamp": "33:21",
+      "seconds": 2001,
+      "text": "It is a 20-25 page report. So I think search may have been made on the other tool. It's a 20-25 page report and just explains the entire industry. Well, I'll just showcase it to you what we'll be teaching you soon. So I'll show you the HVDC value chain once. I mean industry analysis will be very interesting for you. It will be easier, right? So, let me just open the memo on HVDC. This is how the memo looks like."
+    },
+    {
+      "id": "cue-2025",
+      "timestamp": "33:45",
+      "seconds": 2025,
+      "text": "Let me just show it to you this is something that we learn in the next class in different industry deep dive reports this is a complete deep dive on the hvd industry and now just look through this but it explains you from scratch right so from scratch that HODC is there, right? So, it's the evolution of the industry. It's just gives you a complete insight for key players, concept, value chain, every player is mapped into this. We'll just share this with you, but you'll get the entire industry mapping in front of you. Are you excited to learn this? Perfect."
+    },
+    {
+      "id": "cue-2061",
+      "timestamp": "34:21",
+      "seconds": 2061,
+      "text": "Now, today's class is included in SOIC membership. We'll just, once it's uploaded, we'll send you the recording on Monday. I'll share an HVDC as well as SOIC telegram group, which you can read the report. Actually, this will generate all the reports and share it with SOIC members and sectors in the next 2-3 weeks."
+    },
+    {
+      "id": "cue-2079",
+      "timestamp": "34:39",
+      "seconds": 2079,
+      "text": "I will share it with you in different industries Stock screening using Prompt Pradeep Ji next class For Promoter Analysis, you can use any tool, just stick to the prompts you can use any tool you can use I am going to teach you from 4 tools that you can take one or two tools on your hand and put them on your hand I will say that again current views on the market there is almost 19 months of bear market almost now there are 3-4 months of bear market the most dangerous bear market which was going to take time I will give you the answer because you have asked this The most dangerous bear market was in 2011 to 2014 where for almost 30 months the market didn't go anywhere."
+    },
+    {
+      "id": "cue-2123",
+      "timestamp": "35:23",
+      "seconds": 2123,
+      "text": "We are already into the 20th month of it. It's been 20 months. If it's 10 months, the bear market goes like this. If there is a war, then it can be done in 1-2 quarters of profitability. So a lot of the worst of the destruction has already happened which had to happen. I feel that there could be a 5-10-15% more destruction in the prices. But beyond that, I think a lot of pain is there. It just feels like the people are on the exhaustion stage right now. Especially active investors."
+    },
+    {
+      "id": "cue-2152",
+      "timestamp": "35:52",
+      "seconds": 2152,
+      "text": "Such a dialogue can be done, again depends upon your risk appetite, try to get whatever money during their phases, I just keep deploying like a very average investments start you in 20 to 21 times earnings I am taking this thought horizon that if by 2028-2029 I have a good time horizon or ample horizon If my average investments are started at 2221 times earnings in the P-P-P ratio When I started investing in index in stocks If the index is still at 1718 P, then below average market valuation will be there."
+    },
+    {
+      "id": "cue-2183",
+      "timestamp": "36:23",
+      "seconds": 2183,
+      "text": "Right, so the idea is that you accumulate in the accumulation zone, you accumulate in the bear market, whether you accumulate units, mutual funds, funds or Nifty. Right, and you get to accumulate in our horizon where pessimism is there. Then after 3-2-3 years, India is the optimistic story, infrastructure story of the world, such a story, such a story. At that time, if you suppose 25-26 times nifty's P-Ratio gets, earnings gets peaked out again, then at that time also, the equity asset allocation should be reduced. Right now, the asset allocation is going on very well for my equity."
+    },
+    {
+      "id": "cue-2216",
+      "timestamp": "36:56",
+      "seconds": 2216,
+      "text": "I have whatever money I have, I am just deploying it there. If there is no one, then it is a good time to increase SIP. I can't give the next month or two months. But can I see 2020-2029 where the market will be substantially higher than where it is today? Answers probably yes. So let's go through this horizon where SIP is the advantage of increasing units."
+    },
+    {
+      "id": "cue-2238",
+      "timestamp": "37:18",
+      "seconds": 2238,
+      "text": "So when you go down, more units come right, so in this horizon you can accumulate more units and then once it goes up, then anyway this unit accumulation decreases, at that time in asset allocation, you can take some money out of the equity and add more, So that is the thought process which I am working with. Because my age is 30, I am working with 42.45 K. So I think easily my risk appetite could be, I don't think my risk appetite is going to be up to 65-70 K. I hope it will be up to 80-90 K. But again, you have to ask the question of personal finance."
+    },
+    {
+      "id": "cue-2272",
+      "timestamp": "37:52",
+      "seconds": 2272,
+      "text": "But I think today is the market where gradually you can keep increasing your asset allocation towards equity. My circumstances are different because I don't have any liabilities with me. And so I can, I don't have any debt liabilities like neither a kid nor a wife? So my expenses are also reduced because that is what gives me power to stay 100% invested. Maybe not the right advice for you. Maybe keep some cash 15 to 20% cash so that you can sleep well at night and deploy that cash in tranches. Whenever it goes below above 200 DMA, whenever it goes below 20%, deploy one tranche."
+    },
+    {
+      "id": "cue-2317",
+      "timestamp": "38:37",
+      "seconds": 2317,
+      "text": "If you have a choppy market for the next 6-7 months, you will get a lot of opportunities to deploy tranches. I will show you in the market dashboard."
+    },
+    {
+      "id": "cue-2325",
+      "timestamp": "38:45",
+      "seconds": 2325,
+      "text": "This data stocks with price above 200 DMA now it is 20% sometime it was 16% if you historically see it bear market goes below 20% repeatedly when the peak of the bull market is and you see this data is 93-98% anything above 80% or anything above 80% is dangerous or in times you can reduce equity allocation, if you apply this indicator in your asset allocation, we did a back test for 20 years this is not data in 20 years but I will try to include 20 years of data if you just apply this one indicator on your asset allocation journey it will work wonders back testing can also be done by clod we can ask clod to do back testing on this great for HVDC, Ajay Ji's prompt I will just share it in the next class."
+    },
+    {
+      "id": "cue-2377",
+      "timestamp": "39:37",
+      "seconds": 2377,
+      "text": "Great. Ya, me ko lagte my risk appetite, Rehni wali, bhoj jyada. Everyone will get access to the third class. Even the non-SYC members. Prompt's library, Sagar Ji will just share. Again, umer, so my income is lumpy toh abhi, mein baas ho sath hai, 2 months baat phir cash haj hai. So again, that's the story. Actually, the thing is for me, there were some of the private investments which I did long back three, four years ago. So some of them have been, some of them we just sold off the markups walk-ups I though there was a buyer because that company is going to IPO."
+    },
+    {
+      "id": "cue-2408",
+      "timestamp": "40:08",
+      "seconds": 2408,
+      "text": "But from there also we're getting a tranche of cash. So that's again, it's my personal situation though. It's like a I didn't know capable to be a good one though almost 7% of PF cash are additional. I didn't know I'll get it but last one month we put a lot right. Well, again, they have the large P fund wants to buy out every one of us. So you're like, okay, why not? We need cash to use a God cash also. So again, it's my personal, see personal finance will be different, right? So again, that is there. So easily you can go towards different places."
+    },
+    {
+      "id": "cue-2441",
+      "timestamp": "40:41",
+      "seconds": 2441,
+      "text": "They really include all the prompts and do we have to take paid version now up sorry tools. Well a free version to start kids is this bear better. It was a paid version they look at the paid version like a more than enough. The recent adi farm away that's not a warning letter. It's just a procedural it's an observation and it's not linked to data issue, data integrity issue, not a serious issue. It doesn't lead to a warning letter. Usually if there is a data integrity issue, it leads to a warning letter. Most probably it will lead to a voluntary action indicated."
+    },
+    {
+      "id": "cue-2471",
+      "timestamp": "41:11",
+      "seconds": 2471,
+      "text": "Now again, because he is a student, I had done this to show him that he is a student, so he was here in the office. So I just was just showing this to him. So actually I uploaded this in the Aalti Pharma's ES. And how serious can this be? And just procedural or won't lead to an OIA. So one observation is genuinely low. The dangerous 483 forms proceed with 5 to 10 plus observations. So in case of one observation, as I said, when it came to the DVC case, there were 10 plus observations. And so it's the best case outcome for 483, sort of no action indicated. It's just procedural ignition."
+    },
+    {
+      "id": "cue-2508",
+      "timestamp": "41:48",
+      "seconds": 2508,
+      "text": "So you can get like more of these insights if you use Claude more right to get understanding. If you want to subscribe to like stock scans, you can use S O I C tribe 10 as a coupon code, right? Market overview yaya abhi kithi baali market overview karayaya rando, it's like same market overview, choppy market, sideways market, switch to better opportunities if you find them. Don't be lost, I was. At this time, 10-20% stocks are falling. There is no one who has 4-5x stocks. And market environment hardly 20-30 stocks will be working out of 5000 plus companies in the listed space."
+    },
+    {
+      "id": "cue-2541",
+      "timestamp": "42:21",
+      "seconds": 2541,
+      "text": "So again, it's stuff guys. It's a choppy market. This day is saying right believe in the long term growth prospects, right? For the SOIC membership, for existing members, 50% off to the SOIC membership. So you can use this renewal link you can use. I'll just share the two and three renewal links with you. Just in the comments for any SOIC members who want to renew, you can take this. You can just check this out. No, we don't have a small case."
+    },
+    {
+      "id": "cue-2571",
+      "timestamp": "42:51",
+      "seconds": 2571,
+      "text": "We onboarded on small case once, but we didn't launch it because that is why we are not there so that is the only thing we didn't know right so we are onboarded but we are not there on small case so fully that answers it maybe asset allocation in the future sometime 2-3 years down time, asset allocation type product, there is debt or equity, different different funds or ETFs, but that will be a very passive product in nature because it may be a whole problem. But this is a renewal that we posted if anyone wants to subscribe. Okay, next offline class here I will do in May."
+    },
+    {
+      "id": "cue-2612",
+      "timestamp": "43:32",
+      "seconds": 2612,
+      "text": "I am coming to Bangalore on the 3rd of May. I'm coming to Bangalore. I think renewal link we'll just share it on Telegram group itself. I think I'll just check if it's not working. I'm coming to Bangalore on 3rd of May folks. So that has been, We are just going to book the venue soon. Bangalore is probably on the outer side of Ring Road. GIFCT's funniness is that in April we will do the webinar. I think last week of April we will do it. So from May we are launching it. But folks, it is a bit of a regulator that we are waiting. We will do the Radisson Blu. Great."
+    },
+    {
+      "id": "cue-2649",
+      "timestamp": "44:09",
+      "seconds": 2649,
+      "text": "Thank you everyone for the birthday wishes again. Have a great Sunday ahead. We will meet for the third class. Third class I think if I am traveling, we will do one second Sunday of April. It is the second Sunday of April. We will do the third class. Thank you so much for the birthday wishes works. Jay Hind have a great Sunday ahead. Don't fret too much about markets. Business is the key. Do the substitute. Don't go for the notional losses. The market like small cap index is down 24-25% in the last two years. So don't worry too much about the markets over three, four years."
+    },
+    {
+      "id": "cue-2683",
+      "timestamp": "44:43",
+      "seconds": 2683,
+      "text": "If you have done the business selection well in 50 to 60% of the stocks you will end up doing well. So that's the framework that you can take. Thank you everyone for the birthday wishes Jai Hind. Thank you everyone. Thank you. I'll share the renewal link on Telegram group. Thank you everyone. Bye bye."
+    }
+  ]
+}

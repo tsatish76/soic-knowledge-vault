@@ -15,7 +15,7 @@ const isDragging = ref(false)
 const hoveredItem = ref(null)
 const tooltipStyle = ref({ top: '0px', left: '0px' })
 
-const TRANSCRIPT_COURSE_ORDER = ['chk', 'cc', 'fa', 'vp', 'bf', 'bs', 'fas']
+const TRANSCRIPT_COURSE_ORDER = ['chk', 'cc', 'fa', 'vp', 'bf', 'bs', 'fas', 'ai']
 const TRANSCRIPT_COURSE_LABELS = {
   chk: { code: 'CHK', name: 'TVGP Framework Checklist' },
   cc: { code: 'CC', name: 'TVGP Crash Course' },
@@ -23,7 +23,8 @@ const TRANSCRIPT_COURSE_LABELS = {
   vp: { code: 'V&P', name: 'Valuation & Strategy' },
   bf: { code: 'BF', name: 'Behavioural Finance' },
   bs: { code: 'BS', name: 'Buy Sell' },
-  fas: { code: 'FAS', name: 'Filter A Stock' }
+  fas: { code: 'FAS', name: 'Filter A Stock' },
+  ai: { code: 'AI', name: 'AI-Powered Investor' }
 }
 
 const isTranscriptsMode = computed(() => route.path.startsWith('/transcripts'))

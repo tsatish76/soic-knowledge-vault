@@ -363,7 +363,8 @@ const COURSE_LABELS = {
   vp: 'V&P · Valuation & Strategy',
   bf: 'BF · Behavioural Finance',
   bs: 'BS · Buy Sell',
-  fas: 'FAS · Filter A Stock'
+  fas: 'FAS · Filter A Stock',
+  ai: 'AI · AI-Powered Investor'
 }
 
 const route = useRoute()

@@ -45,10 +45,16 @@ const COURSE_META = {
     name: 'Filter A Stock',
     accent: 'violet',
     desc: 'StockScans, domestic & international screeners, CANSLIM & falling knives'
+  },
+  ai: {
+    code: 'AI',
+    name: 'AI-Powered Investor',
+    accent: 'cyan',
+    desc: 'LLM guardrails, StockScans CSV triage, Bull/Bear/Base models & Claude Skills'
   }
 }
 
-const COURSE_ORDER = ['chk', 'cc', 'fa', 'vp', 'bf', 'bs', 'fas']
+const COURSE_ORDER = ['chk', 'cc', 'fa', 'vp', 'bf', 'bs', 'fas', 'ai']
 
 const activeCourse = ref('all')
 const searchQuery = ref('')

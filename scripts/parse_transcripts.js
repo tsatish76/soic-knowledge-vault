@@ -21,7 +21,7 @@ console.log('🎙️ Starting SOIC Transcript Ingestion & Normalization...\n');
 
 const timestampRegex = /^\[(\d{1,2}):(\d{2})(?::(\d{2}))?\]$/;
 
-const subcourses = ['chk', 'cc', 'fa', 'vp', 'bf', 'bs', 'fas'];
+const subcourses = ['chk', 'cc', 'fa', 'vp', 'bf', 'bs', 'fas', 'ai'];
 const manifest = {};
 let totalTranscriptsParsed = 0;
 let totalCuesParsed = 0;
@@ -41,7 +41,7 @@ function normalizeLectureId(sub, filename) {
   // FA_Lec01_... in fa -> FA_Lec01
   // VP_Lec02_... in vp -> VP_Lec02
   // Lec01_... in cc -> CC_Lec01
-  const match = filename.match(/(?:(?:FA|L3|CHK|CC|VP|BF|BS|FAS|SF)_)?Lec(\d+)/i);
+  const match = filename.match(/(?:(?:FA|L3|CHK|CC|VP|BF|BS|FAS|SF|AI)_)?Lec(\d+)/i);
   if (match) {
     const num = match[1].padStart(2, '0');
     return `${sub.toUpperCase()}_Lec${num}`;

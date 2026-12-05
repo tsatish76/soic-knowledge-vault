@@ -1,0 +1,941 @@
+﻿AI For The Intelligent Investor
+SOIC Labs: Become an AI-Powered Investor
+========================================
+
+[00:06]
+So, BOM, welcome to each and every one of you on the first part of AI for
+Intelligent Investors from SOIC Investing Labs. And idea today of today's
+session is that we will be doing an introduction on what is the use of LLMs, how
+to build guardrails, what type of LLMs are available and where can an investor
+help. So just before I start a standard disclaimer, nothing is a why or say
+recommendation. Any security that we discuss purely it's from the example of
+research cases we are not asking you to we are not giving you any target prices
+or stuff pure idea is to teach as such.
+
+[00:43]
+So, one question is what AI is and why it matters and what it won't do Right?
+
+[00:49]
+So, first we start with the AI at the end which we use as LLMs, large language
+models The large language models that we talk about There are many ways There is
+an open AI model which is the name of chat gbt an anthropic cloud model and the
+flexibility model and Google notebook lmb and jiminai then there are multiple
+tools for presentation so what ai doesn't do which I will give you clarity from
+the first thing, it won't pick your stocks, it won't replace your judgment, that
+part will always be yours Meaning AI won't pick your stocks, it won't replace
+your judgment, it will be your judgment But yes, why it can help you is that
+that hours of research can be converted into minutes of research if you know how
+to task And what AI is, it's a pattern recognition engine trained on text,
+powerful but not omniscient AI sometimes hallucinates, some LLM models
+hallucinate some reduce But you basically have to be strong in your foundation
+of fundamental analysis and technical analysis before you come to using LLMs But
+one thing is for sure that your productivity improves like I see in the team
+that the first annual report was not there, so it used to take hours at least
+40-57 minutes but now you can just summarize that entire thing into a one
+document similarly if we talk about DRHP like I just read a company DRHP by
+doing omni tech engineering so I just gave a prompt it just summarized it into
+like a 10 page or detailed research report Because there are a lot of
+unnecessary things in DRHP So, by giving one prompt, it simplified into that and
+it was very easy to read that Because you got the whole forensic analysis about
+the business And you got a lot of insight that what the company does is that is
+something that we will do in the library of prompts Part 2 because we are
+creating the library of prompts So that is what LLM can help you with.
+
+[02:52]
+It is a tool or it is an assistant for you in research. It is not something
+which is meant to replace your judgment. So you already know how to invest. This
+change is how you prepare.
+
+[03:02]
+And what really helps is that if you have idea about investing then you can
+charge your investment here, like the screening that I will teach you in the
+tool, So you can literally screen for stage 2 stocks which are in international
+markets You can screen for stage 2 stocks of US markets If you want to make
+presentations, if you want to visualize a value chain So with one single prompt,
+you can simply visualize a value chain which you won't get in Google images
+right? It is that easy to do right? So that is also something that we will learn
+in this session right?
+
+[03:42]
+So the idea is that let's do a basic intro that how can we do it? That What AI
+won't do for you is also very important. It won't be like if you research from
+AI, it will give you winning stock ideas. Your judgment will be yours. Your time
+horizon, your thought process, all those things will be yours. But you can get
+an edge like what we will discuss in detail That your bull bear based scenario
+analysis is Like if you have a basic idea about the company radio reading So
+when you come to valuation models, sometimes creating an excel sheet takes a lot
+of hours right.
+
+[04:17]
+How many of you have tried doing financial modeling activity yourself on excel
+this asking right. So what if I tell you key using LLM models is far easier to
+do jingo difficult to be lucky even if you're not trained on excel right or
+dashboard be banana right. So that is something that is epic it is like your
+modeling activity with a single prompt like it can just do it for you even if
+you are using Excel, you can even deploy an AI agent with yourself and
+connectors who are there, you can help there too. Right, so again, what AI does,
+it's like a prediction engine.
+
+[04:53]
+Like when AI runs, their training, the training of LLMs, it predicts what your
+next word will be or what the product possible outcome could be. So it's not a
+complete truth but it just gives you the predictions. So that is what it that is
+how it works right and the large language models which is the technology between
+GPT, Cloud, Gemini and every AI tools that you learn to use in this course how
+it works it's trained on billions of pages of text, it's it learned patterns in
+languages, predicting what words would come next.
+
+[05:23]
+The inside gets a prediction engine, not a truth engine, it predicts the next
+word, it doesn't know if the word is true or not, why this matters because when
+it says EBITDA margin was 23%, it's predicting 23% is plausible, It may not be
+the actual numbers So always verify So here sometimes there is a problem with
+hallucination When we open the libraries of prompt I will show you how you can
+make sure that you get to the 100% truth that you're not getting to a probable
+or plausible explanation. So that is an idea that we learn in the prompt library
+too. Right, so let's move on.
+
+[05:54]
+So when we start with the first principle, the first thing to remember is that
+it doesn't know anything like it has patterns not knowledge it can seem
+confident well can be also completely wrong but when I'm obviously telling you
+important things that some models hallucinate can be done so you have this thing
+against when we like proms build then you have to create a checks and balances,
+right? Context is everything. The better you prompt, the better answer is.
+Dharmijayan Garbira would still applies. Ki jobi aapka input oega, that will
+decide the quality of the output. That is for sure.
+
+[06:28]
+In some models, the output quality is so good that sometimes even if the input
+is 60-70% there, then even then the output quality will be there. I'll show you
+some examples by the end of it just to show you what all is possible. It's a
+research assistant, not an article, a brilliant intern who reads every textbook
+but has zero market experience.
+
+[06:45]
+But you can do market back testing which we will learn in today's session and
+different tools have different strategies right so like different AI tools you
+can use different strategies right so that's the idea right so just to give you
+one example of how you can do it like result season right So if there are 15
+companies and 45 pages each and 3 more are dropping tomorrow, you have a
+full-time job maybe 2 hours on Sunday, so you skim through. But what can you do?
+
+[07:13]
+That by using AI, where the use case rises, if the CAF has hedged on Q3's con
+call whereas MD was bullish, so what can happen is that you can just upload the
+transcript and you can even ask some of these models what was the guidance in
+the last couple of quarters and has the management been delivering or not so it
+can be a colour coded table, it can even take you to that particular conference
+call these things are included in stock scans and one more thing that we need to
+understand is that we talk to the developers of stock scans so I will just give
+you some ideas that we build the like work the talk tool just made different
+management's What are you doing and what are you delivering using some of the
+Chinese models.
+
+[08:02]
+Now your question is why Chinese models? Because whenever you ask a question,
+some tokens get consumed. Right? So again, this is just for extra knowledge, I'm
+telling you this right again, it could be relevant now, but some of these models
+like flawed or like perplexity or some of these models like these are super
+expensive right. When you are using it for enterprise, when you are using it for
+tools whereas some of these Chinese models are one tenth of the cost or one
+twentieth of the cost.
+
+[08:30]
+So it took us a lot more time to train them but developers were able to build it
+well and they got almost to 98 to 99% accuracy on that but took almost 6 months
+to train but the cost fell by almost 100th. But just to show you that if you are
+coding, again I am just asking, if you are a developer, you will know that
+reducing the cost of the token is very important. So, it is too expensive. This
+is a bit out of context, but that is something that I'll tell you. Again, I'm
+not from a development background. I just listen to people what they're doing
+carefully.
+
+[09:10]
+So another example is that, let's say example where you can help you. So for
+example, your father has built a portfolio listening to CNBC hours, right? And
+one of the companies that he owns has quietly increased the related party
+transactions by 300%. So what if every Monday morning he got a simple email, the
+three things that change this week across your portfolio, Bajaj Finance, new RBI
+guidelines, startup our new solar PPS, bill light promoter sold 0.3% HDA.
+
+[09:36]
+So actually this is also something that we learn in this workshop is that how
+you can insert your watchdice portfolio and whatever your watchdice portfolio
+has detailed development on every weekend, you can get an update on that right,
+that if suppose you miss out on it, but it will come to you as a newsletter just
+using some of these prompts Wouldn't that be amazing? What do you think folks?
+It's also something that we learn. But I'm telling you what is possible to do.
+What are the things that we are going to learn? Perfect. So that will be also an
+amazing thing to learn about.
+
+[10:14]
+So that is there.
+
+[10:15]
+So with every tool we'll show you, every problem that we teach every word flow
+that we build it all comes back to this key just my bar by this point pick you
+up key AI a full proof of key judgment to replace connect with new right it
+makes your judgment much better like it makes it gives you more information
+let's put it that way that is what AI does So we made a basic intro where it can
+help you Now let's go towards the landscape of tools We are going through a
+little theory part and then we will come towards the prompt engineering and then
+we'll come towards the market dashboard today that's the idea of today's class.
+
+[10:51]
+If you look at the tools, these are the different tools like I personally use, I
+will tell you in that too. So, like I said, on chat GPT, general purpose
+analysis and first draft research is really good. BP search feature also on chat
+GPT is good. Then clod, the thing is, actually I used to use a lot of chat GPT,
+but then I switched to clod and publicity for finance specifically. Publicity to
+finance specifically. Publicity finance is really good because it gives you a
+lot of data oriented answers. Similarly, Claude is also really good for deep
+dive analysis. Gemini is also there.
+
+[11:30]
+So Gemini has a lot of access to the Google research and Google articles, it's
+also really good. Then on the notebook at L.M., tomorrow, Sahil and Sid will
+present how you can make epic presentations, how you can upload documents and
+how you can take complete advantage of that.
+
+[11:45]
+Then GROC is there, so GROC's real-time sentiment from Fin-Twit has a sentiment,
+but I don't use GROC that much because I think for some reason like GROC used to
+be really good but then the answers of late have just fallen off but out of like
+these four tools are the ones and notebook LM is the one which one can use for
+creating presentations to get a knowledge about different con calls to summarize
+the DRHPs to actually create value chains like the notebook LM and a combination
+of chat, GBT and jivani can do the trick for deep dive research and for a better
+understanding of topic or to do market backtesting, tools like clod and
+publicity come into play.
+
+[12:25]
+So these are the tools that one can use. Now there are free tools and paid tools
+in this, we will talk about what are the free tools and paid tools that you can
+create. So let's see the first step of chat gpt. So the free tool of chat gpt is
+gpt 4 mini. So good for basics, limited file uploads.
+
+[12:45]
+Right now you can't upload more files to one stage if you want it to be close
+context research so here one more thing is very important that there is an open
+context research and close context research so if you upload some documents on
+the notebook lm then it will just go through and do the research on those
+particular close documents Whereas open context research may if I ask Claude to
+do a deep dive research on some particular industry And I give it a prompt to
+keep tuk tuk tuk in cheese over a couple research can you So sometimes it like
+it will do an open context research, it will go through all the con calls,
+through articles about the industry, DRHVs, so it will be an open context, it
+will go through multiple resources, whereas in notebook, you work in a close
+context look, but in notebook LM open context also has a recent introduction,
+where you can do research from the web But that is an important classification
+to make which I hope fully you understand when we learn to use these tools So
+let me tell you about chat GPT paid chat gpt plus gpt4 and web browsing file
+uploads custom gpt so this is the paid one right best for general purpose
+analysis quick summaries brainstorming and first drafts deep research feature is
+also good on chat gpt but hallucination on specific numbers can be the loses
+track on very long documents that is something that I have seen whatever I am
+putting here I have used these tools for almost like some of them for last one
+year some of them for last 3-4 months so you can just tell that sometimes when
+there is a long document sometimes hallucination is done on specific numbers so
+I will just ask the developers because there are many engineers and developers
+in our community Have you felt the same sometimes if you use Cloud and GPT, do
+you feel the same sometimes?
+
+[14:29]
+Or do you hallucinate a little? Well again, it's my limited experience, I'm not
+from a development background let me just warn you in advance So hopefully, the
+non-developers are like me, now the answers are in the comments So that is
+there, again pros and cons, so I am telling you the pros and cons of all. So
+this is usually how the chat GPT interfaces, like you can change the models and
+stuff. And like, so this is just one example, then Claude is there. Now, Claude
+is a bit less famous than chat GPT amongst a lot of like, like peers.
+
+[15:03]
+But one thing which I will tell you is I've been using Claude in Public City
+it's very difficult for me to go back to chat gbt for deep dive research that is
+again just my own experience. I don't know how much you guys won't get a valid
+dragon. If you are sitting on chat GBT, then you can use it. You can count it in
+hallucinations. We will learn in prompt engineering.
+
+[15:27]
+But I just find the answers of Claude and Proplexity were for things related to
+finance to be beyond exceptional and even for screening, even for, again, I
+don't code, but even to code some of these like, vibe code some of these market
+dashboards and stuff, I find Claude and Public City to be much better. It's a
+data comprehensive, it's like, with 99 data from the nifty fifty, like Claude
+has done a market-backed testing for me. Right? And it has also given me all the
+data sources where did I get these things from? I'll just show you that So does
+it hallucinate?
+
+[16:09]
+Frequency is very less versus open AI, chat GPT You can upload documents and one
+more thing is that if you say that you should find out the growth triggers from
+the Q3FI26 conference call of gravita, it will automatically search the Q3FI26
+con call and give you the answer. If you put this prompt in chat dpt 10 times,
+then what will you do 8 times, you won't be able to find the con call of Q3, But
+something which I have benefited out of clod a lot more.
+
+[16:37]
+If you are using developers in the comment section for investing, have you also
+felt the same developers, non-developers not those who are asking a question to
+them? I can write a Prom to stop hallucination that is something that we also
+learn right Live data, I think again I am talking about recent quarter results,
+I am not talking about the stop price Why do you think 526 hours per suppose? I
+ask and they bring it, 5CNN Again this is my limited experience But for annual
+reports, for close context, when you provide files, then hallucination gets
+lesser.
+
+[17:11]
+So I will tell you how to make sure it hallucinates less. Right. So, Claude and
+then GPT. If you give all files or better source in GPT, that go from C, I don't
+hallucinate, give me specific numbers, don't date dream, like all those types of
+problems that we learn, if you enter that then hallucination lessens, right? But
+Claude is better in this scenario.
+
+[17:34]
+But Claude's free model after some particular prompts you will see that you have
+run out of tokens and the paid model that is 2000 rupees a month and there is
+also a limit on to that the $20 per month model which is almost 18 to 1900
+rupees per month. And so this is with Claude chat GPT got your paid model. This
+is also similar price was for a month. Similarly, a core there perplexity to
+perfect city may free tears available and that is five pro searches per day
+standard searches are unlimited and paid model is like 1700 rupees per month.
+
+[18:10]
+Perplexity I also find is also really good for finance and in Perplexity to
+build some of these market dashboards stock particular dashboards. I made a
+dashboard for the infotech. I made a dashboard for the Omni tech engineering
+company. So it becomes detailed. I mean, what is a prompt? You just give one
+prompt. It can be in the cloud. It just gives one prompt. Just creates a
+completely interactive dashboard. It is also interactive. The graphs are
+interactive. I will just show you the market dashboards because we are doing an
+intro session. So, the sources, the complexity gives you a response.
+
+[18:57]
+So, you can even go through the sources where the response is. So, that is
+something which also other tools also do if you put it in the like prompt itself
+but in the publicity, it's a little good that again it just gets in the case of
+finance I just felt that it just gets very close to the data source that you
+have clearly mentioned that This particular fact we have taken from this data
+source. Right, so then Gemini is also there. Gemini is also epic. Right, so for
+sector level research, like for hospital sector, it is also really good.
+
+[19:30]
+Right, so for deep dive research, Gemini, I felt that the answers to Gemini is a
+lot better to create an industry deep dive from a particular research report But
+I am telling you all the tools, what you should do according to me, you should
+take one tool Whether you watch chat, watch plot, watch publicity or Gemini I am
+using all of them, But you should take one tool and master it Because every tool
+has its own nuances But you should take one tool and build muscle memory on it.
+
+[20:05]
+If you had to take one tool, either it could be Jemenay, either or it could be
+perplexity, or it could be Claude, or it could be chat GPT. But I think I'm
+leaning personally, I'm leaning more towards Claude or a mix of Jemenay with it
+because Jemenay may Google, Google access with other articles and stuff cup. So
+that is also one of their things and actually Google Finance because they've
+been making a lot of advances in Google Finance. So Google Finance is also
+getting integrated with Gemini.
+
+[20:31]
+I think in the next 3-4 months, more improvements will come Publicity finance is
+also really good, you can upload your watch list, you can get notifications on
+your company, literally you can get emails on weekends So that also, its free
+tier model is also very good for the publicity, if you want to use it So that is
+also some of the rules that one can use So we learn what are the uses of
+different tools because most of the things you can do on all the tools But I'll
+just ask you this, just to see in the comments who is using what tool.
+
+[21:03]
+Just drop the tool that you are using in the comment section below. Chat, GBT,
+Cloud, Publicity, Cloud. Actually, Screener AIB in LLM models we trained. Don't
+worry if you are not able to understand anything, I will make you understand
+from scratch. Just introduction session. You can think of it. See edge will
+always, so this is something that is important. The edge that you have, that is
+not in the tools, like it's just that your work becomes a muscle memory, but
+your edge I think lies more in terms of your judgment, your type of stop where
+time should be spent.
+
+[21:38]
+What we have learnt in the S.Y.C course is how to better research, where again
+probabilistic scenario analysis, where more growth triggers are playing out, so
+your edge will be in your judgment, right? So your analysis part or behavior
+part will be in the information edge because of all these tools will get
+completed eventually. Right, so that is it. GROC is something that you can avoid
+because Like answers have fallen off a cliff lately. And finally, you can use
+the free notebook LM. It's very good. Again, if you have taken the Google
+subscription, then it's already included. Right.
+
+[22:13]
+So if you have taken the subscription of Google workspace, then again, we will
+learn this with the style and sit that how they are using it to create
+presentations, value chains, I will also bring Naman to it. How can you do
+analysis in this? So just treat today's session as an introduction session.
+Tomorrow we will do a lot more grunt work. How can we upload it and make
+different PPTs.
+
+[22:36]
+Again, For example, you can put eight brokerage reports And you can give a
+prompt What's the consensus target price and where do analysts This is the
+growth outlook of the diagnostic sector So this is a close context research this
+is how notebook lm looks like right so again office power context darling it
+will go as a good chance I'm right so sorry tools kind of face I'll go to the
+king of the guy this is for Gemini right this is how the interface looks like
+for a publicity this is how usually the interface will look like for Claude this
+is how the interface will look like right and for that gbt this is how the
+interface looks like For Perplexity, this is how usually the interface will look
+like For Claude, this is how the interface will look like And for DadGbD, this
+is how the interface looks like It's like a very simple term Many people treat
+it as chatbot But actually, I am not a chatbot, I can do much more for you.
+
+[23:23]
+So that is usually how the interfaces look like. So what are the Indian
+platforms? I think there's a screener.in where you can ask questions from where
+you are. But there are tokens in it too, after particular questions they'll
+charge you. On Stock Scans, we have added the feature of guidance, right? So let
+me just show you one small example of how we are building this in Stock Scans.
+Just a second, I'll show you these macro dashboards also today. So, I think
+introduction class may give you a lot of curiosity how to do all this in just a
+second.
+
+[23:57]
+We have just again the stock scans of the members. You will see here, we have
+used LLM, we have put guidance tracker, here you will see one more option of
+detailed report. I will just be a prompt, give you a 20 page report on this
+particular business. So that is something that will be working on, team is
+working on. But guidance tracker is like this. So this is how it looks like.
+Like what the company has guided for last 12 to 16 conference calls. If suppose
+if you see guidance has been met, you can go to the page and it will be
+highlighted for you. This is how it will look like.
+
+[24:43]
+The company guided this and this is the progress. It's also something that we
+have built right. So it's something that you can use I think is getting deployed
+across all companies eventually. Like in GPIL if you look at the guidance
+tracker then you can check the met and missed type of missed type and in
+progress.
+
+[25:02]
+So what is the progress and this gives you a very good idea of long term vision
+if you see here, if I just want to read the management guidance we will learn
+this in the walk the talk but here if you take an example of the long term
+revenue guidance of the company, right, so just click on this and you'll just
+come to this page and you'll see the annual revenue cut target FI 30 to 25, 000
+kroner by FI 30, right, So it's a revenue guidance that they've given. So this
+is just a revenue guidance that the company has given. You can even come to that
+particular page.
+
+[25:37]
+So this is just one small use case. So what will we do? We will make a prompt.
+And again, how do we gather all the guidance from the company? We will learn
+that too. And what we will also learn. Is there how to screen for companies
+which are guiding for 20% plus bottom line or top line growth That is also a
+prompt that we will use If you use LLM, you will get the guidance of the
+companies. That is also something that is epic. International Stocks is a thing
+that gives you access to live conference calls. I am just first telling you
+about tools and the thought process that gives you an access.
+
+[26:18]
+So in India, there is a tool called Tejori Finance. So let me just open, like, a
+tool by doing a con call monitor. So basically, live con call is running and
+along with you, what will happen is that I think the tool is down right now.
+Again, it's open. So this is how the Joeri Finance Concol monitor looks like. So
+basically this is something like suppose if this company conference call is
+going on 1pm conference call, right then 2pm the conclude.
+
+[26:50]
+Sometimes what will happen is that it will take time for it to get uploaded to
+the exchanges but if you want to read it in 1 hour time or if you want to read
+it in 30 minutes time then it will be published at the same time as if there is
+a company conference call like Omnitech then at the same time I have not logged
+in yet But this is how it looks like. Whenever the company's conference calls
+are happening, it's uploaded at the same time. But again, this is more of an
+institutional use case. We'll have to see what the pricing for this has been.
+But it's also a tool that exists.
+
+[27:25]
+So I'm just telling you these tools are there, right? You can take transcripts
+of live conference calls. When there is a conference call, suppose if you
+weren't able to listen to it but you want to read it quickly so transcripts are
+also there and AI summary is also there conference call this is also a tool that
+exists so the idea is that I will tell you from tools, then I will tell you a
+market dashboard and I will give you an introduction which tool for which job
+you can use For example, for ideas, you can use the screener stock scans, right?
+
+[27:55]
+But then what you can do is you can upload the ideas in the chat GPD for thesis
+exploration. I'll just teach you a prompt which will give you, if you put that
+prompt on any company, it will give you a 15 to 20 page deep dive research
+report on that particular business which you can use to study that business. So,
+what can you do in the earnings season? You can upload these transcripts and ask
+for contradictions and deflections. If you suppose that Q3's earnings conference
+call is supposed to be uploaded to the cloud.
+
+[28:28]
+Now, I can ask you to see what the management has done in the past and whether
+they are walking the talk or not and are there any contradictions that arises
+versus the last few con calls? Either you can give it to you in a table format
+also. Deep dive company analysis, you can upload annual reports, even you can
+generate a research report. Sectoral research reports can also be generated.
+Recently, to understand the HVDC sector, I just started reading it but it seems
+there is no deep dive research report in India. So I just generated a couple of
+them using like Claude and Jim and I, right?
+
+[29:04]
+So a detailed 40-50 page report is here, which is Siemens, Itachi, Quality
+Power, KSH International, right? All the like, G-Evarnova, international peers,
+who are they? Why are they doing this sector well? Their entire value chain, I
+got a deep dive research report on. So that is also something that is some which
+really adds value to when we use it. I mean, I will tell you use cases. Now, you
+have a question. You have been asked that we are talking about LLM. So, is it
+worth it that like free versus paid? He is it worth 2000 rupees a month.
+
+[29:36]
+So, I'll just say that you have 15 to 20 hours per month on research. Right. If
+you do a job, then maximum you can give maybe 2-3 hours a week. 3 hours a week
+max. Right. 30 minutes a day types. If you do it, then 3 hours or 4 hours a week
+is more than that, you can't give it So if your time is worth 500 rupees an
+hour, that's almost 7500 to 10, 000 rupees a month in savings If you have 500
+rupees an hour, then you have time to think about it And if you are spending
+like 15 to 20 hours on research, like just reading documents, right, without any
+concession that you don't get any context.
+
+[30:11]
+So that is something where I think it can really help you, right. So like the
+fraud in the Gensol, if you were in a chat GPT or somewhere, you would have a
+simple prompt. You would have known that through forensic analysis, this company
+is not worth my time. I personally feel that these subscriptions are an
+investment and it's not a cost. How many of you agree with me after using some
+of these tools? These subscriptions are not a cost, these are investments. How
+many people can keep a team with themselves? How many of you can use a team of
+IP? Co-pilot, I don't use, I don't like it.
+
+[30:46]
+I used it once but I didn't like it. I'll share all the prompts of deep dive
+research reports that I've created ever. So you'll get a tool subscription and
+your mood will be enough. How to get promotional tools? If you have an Airtel
+subscriber, it was being for free. Google and Gemini, Google with Jio, I think
+it is there. So, you get tools for free, again, whatever Jio subscribers are.
+So, I don't think, like, sometimes you can even get those offers. So that is
+there. So again, that is there. But I think it's worth it if you get a free jmni
+app with any subscription of your life.
+
+[31:28]
+So you learn jmni app. Right? You can integrate jmni app in your life. You were
+getting free with the Plexity Airtel for 1 year You can learn as much as you
+want to I think you have now taken a free model But that was there But this is
+about tools The most important thing is that it is prompting engineering What is
+prompting? Just think of AI as a very knowledgeable child who is full of
+information. The type of question that you will ask but it is innocent. The type
+of question that you will ask it will give you that type of innocent reply. Like
+what is a bad prompt?
+
+[32:02]
+So prompt engineering is very important. So in this I am writing CRP framework.
+You can write CRP somewhere. That is context, role and then a prompt context,
+role and then prompt like bad prompt which people use like chatbot tell me about
+Infosys you will get a wikipedia summary what's the point right? But good prompt
+is that you are an equity analyst covering Indian IT services analyze Infosys
+Q3FI26 results compare revenue growth guidance versus actual last four quarters,
+flag any change in the deal, TCV commentary. Now that that is it. You'll get an
+institutional quality analysis.
+
+[32:40]
+Ekor Baapko Pram Pradato. Keywater world-class equity analyst working for
+Goldman Sachs. Right. Create a deep dive research report on the business model
+of DVs laboratories, like describe what the company does. Why is it
+differentiated? What is the value chain that the company operates in? What are
+the growth triggers for the company? What is it that the company is doing
+uniquely versus the peers? What will be the margin trajectory when described a
+bull bear based scenario analysis for this company over the next three years?
+And also lay out all the key growth pointers and the risk pointers.
+
+[33:15]
+Do this task well. This is for example a prompt. Right. So what did I give in
+this? I gave a role. What is world class equity analyst working for Goldman
+Sachs. Actually, I can say that give me the PDF of the report in a Goldman Sachs
+format. Actually, the reports of Goldman Sachs come in white and blue color. So
+you will make a PDF like that. But if you see in this, why is it a better
+prompt? Because it defines the role and it also defines the context and I have
+asked specific questions.
+
+[33:43]
+So a very important thing to understand is that the more specific your questions
+will be, the better the answers will be. So this is what prompting is. Those who
+can ask good questions will end up becoming very good research analysts using
+AI. So again prompting again, again, it's called modern day coding language.
+
+[34:02]
+So a lot of people say English is a modern day coding language because you can
+simply get good answers if you ask good questions So these are the rules of good
+prompting You can take a printout or a screenshot of this where you will get a
+presentation Actually if you understand this context, you can do any way to
+master it I will give you many examples We have made a library of prompts We
+need 8200 prompts So I will give you access to the library tomorrow. You can get
+hold of that library. First, give it a role.
+
+[34:31]
+Suppose if you are teaching, like suppose if you are giving it a role of an
+equity research analyst, so that is how it will prioritize information. Give it
+context. Upload the document, tell which company, which quarter, which sector.
+Sometimes if you're not even uploading the document, mention the particular
+conference calls, right?
+
+[34:48]
+Go through the latest conference calls, go through the last 12 conference calls
+starting from the latest one go through the last five years of annual reports
+right Malabh bhai ze agar aap clod mein idin hai context to aajate right but if
+you upload documents then it is better still because just as a chat GBD type if
+you don't give then hallucinate sometimes if you have the latest data access
+then be specific about what you want give me top 5 red flags in related body
+transactions with page numbers for example right and tell it the format give me
+this as a table with columns for metrics, right?
+
+[35:18]
+So you can take it to the table to get financial analysis. And ask it to
+challenge itself. Suppose when you have a thesis app, like I do in Claude, I
+discuss the company, then Claude says, assign probabilities on which growth
+trigger could play out. It gives me percentage wise probabilities and it does a
+scenario analysis. It has so much chance to play out that if growth in this
+particular company, for example, in the same life, then there can be chances of
+this happening.
+
+[35:47]
+Sometimes I have done this too, I have uploaded some company's export data in
+LLMs and then it gives me a context or what molecule is going for, what export
+data is going into which geography. But that is the use case. But these are the
+rules of good prompting. If you remember this, give it a role, give it a
+context, be specific about what you want, and tell it a format. And sometimes
+you can even do scenario analysis or assign probabilities. So CRP framework that
+is context, role and prompt and be specific with what you want. Right. So this
+will give you a good example.
+
+[36:20]
+Now, just to give you one small example, right? So after this, I will take you
+to market dashboard. So we will learn till market dashboard. So just one simple
+overview of her prompt. You are an equity research analyst. I'm uploading the FI
+25 annual report of let's say, Gravita. Prepare a comprehensive analysis
+business model, competitive positioning with regards to the financial trend,
+management quality signals, key risks and format as a research note. It will
+give me a very quick summary of it. For insects, what can we do? We will put it
+in the seed.
+
+[36:50]
+Dig deeper, focus on changes of accounting policies, related party transactions,
+growing faster than the revenue, contingent liabilities, order qualifications if
+any, cash flows versus reported profits divergence. Contrarian prompt can also
+give that make the bear case, what are the top 5 reasons why this stock should
+underperform. It is a fun activity. You can do it.
+
+[37:11]
+Your best holdings are that you should write the stock name and say that you are
+an analyst who specializes in mining risk factors in companies right to make a
+bare case what are the top 5 reasons this talk could underperform be specific
+and reference data from the annual report and again you can mention any calls so
+it will give you a complete bare case or this can be your thesis breaker so that
+is also a fun activity that one can do themselves when they are giving prompt.
+
+[37:38]
+But I will take you to market dashboard and then I will show you a few prompts
+and today's session we will do like an introduction and then we will go to
+different tools. Let me just take you towards some of these tools. Now, let me
+just show you how this actually works in real life and what are the advantages
+of using it, right? So, this is perplexity that I've opened right now with you
+and just read my prompt. It's a very simple prompt, right? You are a world class
+top-down equity market analyst in India.
+
+[38:17]
+So, I gave you a role and task Dignab, create an interactive macro dashboard
+which depicts the following. Now I'm being very specific. I mentioned four
+points. Just learn through the first principles. The tool can change but you
+will understand as well Create an interactive macro dashboard which depicts the
+following Normal GDP growth rate of India between 2000 to 2026 We have seen that
+when the normal GDP growth rate slows, people say that the equity market returns
+to India So I want to see this in data whether it is happening or not.
+
+[38:50]
+That the normal GDP growth rate of India between 2000 to 2026. This is something
+which I gave a very specific. EPS growth rate of Nifty 50 companies between the
+same period. Make a column where Nifty 50's growth rate is also required.
+Returns generated by the index in this period and draw a correlation between all
+the three Do the task well So again, I can prompt it Now there is one more thing
+that I can prompt So I take an example that I come to chat GPT right.
+
+[39:23]
+So as if I want to write a prompt, then what can I do here for example, this to
+career, so as I said here again, I was researching the Indian markets and found
+whenever, I take an example like this, I am writing a prompt? I was researching
+the Indian markets and found that whenever nifty P ratio goes below 20 and if
+someone invests, then the next 3 to 5 year returns look really good. Can you
+give me a prompt that can help me backtest this and create an interactive
+dashboard that has relevant charts, right? So see what type of prompt LLM itself
+is giving me.
+
+[39:55]
+You are a world-class quantitative equity analyst and a Python developer. Your
+task is to backtest and visualize a valuation based investing basically strategy
+in Indian markets using the Nifty data. There's the hypothesis that when Nifty
+PE ratio falls below 20, forward 3 and 5 year returns are significantly above
+average and this will, it's a complete prompt that it has given me. I can just
+copy it from here and just paste it. Right. So it can give me a complete type of
+prompt.
+
+[40:22]
+Now why is this SOIC style saying that because it knows that we have repeatedly
+given reference to SOIC style that we have trained GPD on it because we have
+uploaded some of our PDFs and stuff so now it has a context we work somewhere in
+SOIC or we are analysts in SOIC so it has a context just keep mentioning that
+you can make it in the SOIC way So the more you work on a tool, the more context
+it has. I'll just show you one of the things to you just over here. How it
+created a dashboard. So I just gave this prompt, I just entered and it just went
+through this.
+
+[41:01]
+So it took almost 10 minutes and after 10 minutes it just created this so I'll
+show you the interactive dashboard and also show you what learnings you can draw
+from this. Now if you are back testing then you have done SOIC course which is
+called Nifty Ranking Meter which is the P-E ratio of 20 to 5 years.
+
+[41:23]
+But some people have back I have been saying that the nifty ranking meter is
+that the P ratio goes below 20, returns are better, 18 goes below, so it gets
+better in the next 3 to 5 years But someone has done back testing of that fact,
+today we will do back testing of it Shall we do back testing together on that?
+Are you excited to do it? Perfect, it will be a good activity to do. The
+technicals also work. I will give you the entire prompts library tomorrow. You
+can easily check it out. So, as an example, Indian macro dashboard. So, this is
+again, this is the normal GDP growth rate.
+
+[41:47]
+This is the earnings growth rate. What is the earnings growth rate? Growth rate
+has been for Nifty 50 Again, it has created I have not done any creation I have
+just given a prompt So just look at this It has done that And the correlation of
+it has given me the data What is the correlation of it? Anyone of us can do it
+It is that easy What is the correlation between the GDP and the APS growth? That
+also gives me GDB growth on Nifty 50 correlation.
+
+[42:21]
+This is how I get the data in front of me Then, I can also do an overview Now,
+in the overview, you can see that When the normal GDP of Nifty 50's return was
+above 24% in a year, so actually EPS growth was 95%, normal GDP growth rate was
+15%. When normal GDP growth rate came to 14%, then EPS growth also decreased. In
+the last 2 years, when normal GDP growth rate came to 10%, then EPS growth rate
+has fallen to 8%, Nifty return is also very similar to the normal GDP growth
+rate.
+
+[42:53]
+And in the last one year, Nifty normal GDP growth rate is 10%, but EPS growth
+rate has gone to minus, Nifty is flat and Nifty return is minus 12.7%.
+
+[43:04]
+And also it gives you an example of P ratios different different scenarios and
+this is a table that normal GDP growth rate along with the EPS growth rate right
+so if you see that when the normal GDP growth rate is 11 12 13% around or more
+then the eps growth rate is very good So I can at least do a back testing of
+macro dashboards Again I will show you this in the cloud So let me showcase to
+you the cloud ones So this is the case study of again, similarly, what I've done
+is that I've entered a similar prompt, you are a world class, just listen to
+that, I'll share the exact links with also you just listen to see what all is
+possible using AI.
+
+[43:47]
+Right now I am teaching you about the top-down market that you are a world-class
+quantitative research analyst who specializes in doing backtesting of Mr.
+Market, right, of backtesting of Indian stock markets. So I was researching on
+this particular fact that whenever the P ratio of nifty falls below 20 times,
+then the eventual 3 to 5 year returns become better. So help me validate this
+thesis by going through the data of nifty 50 since the year 2000 till 2026,
+right?
+
+[44:17]
+And it may make an interactive dashboard of this using the relevant graphs and
+charts and also make sure that the data is up till the latest levels it has done
+it till 2025 because I didn't put the last line in this but I had to do back
+testing between 1999 to 2225 and this is how it gives me the data right so just
+over here this is the PE threshold right if you see the PE threshold so this is
+like the PE threshold this is the forward period of returns, right? So let's say
+if I enter, this is how it looks like, if it is 20 PE, then how much is median
+CAGR of 3 years?
+
+[44:58]
+16.6, 5 year, 16.3, falls in line with earnings, 2 year is 22.2% median CAGR
+worst CAGR is minus 11, and win rate is 96% 1 year is more, worst is more, and
+best is also more 7 years is also possible, different scenarios also possible if
+I do PE ratio of 25 times, you will see that median CAGR was 29 in 20 times. If
+I go to 25 times, the worst CAGR is minus 36. So there is a chance the market
+can also fall and the win rate also declines. So again when we say that time is
+more important than timing in the market, so this is what I mean by it. You put
+your SIP on 25 times P by mistake, right?
+
+[45:45]
+So now you will see a 7 year outcome, so your still win rate is 100% because
+what happens is that the valuation of the pain is subsided in 2-3 years. But if
+you do this 20, you will see median CAGR better. And if you check the CAGR
+again, then again similarly in all this because in the long term the pain of
+valuation normalizes. But this gives you a very good idea of what all entries
+can be seen that below 20 times when the P-E ratio is gone it has given me an
+all entries data it has estimated the CAGR for me.
+
+[46:19]
+So doing a broad mark like broad back testing of market, right, it gives you a
+good example. It has also given me a caveat. Yeah, 2021 to get data may,
+consolidated EPS, just a standalone or consolidated EPS discrepancy. I don't
+know, maybe mention career. I don't know, 20 times keep it ratio After that, we
+have consolidated EPS, which means the discrepancy between standalone and
+consolidated EPS, which I have mentioned earlier. If I ratio it to 20 times, it
+will give me the data till the latest levels. So it gives you a good idea of
+where and where it is going.
+
+[46:47]
+So this is just a broad back testing that you can do using these tools, right?
+So I'll give you the prompts for market back testing, I have done back testing
+in 6-7 places So I will give you the prompts of all the dashboards and
+dashboards So back testing, Nifty PE Now another interesting back testing I was
+trying to do is that now I have this to where I am. This is just I was creating
+a dashboard right here a world class top-down macro analyst who specializes in
+equity markets.
+
+[47:14]
+Give me the data on FII outflows in flows in India over the last 20 years, draw
+correlations with UHD versus IANA, how Sensex has performed and impact on its
+performance and take data till 27th March of Manchic and create an interactive
+dashboard with charts and relevant graphs. Same, I think I've also done this on
+cloud. It creates this for you. So I just gave it this in that I'm a live up to
+say I make it. You can do it because it'll take 10 15 minutes to do and because
+I'm teaching also though, like it'll take far more time. So just over here. So
+just how it this is how it looks like.
+
+[47:48]
+So this is the data it has created and correlations between Indian currency
+depreciation, FIA outflows and FIA inflow data. Actually, if you look at FIA
+inflows and currency, then India's currency 27th March because I mentioned 27th
+March there, I've been very specific. Are you able to see that it is very
+specific from 27th March to the data? Are you able to witness this, folks? If
+you don't understand, don't worry, I will take you through demos of creating
+this tomorrow. So please come out for a few hours. But right, you can correlate,
+you can ask for sources. Right, so again right.
+
+[48:25]
+Data is in this Bharat Ji, the data is directly from the NSE website. So the
+sources below the data are mentioned. From where did they take the data? From
+NSDL, from business standards. So they've taken the data sources also they have
+basically given over it. You can even ask, please give me the source of this
+data. So if one wants to correlate, you can say that you are very sure, be 100%
+sure that the data is correct. Then it will re-iterate before it gives you. In
+the end, how to avoid hallucination? That I have created a full checklist of how
+hallucination can be avoided.
+
+[48:58]
+So that we will go through tomorrow. But today just treat it as an introduction.
+What is possible? You can do things with the same example is that sensex versus
+fi is a very relevant topic folks. USG versus INR. What is going on? You will
+see that when depreciation has started accelerating of Indian Rupee, and it just
+over air, so actually my FY26 has been a year where it's been the maximum amount
+of selling ever by FII's. If you look at this data, even this even crossed FIA
+24 has gone to 176, 000 crores. Similarly, let's look at the regime table.
+
+[49:39]
+If you want to check the FIA net inflow, It will give you a complete
+correlation. Now it has also created a scenario ki FI 27 me if Iran de-escalates
+a crude oil files below $75 and fed cuts in IR could recover to 85 to 87 FI
+inflows could snap back right and like DII already kareed raheem. But yabe all
+what interesting cheese aapkoi dekhaenge ki even though FII sold 4.25 lakh
+crores of equity, still Sensex returns were positive during these four years
+because DI led decoupling because DI has started pouring in more money. So you
+can draw these correlations beautifully. What is going on?
+
+[50:23]
+Because if from 85 INR has gone to almost 94.3 It's almost more than a 10% type
+depreciation that has happened just in last one year, which has been coupled
+with massive FII outflow. So this you can check. Yeah, if you have FII inflow,
+what you're going to see this year, you'll see the return of the sensex. You'll
+see a lot of it. So this is the yellow line is sensex. So this year 10x is very
+good returns. Similarly, if you see the FIA outflow is going on, then you will
+see that the yellow line is going on and 10x has fallen.
+
+[50:56]
+So again, epic years have always been the years where FIA inflow has been huge.
+Now let's check it historically. If you check it, it was not there in the
+middle, but again, you can just get a broad sense of Mr.
+
+[51:08]
+Market, how things work, you can get a monthly inflow data since April 25 to
+2026, In February, trade deal was positive but March has been very brutal when
+it comes to FI outflows So your imagination sets your limit when it comes to
+tools like these If your imagination power is too much, then your limit is
+uncontrollable when it comes to these tools because you can do backtesting, you
+can validate your thesis pointers. Like I have to validate AP thesis pointer.
+
+[51:40]
+Right, so I think I did a simple backtesting using this complexity and just see
+the result that comes like it's too good right so there's a return distribution
+chart that it has given me so I'm not a coder I've not done all the like coding
+and stuff, but just see the type of outcome that you get. Neither this is the
+three-year return like versus the P ratios, the entry valuations, right? So now
+I have made it three-year return, you can see the P buckets in three years.
+Right, so as soon as it comes to 18 to 20, it keeps going.
+
+[52:21]
+You can see the entry events, where they are made So I will share all of these
+with you But this was a data distribution which I really liked Now again,
+nuances can be there If the earnings were destroyed during the COVID time, then
+it could be 28-30 But when the E exploded, then the return rate will be good But
+you have to see the data, how can you see the data? So these types of dashboards
+are created. I'll give you all the prompts that I've used to create these type
+of dashboards. It's included in the library of prompts.
+
+[52:48]
+So now the library of prompts as you will get access to it, you will get an idea
+that you can do one year of schooling in this, so it will change. Now you can do
+five years of schooling in this, so this dashboard will change. So again that's
+the beauty of it. But how many of you think that this will be an epic addition
+to your understanding of markets if you learn to do this well?
+
+[53:09]
+But our session was the introduction session because the library of prompts,
+this year, already created with ourselves, We are just consolidating that into a
+PDF and a Google drive that will give you an access to tomorrow. And so that is
+something that we are doing. And hopefully you use these tools and you build
+these markets. I will give you a market dashboard. How can you do it? Then I
+will give you a newsletter. How can you generate your own newsletter? I will
+give you an access to screening. And then I will give you an access to the
+screenings.
+
+[53:37]
+Then I will give you an access to how to make presentations, how to generate
+deep-dive research reports, how to do bull bear based scenario analysis, And
+finally something that we will also learn is that different industries analysis
+along with forensic analysis and tools for research like DRHP, free use, paid
+use. So all those access is something that we will give to you in tomorrow's
+session. So that is with the library of prompts and I'll showcase it to you how
+we did it.
+
+[54:09]
+So today's session is not for us, so we have a small session so that in one hour
+we give you an idea of what all is possible, what all is not possible and to
+avoid hallucination we will build a checklist. But are you excited to learn more
+about it tomorrow? So hopefully you get a like hopefully we meet tomorrow at 1pm
+and just take time till 5pm for tomorrow. But are you excited? Just drop a
+helios in the comments and we'll meet each other tomorrow as well. You can do
+theory tests in backtesting. Confirmation bias is all these things. You can give
+the data in live markets.
+
+[54:44]
+I think when the market closes, when it is published at 4pm, then it will be
+better otherwise it will take the previous day Promoter research week, we
+learned tomorrow from a prompt What is the implementation of stocks cans? It is
+that in stocks cans, we have been... It's a Chinese model that we have been
+using because cost falls from 120 to 130th. So that's again, the developer
+doesn't share that because he's like, it's my competitive advantage. They've
+taken me 8-1-2 or move on this, right? But that is the stage 2. We'll see how
+this can be in international stocks. Right, right.
+
+[55:20]
+So folks, let's meet tomorrow. I think I think I have to do one or two more
+sessions from now. But you will get such information that it will be quick to
+digest. Well, see you tomorrow sharp at 1pm and let's meet and let's discuss our
+great Saturday folks and tomorrow let's meet at one PM again. We'll go through
+these prompts. We'll go through lots of examples and you'll get access of
+library of prompts that is something that you can use. Have a great weekend.
+Thank you everyone. Thank you. Let's meet tomorrow at 1pm. Thank you everyone.
+Thank you.

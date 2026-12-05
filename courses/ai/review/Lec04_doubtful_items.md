@@ -1,0 +1,17 @@
+# AI-Lec04: Gaps & Verification List
+- **STT / Transcription Clarifications:**
+  - [00:00:06] "Mrs. Shachang Ji" → STT error for **Dr. Shashank Ji** (confirmed at [00:01:10]).
+  - [00:00:11] "Ishmoid" / "Jhmy" [00:47:54] → Likely **Ishmohit** [? verify] (host/co-founder alongside Amit).
+  - [00:00:11] "SYC" / "SOACC" [00:26:37] → STT error for **SOIC**.
+  - [00:01:10] "Lila Vati Hospital" → **Lilavati Hospital**, Mumbai.
+  - [00:13:11] "one love PDA" → **iLovePDF**.
+  - [00:18:23] "12 pages of prom" → **12 pages of prompt**.
+  - [00:28:48] "AXT files" → **.txt files**.
+  - [00:36:42] "Banat Eseme" → [? Hindi segment unclear] (context: packing maximum information into each tab of the HTML file).
+  - [00:44:06] "POMO ACROM" → [? Hindi/STT segment unclear] (context: *Inline visualization* toggle in Claude Settings).
+- **Briefly Mentioned Only (Not Elaborated):**
+  - NotebookLM as an alternative extraction tool (considered and skipped in favor of staying inside Claude) [00:08:58, 00:19:58].
+  - Specific watchlist company used for Dr. Shashank's live demo (kept unnamed with a non-recommendation disclaimer) [00:24:27].
+  - NSE delivery data CSV (listed in Companion Guide p. 38 as optional for Tab 13, not discussed verbally in the transcript).
+- **Slides / Guide Legibility:**
+  - All 58 pages of Lec04_Dashboard_complete_GuideExtraction_Generation.pdf are text-selectable and legible (minor PDF ligature artifacts such as ExtracEon for Extraction and 9cker for ticker due to font encoding).

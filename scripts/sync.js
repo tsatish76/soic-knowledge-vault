@@ -118,7 +118,8 @@ const courseNames = {
   vp: 'V&P: Corporate Valuation & Strategy',
   bf: 'BF: Behavioural Finance',
   bs: 'BS: Buy Sell (When to Buy & Sell)',
-  fas: 'FAS: Filter A Stock'
+  fas: 'FAS: Filter A Stock',
+  ai: 'AI: AI-Powered Investor'
 };
 
 subcourses.forEach(sub => {
@@ -184,7 +185,7 @@ const themeManifestFile = path.join(rootDir, '.vitepress', 'transcripts-manifest
 if (fs.existsSync(manifestFile)) {
   try {
     const manifest = JSON.parse(fs.readFileSync(manifestFile, 'utf-8'));
-    const transcriptSubs = ['chk', 'cc', 'fa', 'vp', 'bf', 'bs', 'fas'];
+    const transcriptSubs = ['chk', 'cc', 'fa', 'vp', 'bf', 'bs', 'fas', 'ai'];
 
     const buildTranscriptSidebar = (activeSub) => {
       const items = [
@@ -283,6 +284,7 @@ allMdFiles.forEach(file => {
   else if (relPath.includes('/bf/')) currentCourse = 'BF';
   else if (relPath.includes('/bs/')) currentCourse = 'BS';
   else if (relPath.includes('/fas/')) currentCourse = 'FAS';
+  else if (relPath.includes('/ai/')) currentCourse = 'AI';
 
   let currentLecture = path.basename(file, '.md').toUpperCase();
   let currentStage = 'General';

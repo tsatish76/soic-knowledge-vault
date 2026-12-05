@@ -1,0 +1,846 @@
+{
+  "lectureId": "AI_Lec02",
+  "subcourse": "ai",
+  "rawFilename": "Lec02_dealing-with-ai-hallucinations-transcript.txt",
+  "lectureTitle": "Dealing With AI Hallucinations",
+  "courseTitle": "SOIC Labs: Become an AI-Powered Investor",
+  "totalDurationSeconds": 4627,
+  "totalDurationFormatted": "1:17:07",
+  "totalCues": 139,
+  "cues": [
+    {
+      "id": "cue-6",
+      "timestamp": "0:00:06",
+      "seconds": 6,
+      "text": "Hi investors, welcome to S Y C. Today we will do a company research from scratch and what we will do is that financial modeling problem is also being discussed. We will also do peer to peer so I will take some of the company examples. Then another interesting thing that we will do is that I will, Naman and Sid will teach you how to make present epic presentations from scratch. He value chain presentations kaisa kasate, value chain research kaisa kaisa kate and now you can get to know about different different businesses and value chains. That is something that we'll do."
+    },
+    {
+      "id": "cue-41",
+      "timestamp": "0:00:41",
+      "seconds": 41,
+      "text": "I'll also teach you how to build one page of growth thesis prompts, right? So that's also something that is epic. So we'll also do that today. I think market dashboard ke jovi am ne kal prom sike, do that I'll also upload. Thank you so much for the well wishes works and, actually, we'll look at it. He's always thinking about, now could just take example, then you have a minute. Yeah. So just look at this. It's, epic. Just check this thing."
+    },
+    {
+      "id": "cue-67",
+      "timestamp": "0:01:07",
+      "seconds": 67,
+      "text": "Something that I do is that in stock scans, whatever short term break out businesses were coming, I have already given it a prompt so I just need to press enter and just see that each and every business has One page report generated that growth thesis is business. Like the previous life sciences are what is the growth thesis. I know India are the growth thesis. So like what is the company doing differently. It's similarly, We will see the thermax business is coming. Landmark pharma is coming. Entro health care car. So what are the growth triggers?"
+    },
+    {
+      "id": "cue-112",
+      "timestamp": "0:01:52",
+      "seconds": 112,
+      "text": "It just maps out to the recent to recent conference call. So there were 22 such businesses which were coming into this particular screen. Somehow these companies have not even ever looked at myself also. So these type of businesses they keep coming over there and I can even search via ticket name. So as I enter search, then there is a business here and then 22 businesses came out of the screen. It just gives me a one-page snapshot of what the growth trigger is in the business. So at least it becomes a better source of us. May I get a 22 per one? It will hardly take me 22 to 25 minutes."
+    },
+    {
+      "id": "cue-146",
+      "timestamp": "0:02:26",
+      "seconds": 146,
+      "text": "Then I can just narrow down on what type of business to study. This is also something that we learn today. Right. So I think I'm very excited to teach this, but is it something that you've done before also is something that you learn new today. Perfect. This adds a lot of value. Just do you have a project start. But Let's get started and let's get going. And first I'll just do a broad recap of previous class. So what we did in previous class is that we did an introduction to like the course. We talked about key how LLM is like key the large language model model."
+    },
+    {
+      "id": "cue-182",
+      "timestamp": "0:03:02",
+      "seconds": 182,
+      "text": "Then we looked at different models like perplexity, like clod, like chat GPT, like GMI, and we also looked at notebook LLM. And then we discussed close context research, and notebook LLM is there, and chat GPT is also very common, but a major close context research is in notebook LLM, if you provide it in context, you will do research in it."
+    },
+    {
+      "id": "cue-204",
+      "timestamp": "0:03:24",
+      "seconds": 204,
+      "text": "Open context research, all these tools are there like clod, chat gpt, jimin and then we also discussed what is the role of paid and free model and we also talked about that it is important that these tools you use after your fundamentals are clear when your foundation knowledge is there because once your foundation knowledge is there these tools can really add a lot of value to you right so because these tools can be like your own personal research assistant then towards the end we saw how we built market dashboards in the perplexity of clod where different different top-down market dashboard on market back testing career pieces like I'm on the course make pieces to cut the bar bar key whenever the p ratio falls below 20 times it becomes a favorable long-term setup to invest in 5050 so we did a back testing of that since 1999 and we found that they were 126 instances when the peer ratio has fallen below 20 times and what was the 3 year or 5 year CAGR when if someone invested there."
+    },
+    {
+      "id": "cue-260",
+      "timestamp": "0:04:20",
+      "seconds": 260,
+      "text": "Then you also did a backtesting of the correlation between EPS growth, normal GDP and the eventual returns of Nifty 50. So that was also like a unique outcome that came out. Right. So the side of things we did yesterday, the market dashboard, the prompts are already when I play library of prompts, I'm in a Dalron. I think today after this session you will get that also. And today's session what we will be doing is that the first we will start with the again a little bit of the basic story part."
+    },
+    {
+      "id": "cue-287",
+      "timestamp": "0:04:47",
+      "seconds": 287,
+      "text": "How to make sure that AI avoids hallucination is something that we will start with then we will also do the first thing that we will do is building one page of growth thesis on businesses so I will teach you a problem and one page of growth thesis on how to find it then we will do a peer to peer comparison then we will take an annual report with DRHP problems then we will learn another problem how to create tasks to get updates on your watchlist on every Saturday as I have created Saturday, I am getting an email from Perplexity I will just show you one of the examples How to use any tool, you can use it on chat gpt You can even do it on cloud as well, you can even do it on gmin I will just teach you how it is done And I found it better on Perplexity because it is a watch disc option Then we will see which calls come then value chain plus presentations number than said will take and screening activity going to bullbear based scenario financial modeling manager deke and finally we go towards how to make a detailed equity research report and suppose if I'm learning a sector how to make a detailed equity research report and suppose if I'm learning a sector how to make a detailed equity research report and what we have also done is that different industry reports we have built from which was relevant industries and HVDC industry India's payments industry right India's cement industry that we will be taken to the class 3."
+    },
+    {
+      "id": "cue-367",
+      "timestamp": "0:06:07",
+      "seconds": 367,
+      "text": "In this, we will do forensic analysis and passing the management, how you can do the management check and promoted check analysis. This is all that we will learn in today's class. One class will be on different industries and different reports of those industries and how we build it. I will discuss a deep research feature that I will discuss with you once before."
+    },
+    {
+      "id": "cue-392",
+      "timestamp": "0:06:32",
+      "seconds": 392,
+      "text": "And with deep research, you will also see how you can even get better at doing that type of research something that we learn which is our class what we will learn now dealing with AI hallucinations, it's a very important concept So the most dangerous thing about AI is that AI doesn't know things that way humans think it does. It does not know things the way humans think it does. It predicts the most likely next put and hallucination happens when it sounds confident even when the grounding is weak. This is the single biggest risk for investors using AI."
+    },
+    {
+      "id": "cue-424",
+      "timestamp": "0:07:04",
+      "seconds": 424,
+      "text": "This is a risk that hallucinations happen sometimes because sometimes it makes up numbers also. Good news is that hallucinations are manageable and there are some other techniques that you can use to avoid them. Like I personally felt that when I use cloud, the perplexity I use is on the 4.6 onnet model When I've been using those tools, hallucinations are very less because I tend to remember the number of the companies that I'm looking at are invested in or in my watch list. The scene is very rare to find hallucinations."
+    },
+    {
+      "id": "cue-455",
+      "timestamp": "0:07:35",
+      "seconds": 455,
+      "text": "Chat GPT sometimes gets hallucinations, Gemini may also get less because Gemini has access to Google, Gemini may also get less. Chat GPT sometimes gets hallucinations, So some of the ways to deal with it, right? So how can you deal with it anyway? So one of the first ways to deal with it is that you can upload sources like annual reports, conference call transcripts, investor presentations, BSE and SC filings, your own notes and data sets. So what will come in this? Like if you go to a model and write that you are a world-class equity analyst, right?"
+    },
+    {
+      "id": "cue-487",
+      "timestamp": "0:08:07",
+      "seconds": 487,
+      "text": "I have learnt prompt engineering I will give you a recap You are a world-class equity analyst, right? And you give the entire prompt of annual report analysis right if you just post that right so what happens when you do that right that you have posted this annual report prompt like if you have not posted the source so sometimes what happens is that the LLM will go towards the source which will be called annual report. Right. Analysis from that."
+    },
+    {
+      "id": "cue-518",
+      "timestamp": "0:08:38",
+      "seconds": 518,
+      "text": "The way to do that is that you can download it in your computer and download it from the polycap and you can give the problem of annual report in the same particular annual report and you will get information. So you are giving it a source document another way is that you can include things in the prompts but this is the first way, you give it good source material first then we will do a lot of case studies to it, that's the idea. It's important to give a source material. Right, then another way is to force it to stay inside the documents. Right, so suppose I gave a source of the report."
+    },
+    {
+      "id": "cue-551",
+      "timestamp": "0:09:11",
+      "seconds": 551,
+      "text": "But I can even add these lines, do not use outside like knowledge. Answer only from the material provided. If the answer is not available in the document say not found in the provided material right so again this is an anti hallucination prompt this is a master anti hallucination prompt the answer only from the provided documents do not use outside knowledge for every claim, provide supporting evidence for the source. So this is also one of the ways that you are giving a supporting document."
+    },
+    {
+      "id": "cue-579",
+      "timestamp": "0:09:39",
+      "seconds": 579,
+      "text": "Right, a technique is that if you suppose that we are doing open-ended research in the sessions, that if I am running a growth trigger prompt, let's say, I can even mention that list the growth triggers of the company and beside each one mentioned the exact supporting source, page number, section or direct quote towards the end of the PDF. Like this is also a prompt that can be used. The moment you give this, you will also get the sources. Where and where the information comes from. If you don't have a big research report, you can give the sources as well."
+    },
+    {
+      "id": "cue-612",
+      "timestamp": "0:10:12",
+      "seconds": 612,
+      "text": "This is asking evidence for every claim. I then separate facts from interpretation. Facts are first extract management commentary verbatim that it quotes only no paraphrasing interpretation now in a separate section interpret what this commentary may mean for future performance So this is also one of the ways that you can make sure that AI doesn't have an opinion, it just gives you the factual knowledge, right? So these are multiple techniques that you can use but I think in the first two-three techniques, you will have more than enough. Right, I think you will have a good idea of knowledge."
+    },
+    {
+      "id": "cue-647",
+      "timestamp": "0:10:47",
+      "seconds": 647,
+      "text": "Again, when you are engineering the prompt again, I keep saying in the S Y C team that English is a modern day coding language that English is a coding language today you don't need to use anything different what is bad from, analyze the company deeply what is better from, create a table with columns then when you growth guidance, actual performance, source code and whether the guidance was met. So, this is one example. Ask smaller questions. So, these are some of the ways that you can avoid hallucinations. So just over here, your hallucination red flag list is added."
+    },
+    {
+      "id": "cue-692",
+      "timestamp": "0:11:32",
+      "seconds": 692,
+      "text": "So be extra careful when around these topics, that is future projections, time numbers, regulatory or legal claims, reasons for stock price movement, competitor market share, promoter commentary, channel checks of ground level intelligence and latest developments on news. So, when you see AI confidently discussing any one of these, then verify a little bit, it will be important to know what is your thought process."
+    },
+    {
+      "id": "cue-713",
+      "timestamp": "0:11:53",
+      "seconds": 713,
+      "text": "For example, when I make a bullbear based scenario analysis from flawed, I will also give a prompt, I will show you that You also mentioned what is the rationale for this and give me the rationale for each and every projected number that you are taking I take a business specific rationale for each and every projected number it goes to that type of level also. So it's actually as good as me doing it myself when it comes to projections. But to get to that you need to learn it first. So I always say that it's important to learn. So the dad is there."
+    },
+    {
+      "id": "cue-751",
+      "timestamp": "0:12:31",
+      "seconds": 751,
+      "text": "So let's come to straight away prompt engineering or prompts and let's start doing case studies because that is how we learn the best. So let me just take out some of the prompts that we have made. I think there are a lot of sources right. So this is one problem that we made is on growth triggers. I will tell you the problem once and then we will apply it on any one of the companies right. So this is how a good prompt looks like. So this is a one page growth trigger of the company. Suppose I am doing screening, suppose I am in stock scans, and I am doing screening."
+    },
+    {
+      "id": "cue-788",
+      "timestamp": "0:13:08",
+      "seconds": 788,
+      "text": "And when I am screening, let me open any stock scans, let me just open a short term breakout one. I am doing screening activity, I am doing screening activity, these are a lot of businesses which are coming here, 22 companies are coming Let's say I want to read about a company, like I know it's an India company I want to read about it, what does this company do? I want a one-pature idea, what is the growth trigger of this company?"
+    },
+    {
+      "id": "cue-812",
+      "timestamp": "0:13:32",
+      "seconds": 812,
+      "text": "I want a fundamental idea from the beginning, whether it is even worth my time or not So it's a very simple activity that what could lead to growth in this business Because when my framework is that if I open this company, I know India So I can just come to that and I just see last couple of quarters and company for a lot of years has been growing consistently These are some of the factors that I saw and I checked the company's return on equity between 25-30% The company's ROC is good, the company's ROC is also good Between 33-35% the company is making return on capital employed."
+    },
+    {
+      "id": "cue-857",
+      "timestamp": "0:14:17",
+      "seconds": 857,
+      "text": "So now my first step is, this company is coming into my scans. So before I go deep dive into it, I should just see what is the growth trigger in this. What is it that is leading to growth in this particular business. So now I will show you a prompt that how easy the easy way to use the growth trigger is. It will generate a one page report for you. You are a senior equity research analyst at the top tier Indian institutional brokerage that is Kota, Motilal and Amvit Capital Calibre."
+    },
+    {
+      "id": "cue-888",
+      "timestamp": "0:14:48",
+      "seconds": 888,
+      "text": "Your job is to produce a single page High density, growth triggers document for The company name will be added here Ticket will be added, and the hallucination will be added Because INOX is very realistic companies So sometimes hallucinations can happen here That a fund manager can glance at 90 seconds and immediately grasp why this business could relight over the next 12 to 36 months or could immediately grasp the growth triggers in this business, if you have to mention it in the same way. The structure of the one pillar exactly as follows."
+    },
+    {
+      "id": "cue-917",
+      "timestamp": "0:15:17",
+      "seconds": 917,
+      "text": "Company snapshot, three-four lines, what does the company do? In one sentence, avoid jargon. Current market cap, CMP, TTM revenue, TTM margins, TDM ROE ROC, promoter holding, where it sits in the value chain and who the end customers are. What are the core growth triggers? Heart of the document identify 5 to 7 specific concrete growth triggers not generating tailwinds. That generic tailwinds are saying that there is value migration. So we don't need that. We need a specific growth trigger."
+    },
+    {
+      "id": "cue-945",
+      "timestamp": "0:15:45",
+      "seconds": 945,
+      "text": "The Trigger name, what's happening 2 to 3 sentences, the specific event, Kpex, policy, order win, capacity addition, product launches, regulatory change, structural shift. Is it the reason why any company grows? You agree with me that we have learnt this from this. Is it the reason why a company grows? What leads to the growth of the company is because of these reasons. Quantified impact attached numbers wherever possible incremental revenue potential margin expansion timeline when does this trigger start flowing into the PNL profit and loss statement."
+    },
+    {
+      "id": "cue-976",
+      "timestamp": "0:16:16",
+      "seconds": 976,
+      "text": "And attached probability tags high conviction kiss me medium conviction kiss me."
+    },
+    {
+      "id": "cue-980",
+      "timestamp": "0:16:20",
+      "seconds": 980,
+      "text": "Can come to a PNL and attach probability tags in which high conviction is in which medium conviction is in which optionality is in sometimes management mentions that this particular product is good now we are launching it, maybe only 4-5 years down the line, it can be done well so it will go into optionality for example prioritized triggers in this order so these are the triggers fundamental triggers mentioned here section 3 what's already in the price what is current consensus already discounting key risk to this trigger and again impact you are going to do I'll just do this he may name a good prompt got a good prompt gives the context it gives the role and it is as specific as possible."
+    },
+    {
+      "id": "cue-1014",
+      "timestamp": "0:16:54",
+      "seconds": 1014,
+      "text": "Will you agree with me that in this particular prompt, to find out that particular growth trigger, I have been as specific as possible in this? Is it yes or no in the comments? Am I being very as specific as possible and total output must fit in one page if printed in 10pt on with tight margins rootlessly cut fluff. I want one page only. I will share all the prompts with you. Like I mean as specific as possible. That is what a good prompt looks like. So let's do it. Let's do one example. Let me just take this prompt and let's just prompt and paste it."
+    },
+    {
+      "id": "cue-1051",
+      "timestamp": "0:17:31",
+      "seconds": 1051,
+      "text": "So again, let's just take this prompt, let's just go to Claude, actually Claude may be a lot of work from Claude, there is this page, page is prompt and company name with that is let me go towards this I know India ticker, I know India, I know India, India, India, right, let me just go back to clod let me just go towards this company name you have been mentioned that for inox india x India and ticker name that is again do you have a mention that it's well maybe just I know senior ticker name I said though I know x India so I'll just give this command and I've just given this command so it will just go through it and just give you one live example and then some of the examples that I've already done with for a lot of companies right so just I think let it run and let it go through it right so it'll take three to four minutes before it gives us an answer Right, so I think it will So just see over here, it is going through the Q..."
+    },
+    {
+      "id": "cue-1118",
+      "timestamp": "0:18:38",
+      "seconds": 1118,
+      "text": "Just look at the sources it is going through, right? So, actually I am a little clod superior because I find a lot of my own sources, I also find JMI's But in chat, you have to give a lot of sources Because there is no live access Because the model has cut-offs date It's something which I find to be very useful So again it is just going through that And Now it is just what it has done. It has read already the sources and it is creating a word document already. It will just create a comprehensive one page framework. I think I have already created a few companies in the past."
+    },
+    {
+      "id": "cue-1160",
+      "timestamp": "0:19:20",
+      "seconds": 1160,
+      "text": "You can see how it is created in the end. Okay, so let me just show these examples to you. I think it should be here. Yeah, so I think this is for acute as chemicals. So this is how the answer will look like towards the end. Right. So this is how it will create the other factors in the day. We were mentioning the whole day and the research is like this. He it Go through the end molecule laws. Like Acutas management never mentions Dalutamite in their conference call. Means openly it's a mention."
+    },
+    {
+      "id": "cue-1194",
+      "timestamp": "0:19:54",
+      "seconds": 1194,
+      "text": "They will always again they went through like the model went through the last five years of BSE announcement, corporate announcements and just found out the fermion contract or a bear's blockbuster drug. If you read the articles, you will know that nubeka dalutamide amoeia organics is its provider. I totally even mentioned that 10 years CDMO contract for fermion to supply five intermediates for bear's blockbuster prostate cancer drug."
+    },
+    {
+      "id": "cue-1219",
+      "timestamp": "0:20:19",
+      "seconds": 1219,
+      "text": "But nubeka patent valid till Calendary 233 till 35 block three at uncle ash were dedicated to this now just look at this keep bears guides peak sales of Euro 3 billion plus for calendar year 30 at 3.5% intermediate value and share and 50% wallet share Accudas addressable revenue could reach 570 crore plus by calendar year 28 for this particular molecule and like management is writing 1000 crore plus 3dmo revenue by fai 28 but we give you a complete trigger breakdown but not just a shallow one it will go through research right research ke through jaega afeer ye bhi kaiga ki aad agin aas 70 peep hai right to mull up again these triggers one can only know one if they read conference calls but what I find this to be epic is that these are the triggers that I have actually made for myself right these are the triggers but with a prompt it gave that exact crisp information and it is actually made as close to the reality as possible because these are the triggers in my mind for this particular business and it has already mentioned that each and every one of them it has mentioned right with just one single prompt right Because I've read this company multiple times."
+    },
+    {
+      "id": "cue-1293",
+      "timestamp": "0:21:33",
+      "seconds": 1293,
+      "text": "So that's the beauty of it. And again, this time cut-shot helps, but you have to do research independently. We will also see how detailed research is made."
+    },
+    {
+      "id": "cue-1304",
+      "timestamp": "0:21:44",
+      "seconds": 1304,
+      "text": "But you will also know that the potential of incremental upside is that you will get new CDM contract, Battery chemical, first schedule, first scale, then schedule And Indi Chem Korea, which was a joint venture of a semiconductor That does well, so that is what is not in the price, fundamental triggers but it just gives you a brief snapshot whether I should even study this company or not and finally in the end trigger scorecard will give you the trigger right and these are the things that you need to track when it comes to the fundamental growth point of view."
+    },
+    {
+      "id": "cue-1337",
+      "timestamp": "0:22:17",
+      "seconds": 1337,
+      "text": "So again we will go back and see if our Inox India is made or not. So just over here. Yeah, this is the Inox India one it has created. All right. Now the idea is that we have an example of the first company to study. So we don't have to see the buy-sell rating in this. We just have to see what is going on in the company. We can even get it removed in the prompt. First, let's see what the company does."
+    },
+    {
+      "id": "cue-1363",
+      "timestamp": "0:22:43",
+      "seconds": 1363,
+      "text": "The company snapshot here is India's largest manufacturer of cryogenic storage, distribution and re-gasification equipment for industrial gases LNG and cryo scientific application is essentially the company builds the plumbing that stores and moves super cold liquids across 100 plus countries and it just gives you a snapshot this is the company's return ratios so value chain in mixtreme equipment end customer, linde, air products, air liquid isthro, ITR, global rng, terminal operators automotive, oems aerospace, us, breweries because they also make tags top 10 global cryogenic equipment maker by revenue, right?"
+    },
+    {
+      "id": "cue-1402",
+      "timestamp": "0:23:22",
+      "seconds": 1402,
+      "text": "Your 4x domestic market share versus the nearest competitor. You make a snapshot, but we are not doing it. Now look at the growth triggers. The first is Savly Greenfield ramp, Dublin fabrication capacity. So, this timeline is FI 27 to 29 K. You do 100 crore in Savly, Greenfield Capex is doing right."
+    },
+    {
+      "id": "cue-1420",
+      "timestamp": "0:23:40",
+      "seconds": 1420,
+      "text": "And impact is incremental revenue potential of 400 to 600 crore at full utilization and operating leverage should drive a bit of margin expansion funded entirely via internal accruals then export revenue inflection 62% sales that they export and Q3FI26 export revenue hit an all-time high of 271 crores up 36% year-on-year secured orders from US Aerospace and European LNG Marine Customers, African LNG Terminals, 7 lakh plus disposable cylinder for a US major client, and US DOT approved their LNG semi-trailer opens for North America market."
+    },
+    {
+      "id": "cue-1457",
+      "timestamp": "0:24:17",
+      "seconds": 1457,
+      "text": "To export run rate approaching 1000 plus crores analyzed, Iron margin engineer products and export mix US market entry for LNG trailers is a new revenue stream with minimal competition then LNG mobility ecosystem fuel tanks plus stations so again here is a trigger with semiconductor and data center cooling this is medium conviction right in all this is high conviction and in all this is medium conviction Because this is something that is new. Apparently contributing 8200 crores from specialized containers for ultra high purity gas delivery to semiconductor fabs."
+    },
+    {
+      "id": "cue-1486",
+      "timestamp": "0:24:46",
+      "seconds": 1486,
+      "text": "New fab plants will drive demand for cryogenic gas handling data center emotional cooling emerging as a adjacent application for cryogenic technology impact the addressable market scares of India semiconductor built out right again here semiconductor in cooling solutions may the company is providing gas for semiconductor fabs, side containers for gas. Again, just an example. Then, let's look at the optionality. I've mentioned that this is optional. Early more in liquid hydrogen gas transport and distribution equipment."
+    },
+    {
+      "id": "cue-1516",
+      "timestamp": "0:25:16",
+      "seconds": 1516,
+      "text": "Anoxair product has a world-class hydrogen capability just like the group company for green hydrogen projects but this is an optionality because the scale of this timeline is uncertain so wherever the timeline is on-going or close, there is a high conviction wherever there is optionality or medium conviction, it has been mentioned Then finally, what's already in the price, it will just give an idea that if the keg division ramp up and any material hydrogen wins or semi-connector data center demand accelerates So none of these are in the consensus EPS estimates."
+    },
+    {
+      "id": "cue-1550",
+      "timestamp": "0:25:50",
+      "seconds": 1550,
+      "text": "So, it went through some of the brokerages reports and it also gave an idea about the consensus EPS estimate. Your consensus model is 18 to 20% when you grow brokerages model and that is what the consensus model is and then it will give you a trigger score card at the end. Now it is up to me to at least after studying this one page of growth thesis this is the work of AI that is done here, it cannot tell us by selling, it is in your own decision. The work of this is that it tells you the growth thesis, right?"
+    },
+    {
+      "id": "cue-1581",
+      "timestamp": "0:26:21",
+      "seconds": 1581,
+      "text": "Now because it has given you a growth thesis that this is what the growth thesis of the business is now from here you have to monitor some of these pointers and now from here you have to do research whether some of these pointers can actually work out or not. But this is my first criteria to whether even see whether this company is worth my time or not. So that is an example of growth trigger. I can mention one more thing in growth trigger if I want to make this prompt to the next level."
+    },
+    {
+      "id": "cue-1606",
+      "timestamp": "0:26:46",
+      "seconds": 1606,
+      "text": "I can also mention what is unique about the business whether it is actually unique or a commodity business the moment I'll mention this the answer will even further improve right so I can just take it from here and I can just mention over here what's I think here again I'm just adding one more simple prompt mention what is unique in the business, whether it is truly unique or competes in a commoditized industry. So the moment I add this, it will also give me whether the company has the moat or not. The company with little competitive advantage is not there."
+    },
+    {
+      "id": "cue-1646",
+      "timestamp": "0:27:26",
+      "seconds": 1646,
+      "text": "They have given the answer here that it has some sort of market leadership here. I think I just went to the previous page. So just yeah, they have, it has mentioned what the company does. He does a top 10 global cryogenic equipment maker by revenue, right? So kind of the market leadership and four X the domestic market share versus the nearest competitor. It has already mentioned that in the value share. But I have mentioned that specifically that in the company snapshot, I will also know whether there is uniqueness or not in the company."
+    },
+    {
+      "id": "cue-1677",
+      "timestamp": "0:27:57",
+      "seconds": 1677,
+      "text": "But just as a one visual thought experiment, Is it something that can add value to your investing journey? Do drop a LLs in the comment section if you think so. Because it will give you a complete idea of whether it is even worth my time or not. Do you want to read or not? I have a live video of it so that you can watch it. But I will share it with you. Company names and commodity. Mainly focus on the prompt engineering. I will also share the chats. So just in a single sheet I have got all the details."
+    },
+    {
+      "id": "cue-1705",
+      "timestamp": "0:28:25",
+      "seconds": 1705,
+      "text": "Believe me, what happens is that this company is also looking tracking since IPO and after tracking since I view BA's point in my mind which is here, I am also sort of it's empowering but it's also sort of interesting at the same time at what pace it is improving so that's the interesting aspect It is improving at a like phantic pace. So I think we are in a day and age where your curiosity, if you're a curious person, then you can do a lot of things using all these things. I mean, I am using it in research right now. And, right, so that is there."
+    },
+    {
+      "id": "cue-1747",
+      "timestamp": "0:29:07",
+      "seconds": 1747,
+      "text": "But it is, it gives you a very good thought process and idea. Like, no, it's a prompt that can, like, it can, it's a prompt which gives you, it gives you across industries, it holds true because it is a generic company level prompt right, specifically what is going on in this company so we have learnt this one page growth thesis prompt now let's go towards an interesting prompt which we will see right so that is first we will see an analysis prompt How you can analyze and reports and analyzing report analysis prompt. Again, by the way, chat GPT by a lot."
+    },
+    {
+      "id": "cue-1784",
+      "timestamp": "0:29:44",
+      "seconds": 1784,
+      "text": "He took and sorry, he's not going to use it. But I will come to chat on gbtay or jiminai. I just created an image on jiminai. Like make an image of Donald Trump crying post there and what. And so it has just created an image. So you can use jiminai. It's interesting. I'm intentionally using different tools. So that you get to learn the different tools where all the things are doable. It's not that anything is doable. So Jamerayak is in here. There is a fast and a thinking one is a pro which is advanced math and code with 3.5.1 row."
+    },
+    {
+      "id": "cue-1814",
+      "timestamp": "0:30:14",
+      "seconds": 1814,
+      "text": "I will use thinking one and here I will do what I will do that I will come to an annual report prompt right. So I will come to an annual report prompt and I will just commit to the prompt of this DRHB So I will share this annual report prompt with you It's a very simple prompt So I will just do a control C and I will just come to GIMINI and I will just do a control V and we'll call it polycabs 2025 annual report. Polycabs 2025 annual report."
+    },
+    {
+      "id": "cue-1846",
+      "timestamp": "0:30:46",
+      "seconds": 1846,
+      "text": "Now just to give you an idea that Today's annual report is writing PR firms But still reading is important because it gives you the strategy of the business In the long term And related body transactions, contingent liabilities, miscellaneous expenses Auditors haven't said anything about it. There is no aggressive accounting policy management has not said anything, I also gave it as a percentage of revenue no KMP has resigned, no governance frauds have been made in the company these types of things when we study an annual report, we go through that."
+    },
+    {
+      "id": "cue-1879",
+      "timestamp": "0:31:19",
+      "seconds": 1879,
+      "text": "So sometimes, like frankly, just let me ask you how long does it take for you to read an annual report?"
+    },
+    {
+      "id": "cue-1886",
+      "timestamp": "0:31:26",
+      "seconds": 1886,
+      "text": "If you just with one prompt, you can get it, you can get the entire gist of the annual report in I don't know minutes basically I just what I'll do from here So what I'll do from here So right so Google load book LMB use Come watch So let me just upload the files from here Just over here, what I will do is, I will upload the annual report after the polycap So it has been uploaded, it is just getting uploaded And I just give a command So just here, I have written prompting give me the answer in a crisp and easy to understand form."
+    },
+    {
+      "id": "cue-1924",
+      "timestamp": "0:32:04",
+      "seconds": 1924,
+      "text": "Because see the thing is finance, I don't know how many of you feel this but people tend to make it very complicated and verbose. There should be complications in this, that's why again There will be many things. But I think the more easy you make it, the better it is. So, I have said this because we need to understand it in an easy form. So that if any retail investor reads it, they can do it in an easy way. So now it will go through this annual report. So, like, and this annual report process will be done until it takes one or two minutes. I'll just share this with you."
+    },
+    {
+      "id": "cue-1958",
+      "timestamp": "0:32:38",
+      "seconds": 1958,
+      "text": "But it gives you a very good idea and insight how you can do annual report reading. I have done DRHP as well. I will show you DRHP. I had done Omni Tech Engineering. I also did red flags to find it. And I also said that this company does this, which part of the value chain operates, so that is also there So, this is the final report, so it is just analyzing now So, I can give you a fast answer by answering now, but never do that when it comes to a document because it has to read through it. If you answer now, then sometimes even the crucial details get missed."
+    },
+    {
+      "id": "cue-1993",
+      "timestamp": "0:33:13",
+      "seconds": 1993,
+      "text": "So, just let it do the again show thinking process. How will you show it? Yeah, I've begun examining the key sections of the report, focusing initially on the leadership letters and industry context unpacking report and insights I have distilled all key takeaways from leadership letters identifying crucial roadtakers strategic initiatives and this is how it the entire analysis is So related party transaction, right where it is, I will click here and I will take it to that particular page of the annual report I can check these linkages, right So all of that is also mentioned here."
+    },
+    {
+      "id": "cue-2027",
+      "timestamp": "0:33:47",
+      "seconds": 2027,
+      "text": "Contingent liabilities have been mentioned. KPEX plans and commercialization have been mentioned. Auditor's notes and accounting policies have been mentioned that unmodified clean opinion is. If this was a qualified opinion, then it would have been a problem. So this would have been the problem. Internal accruals are also mentioned. Like internal controls are also of the company. So again, If we look at the salary management, that is also mentioned. Execution, working the talk, achieve the lead 20, 000 crore target a year earlier. FMEG turned around break even successfully."
+    },
+    {
+      "id": "cue-2059",
+      "timestamp": "0:34:19",
+      "seconds": 2059,
+      "text": "And in wires and cable, they gain 1% market share in the organized market to reach 26 to 27% percent share despite high competitive intensity. So then governance tech be a good board. How's the board coming forward? Check it and it has just given a conclusion also. Right. So again, project leap. So we look project spring pitch leg a which is a good on one more five year plan."
+    },
+    {
+      "id": "cue-2082",
+      "timestamp": "0:34:42",
+      "seconds": 2082,
+      "text": "Plan and another thing that is possible is that this is a small prompt, you can break it in more detail but frankly, the important information of 3-4 pages maybe 4-5 pages or apart from 50-12 interesting insights there is nothing more than this in the annual report right, the notes to accounts the notes to accounts are also reconciled a lot if you want a detailed prompt of which I will include in the library of prompts and it will give you a simple answer which will just give you this entire framework so again, we can take this to a management check to see how to read the annual report now, this is the problem of the annual report but how many of you will use it when the effort 2026 conference calls like annual reports come out you think it will be a better use of time right it'll meet to like a lot of the verbose content of the annual report which is 6700 pages you can reduce it means n is of 5-10 pages so it's interesting right it is very useful I feel personally It is because the thing is that I find conference calls to be better than annual reports but I only read annual reports for forensics."
+    },
+    {
+      "id": "cue-2161",
+      "timestamp": "0:36:01",
+      "seconds": 2161,
+      "text": "I used to give commands to forensic today with only annual reports. So, everything gets stuck in that. And I get sources. If I want to dig deeper, then I go to that particular source to find out what is happening there this is one of the examples of another use case that you can do with an n report. Now there is a very good use case. So this is a use case which is like eye opening use case because when we are doing management analysis, so this is a use case. Now I will teach you two things. So it's a very simple problem that has given, right? And you look at the answer that it has given me."
+    },
+    {
+      "id": "cue-2196",
+      "timestamp": "0:36:36",
+      "seconds": 2196,
+      "text": "Yeah, but my confidence calls, if it was uploaded, it would have been better, but I deliberately uploaded it to see what type of answer it brings to me. Now just look at this. You are a world-class equity analyst with five 15 years plus of work experience who specializes in is in detecting whether the management is walking the talk or not. Go through last six years of con calls of Hickel and see the guidance is that they've given plus what the end result has been in terms of numbers."
+    },
+    {
+      "id": "cue-2219",
+      "timestamp": "0:36:59",
+      "seconds": 2219,
+      "text": "Use color coding to depict green for what they've what the what has been achieved yellow for being halfway through there red for not achieving do a management analysis on the basis of this right and then it actually search the web it went through con calls through transcripts, right? And it went through again, this look at this, this look at the reasoning. Yeah, the list of transcripts. Now let me fetch key transcript systematically. I need to cover F520 through F525 to 26. Let me fetch through multiple transcripts. I intentionally give this prompt."
+    },
+    {
+      "id": "cue-2252",
+      "timestamp": "0:37:32",
+      "seconds": 2252,
+      "text": "I didn't give the all con calls because I wanted to see key thought process Yeah, like LLM like like so it went through all this transcript systematically, right and It built this type of guidance is tracker the Out of the 22 track guidance, 14 are red, not met. Seven are somewhat there and one is green. Now a question again, regardless of the company, what does this tell us about the business in terms of whether the management is actually guiding or not or what is happening? But is it something that can help to assess the management?"
+    },
+    {
+      "id": "cue-2291",
+      "timestamp": "0:38:11",
+      "seconds": 2291,
+      "text": "So again, here, let's look at the serial over promising on the menu. 2500 crore revenue target from F520, AGM has never been achieved, 6 years later the revenue is 1860 crores It's not epic that 2020 AGM has taken the target from AGM and it hasn't happened yet What do you think folks?"
+    },
+    {
+      "id": "cue-2309",
+      "timestamp": "0:38:29",
+      "seconds": 2309,
+      "text": "Again, it could be any reason but again, 15% to 20% growth guidance was given on almost every con call, 5 year Kagger is 4.3% Goal post shifting on timelines, every year the inflection gets pushed by 12-18 months now disrupted by FDA awarding letter, this is textbook, next year will be different management behavior. Despite talking about CDMO growth pipeline on every single con call since FI 20 the CDMO share of pharma revenues essentially unchanged. Animal health deal 10 year deal with a great fanfare was announced as produced nearly zero revenue in five years."
+    },
+    {
+      "id": "cue-2347",
+      "timestamp": "0:39:07",
+      "seconds": 2347,
+      "text": "The Gigani US FDA warning letter and the revenue recognition irregularities. He was in December 2025 are serious concerns that go beyond execution into government's territory. So there was some revenue that they reversed of 81 crores in December 25. So that is there. I have one, one area where they are what the talk is dead to equity improvement. So any investment thesis built on the management power guide, it should be applied with a 50 to 60% discount factor to what they say. The ROE is that 7.3% tells you everything about the capital allocation effectiveness."
+    },
+    {
+      "id": "cue-2380",
+      "timestamp": "0:39:40",
+      "seconds": 2380,
+      "text": "Now, even better, just check this. It has built a sheet, guidance versus actual. What was the actual guidance and the actual outcome? Like with each and every con call where a guidance was given and then it has created a management scorecard on the basis. Don't you think it's like something that is epic in terms of if you are doing an investment or if you want to check any management, so you can get a prompt through it. It's literally time taking folks, some of these things to do, it just takes, it's a one day of effort, one or two days of effort."
+    },
+    {
+      "id": "cue-2414",
+      "timestamp": "0:40:14",
+      "seconds": 2414,
+      "text": "I have put this library of prompts in it, I will share all of your sheets with you, I will show you what all are in it. You can do it in the gymnasium. I am giving you examples from different tools. So that you are comfortable on any tool. Actually, I think if I use a model, it is a bit higher. If you use Sonnet, you get a lot of answers. I am using the Opus model here."
+    },
+    {
+      "id": "cue-2435",
+      "timestamp": "0:40:35",
+      "seconds": 2435,
+      "text": "You will get an answer in Gemini as well the main thing is that you need to learn the prompt engineering I have taught you this many times so Let's go to the perplexity and the prompts in the perplexity, so the Zodist over here, we come to the prompt that is towards the DRHP which we have called taskVM. So Let me just come here. This was something that I was making yesterday. So this is how the prompt reads like. So basically it's a prompt which is on the DRHP of the business you are a financial analyst with expertise in IPO and equity research."
+    },
+    {
+      "id": "cue-2477",
+      "timestamp": "0:41:17",
+      "seconds": 2477,
+      "text": "I will provide you with a DRHP, Confold and Investor's Legendation of Omni Tech Engineering. Your task is to extract and summarize the most relevant and actionable insights. Please provide the detailed responses under the following sections. Business overview, industry market overview, like the whole thing here is DRHP's prompt, is this from here only? What is the industry and market overview, what is the highlight of the business? Objects of the issue clearly listed on IPO proceeds. Financial highlights at any past legal, regulatory or financial controversies."
+    },
+    {
+      "id": "cue-2519",
+      "timestamp": "0:41:59",
+      "seconds": 2519,
+      "text": "RPT analysis, peer comparison on valuation basis and any red flags that exist negative cash flows with positive profit sudden profit spike before IPO large OFS company and order qualification legal proceedings please structure the answer using bullet points or headers for each section and so The moment I gave this prompt to perplexity, then it just came up with an answer to read the entire DRHP, read the conference call it read the investor presentation. Then it came up with the entire explanation, which basically I think I've just opened."
+    },
+    {
+      "id": "cue-2552",
+      "timestamp": "0:42:32",
+      "seconds": 2552,
+      "text": "Yeah, it's the RHP explanation came up with the Omnitech is a Rajkot based Gujarat based manufacturer of high precision engineered components and assembly serving safety critical application across global industries, founded as a partnership in 2006. So, public limited company October 24th, and manufacturing of precision components, built to print model. So again, it needs to be seen. See machines, the precision engineering industry can be long. Blank."
+    },
+    {
+      "id": "cue-2581",
+      "timestamp": "0:43:01",
+      "seconds": 2581,
+      "text": "This is a product mix, energy, motion control and automation, industrial equi-system and this is the end geographies where they are serving So this gives us an idea Then what is the industry and market overview? So the company operates in the precision engineering market and these are the key segments in precision engineering are coming."
+    },
+    {
+      "id": "cue-2602",
+      "timestamp": "0:43:22",
+      "seconds": 2602,
+      "text": "At this time, 7, 375 million USD is projected to reach 11, 615, I think 11.6 billion dollars industry will be growing on 12% and India holds only 3% of global market significant headroom for growth it fastest growing segment in India way aerospace, automobile, industrial machinery and all these and key growth drivers China Plus 1, Government Support, Global Upstree, ONG Kpex, highest India, and in competition locally, Azad Engineering, MTR, PTC Industries, Unimac, Dynamatic, and Global Commedians are companies like Amira Siki, Aztec Precision, DMG Mori and Falcon Group So the objects of the issue also change If this issue is almost Rs.850 crores, it is sold by a 3.3 crore promoter Fresh issue is Rs.520 crores And the utilization of net proceeds is mentioned either So OFS is 40% of the total offer."
+    },
+    {
+      "id": "cue-2663",
+      "timestamp": "0:44:23",
+      "seconds": 2663,
+      "text": "So I found out that promoter is selling right with 100% of the OS OFS from a single promoter that is Uday Kumar Parekh at the company will not receive any proceeds from the OFS. Then margins, historical performance, ROE, ROC, all these things."
+    },
+    {
+      "id": "cue-2681",
+      "timestamp": "0:44:41",
+      "seconds": 2681,
+      "text": "And then just going forward, the order book recent update from the con call, the order book as of March 2026 is 2, 910 crore a 10x jump from F525 close requires investigation ki itini bade jump just post IPO kaise requires investigation I think they've won some big order from one of the clients but still requires investigation because just usually post-IBO numbers we turn a lot it can be a good reason but it requires investigation that's the thought process now if we do a cash flow analysis we get a red flag that we have negative cash flows right, so FY25 cash flows are negative And free cash flow has been negative for the last two years."
+    },
+    {
+      "id": "cue-2721",
+      "timestamp": "0:45:21",
+      "seconds": 2721,
+      "text": "So, the company has done a high growth phase. The company has done a 264 crore company, KPEX, over the last three years. Right, so, again, this is just one thing to think about. Again, it's not necessary that this is a red flag major. But you should know why it's in negative cash. So, they can't even go to the conference call and find out. What are the risk factors? Single mega-order concentration is one Kashmir order, 995 crores, contributes 77% of the entire order book."
+    },
+    {
+      "id": "cue-2745",
+      "timestamp": "0:45:45",
+      "seconds": 2745,
+      "text": "Cancellation could devastate revenue projections, client concentration, top 10 customers almost 50% of revenue, export and tariff risk, 60% of the sales come from North America alone, then negative operating cash flow, the high leverage, So net debt to equity 1.6 times interest coverage ratio be declined here. So this is again the entire analysis of a DRHP that would have taken multiple hours to read in one single shot. And this gives you the entire peer to peer analysis, valuation assessment, red flags, key growth pointers, right, governance summary."
+    },
+    {
+      "id": "cue-2785",
+      "timestamp": "0:46:25",
+      "seconds": 2785,
+      "text": "So all those things are mentioned here and what they are guiding for, because I had put recent con call because it was said 35 to 40% growth guidance with almost 3000 crores of operating cash flow and what are the risks which are just mentioned over it So the entire industry is a prompt If I have to understand what a company does So at least I can get to it in a faster way. So that's the beauty of this PROMPS because we are not able to get to DRHVs. We are not able to read them right. So because time taking process like that."
+    },
+    {
+      "id": "cue-2822",
+      "timestamp": "0:47:02",
+      "seconds": 2822,
+      "text": "But do you think after using this prompt will it be time taking for you? I am going to go to a very interesting thing after this. Do you think it will be very time taking for you? Again, I just came across the company day before yesterday. I don't own the stop nothing. I am just using it as a research example. That's the standard is clear. Yes, you can change it in a very good way. You can do it in Gemini. You have put all the same results on the Promp engineering. Right? What is in the free version? See, Promp is there. Actually, I will share this spreadsheet."
+    },
+    {
+      "id": "cue-2853",
+      "timestamp": "0:47:33",
+      "seconds": 2853,
+      "text": "Promp is included here in the DRHP analysis. Promp is there. So I will just share it with you. You are a member to the course. I have already added the prompts in this file. The updated prompts are here. I think by evening you will get access to this document when the course recordings are sent within 24 hours So that is there But now what I do is that I'll bring up state and number and Simrath is also there in the comments just over here So similar state and number I'll bring them up one by one and what I lose that ke pehle sado and naman ko leki aate."
+    },
+    {
+      "id": "cue-2888",
+      "timestamp": "0:48:08",
+      "seconds": 2888,
+      "text": "Let me just like pull them from the comment section and we learn something very interesting that is value chain analysis and value chain analysis. We will also learn how to make epic presentations in Google notebook LLM."
+    },
+    {
+      "id": "cue-2907",
+      "timestamp": "0:48:27",
+      "seconds": 2907,
+      "text": "I think I'll just pull both of them up to the panelist and I'll just convert it into a Q&A format so anyone wants to learn, everyone wants to learn, they can easily learn about it so Google notebook LM is a free tool, you can do a lot of things but you take the value chain part, how you can you create value chains how you do the value chain prompting and Sid you can take the Google notebook LM part you can just explain the entire tool how to use it and how to visually bring the value chains to life And it is something that is Google notebook. So that is there."
+    },
+    {
+      "id": "cue-2949",
+      "timestamp": "0:49:09",
+      "seconds": 2949,
+      "text": "So here we have a problem for value chain. So just for an case study example, we have used it for Pokerna. So if you see here, analyze the value chain for Pokarna as if you are a buy side analyst and understand who controls the stage and what is the value integration, vertically integration, what are the margin profile at each stage, What are the choke points and how is the value chain migrating? So here it has given me Cod mining, processing, Britain stone slab manufacturing and it also gives me raw material source and machinery and tech also mentioned."
+    },
+    {
+      "id": "cue-2990",
+      "timestamp": "0:49:50",
+      "seconds": 2990,
+      "text": "So here no input or any other so we have not given any extra files or con call. It has directly fetched it on itself. So, we can do this on any industry specific and We can also do it on a company specific value chain. What particular value chain is involved. And here, margins, if you see it is given high margins versus the normal margins, it is pricing power. It is because of the Britain Stones tech. So that is quite a good insight when it comes to the value chain of Pokarna. And the same thing what we did is, yeah, so the same text we put here as well."
+    },
+    {
+      "id": "cue-3026",
+      "timestamp": "0:50:26",
+      "seconds": 3026,
+      "text": "Like if you want to create a visually, you know, to see how does it work. So we have just copied that same text and put it into notebook. And so here we have given the prompt in five or six slides. It is necessary to mention that how many slides you need because usual template what they do is 10 slides they do and that is like the whole diver to this and not a focused output. So whatever you want, you need to mention it and it is quite custom. It means that you don't need a value chain or any technology used."
+    },
+    {
+      "id": "cue-3060",
+      "timestamp": "0:51:00",
+      "seconds": 3060,
+      "text": "So here we wrote explain the value chain of the business, explain in which part of the value chain has any advantage or mode, explain any key technologies, if any special text exists, use text optimally, use visually self-explanatory graphics, if required use a 3D realistic isometric imagery. So this was the output given by the notebook. So basically just explains the entire process which you were reading in text. Yeah. Visually right?"
+    },
+    {
+      "id": "cue-3091",
+      "timestamp": "0:51:31",
+      "seconds": 3091,
+      "text": "Yeah, so this is all visually and it is done by notebook so what happens if you why putting a prompt is important is because if you don't give a prompt then it becomes very text loaded and it looks very generic in itself here we have said use more visually appealing graphics or you know explanatory graphics which make it easier to explain visuals So here he has explained it visually and the Britain Stone Tech and how are the margins so high So he has also mentioned it. What are the structural advantages?"
+    },
+    {
+      "id": "cue-3125",
+      "timestamp": "0:52:05",
+      "seconds": 3125,
+      "text": "Right, so I think in this slide, like the moment you mentioned 3D isometric and explained in a detailed way, right? So This becomes very clear that where the business is starting and where the manufacturing is going and how the location of the business is going. So this is the real advantage of putting it on Google notebook LN. So value chain is included there. So that is something that we and one more case study is here."
+    },
+    {
+      "id": "cue-3160",
+      "timestamp": "0:52:40",
+      "seconds": 3160,
+      "text": "Suppose, for example, we had put the stack of each of this that each particular sub segment of a company, for example, for example, we have to do high tech here, we have to put almost all of these custom prompts. So I'll show you the value chain specifically. You can go through the rest. Or you can check out the business one. So, here, he himself told me that business segments could classify it as given. So here, there are all these problems and whatever you like, but the main crux is that you should make it more visually appealing or explanatory and use words optimally."
+    },
+    {
+      "id": "cue-3196",
+      "timestamp": "0:53:16",
+      "seconds": 3196,
+      "text": "What One of what happens is that the words get overcrowded and it does not look nice. The readability factor doesn't look good. Basically, the first principle in Design is that this was the first thing that happened in the past. This output that I just num and showed, it basically took two weeks to make the same output. So basically, I'll just show you the workflow that we did in Jacob Businesses So basically what you have to do is that you have to provide all the research reports, annual reports, on calls so that your data can be consolidated in one place."
+    },
+    {
+      "id": "cue-3232",
+      "timestamp": "0:53:52",
+      "seconds": 3232,
+      "text": "And then basically you can build a blueprint. This is how I want the presentation to be. For instance, what makes the business unique, what are the modes in this, then in CDM we have to see in the commercialization phase, drug discovery and development so it will give you a good plot by breaking down from that, then you take the same text, for example, for jco businesses, here, on the left hand side, it divides the text from clod I have divided all the texts from the left hand side to the right hand side of the Jcove business like the acute task, APAR, E2E, etc."
+    },
+    {
+      "id": "cue-3270",
+      "timestamp": "0:54:30",
+      "seconds": 3270,
+      "text": "And then moving on to the next step, I wanted to make a role through it like Ferdinand Sins. So I added text on the role through it, whatever Claude gave me. And I provided Claude with all the annual reports, con calls and good interviews by the CEO. And then I said, how did Jacob come in and I'll just show you my prompt. So this was my prompt. You are an expert research analyst and a graphic designer. Break down the business of Rolls Royce using high resolution ultra 4K 3D isometric graphics."
+    },
+    {
+      "id": "cue-3302",
+      "timestamp": "0:55:02",
+      "seconds": 3302,
+      "text": "So basically, even in the past, when I was making any presentation, I had to generate it in a different way, I was adding it in the same problem I had to generate a different value chain if I wanted to use this 3D isometric graphic But now AI has become so smart, especially Google, because Google already has the back data, so that's why there is a lot of precision in logos and images."
+    },
+    {
+      "id": "cue-3329",
+      "timestamp": "0:55:29",
+      "seconds": 3329,
+      "text": "So that's why I've shifted to this and other tools use it up reduce over here because I don't have to step out of it like no reason in here so that's how I'm able to you know settle it also that four slides to do that if you want articulation that you can also finish off in four slides business is made sit your notebook element so they say like anything else that you use it for, we learned about the prompts and stuff. It's a close context research, right? You put all the data and then you got the presentation slides made out of that. Right."
+    },
+    {
+      "id": "cue-3365",
+      "timestamp": "0:56:05",
+      "seconds": 3365,
+      "text": "So mostly it's all about the, I mean, the accuracy provided with the concold transcripts and annual reports like as you can see on the left hand side, I have provided all of this in the whole section. And then after when you are about to give the prompt, then you should mention that you should have a specific company and you should set the limit to exactly how many slides you need on that company. And whatever framework you have created yourself, You can even build your own framework using clod. I mean, to understand TDMOs, the key variables are to be kept according to that."
+    },
+    {
+      "id": "cue-3398",
+      "timestamp": "0:56:38",
+      "seconds": 3398,
+      "text": "So, I am also analyzing it. I am able to understand it articulately. Let's take the example of Gravity India, where I think city of a PBT years is open. So I'll have to upload it. Do it with a con call also. Like the way you see the best outcome, I got the same love this go, go step by step and keep narrating also what to do. Because success rate is higher when you give it all the sources. So, I mean, I think that satisfaction is there that, you know, I've given my own sources also."
+    },
+    {
+      "id": "cue-3428",
+      "timestamp": "0:57:08",
+      "seconds": 3428,
+      "text": "Even though if when it comes to accuracy of sources, so, perplexity is very professional because it provides you with the sources. So, I'll show the presentations made by a Plexer to it also. So now I've downloaded these and now I'll just go on to notebook LLM. Also just to add, it may usually in notebook may prompt the precise or short truck, it's better because what usually happens is that if you add a prompt along with it, like we use in other LLMs, so it usually loses the creative touch which it brings on. So now we have provided the sources. So now coming to Slide Deck."
+    },
+    {
+      "id": "cue-3465",
+      "timestamp": "0:57:45",
+      "seconds": 3465,
+      "text": "So your prompt would be?"
+    },
+    {
+      "id": "cue-3466",
+      "timestamp": "0:57:46",
+      "seconds": 3466,
+      "text": "So I think what he is doing is, He is giving a role to LLM I think he is an expert research analyst and a graphic designer And now he will specify what to do So, I think value-changing growth drivers Both, just visually they are being depicted because sometimes what happens is Business is actually If you are doing a job Right, to visualize the business Because Visualizing is true power visualising a business is difficult sometimes and just using this prompt, I think use 3D isometric graphics and use a dark background that is given I think so let's see what type of outcome that comes."
+    },
+    {
+      "id": "cue-3503",
+      "timestamp": "0:58:23",
+      "seconds": 3503,
+      "text": "So seriously, nothing in it. Stick to five to six slides or anything that you want to do in that. Make up to five to six slides. It keeps it more concise. It depends on what you exactly want. So for instance, once I gave it a prompt of making 60 slides, which need a so it varies. So I think sweet spot is 10 to 15 slides. Let's click on generate. Let's see what the odd commiss. So it'll now just go through it. It'll take 2-3 minutes to generate this. And I think that I'll just discuss what else is there. You can make podcasts in audio overview. You can make video overview as well."
+    },
+    {
+      "id": "cue-3542",
+      "timestamp": "0:59:02",
+      "seconds": 3542,
+      "text": "Suppose you want to understand any video format. Suppose if you want to get one single infographic made also about the business in one go, then again you provide it with the report and it can create a single infographic also, infographic may be similarly you can give a complete command right so it is there and just a moment and similarly I think it may equal be feature a slide deck which today is using mind mind maps be the boss at the so advantage of using Google LMS that key suppose that they can be quick podcast on YouTube right I have listened to the podcast, I really liked it."
+    },
+    {
+      "id": "cue-3578",
+      "timestamp": "0:59:38",
+      "seconds": 3578,
+      "text": "So, YouTube videos is something which no other like LLM takes, right? They can't put YouTube videos on the publicity or the flawed. But here you can put YouTube videos in the source because it belongs to Google itself. After posting the YouTube video, what you can do, you can even generate a single mind map out of that particular podcast. Sit in the past, I do use it sometimes or that. And now you can even generate videos also."
+    },
+    {
+      "id": "cue-3607",
+      "timestamp": "1:00:07",
+      "seconds": 3607,
+      "text": "I just found out that like when just to test it out, not sure about the accuracy of the content, but it had generated a video also, I'll just find it out for a cute ass it had made. Did it just explain, start explaining the business basically? Yes, it made a seven minute video. Okay, just over there. So I think, but the idea is that if You are like just going on a walk and you want to learn about something right?"
+    },
+    {
+      "id": "cue-3634",
+      "timestamp": "1:00:34",
+      "seconds": 3634,
+      "text": "So if you make that proms, which I have made a little proms library for you, if you put that proms here and you tell that proms that generate a video out of it, then you will start explaining the whole business model of DRHP to you through proms. You can see it in the video. You can create it in a podcast. So this is the Acutas video. New climb steadily. Accutos Chemicals is breaking that model. Over the last year, the company accelerated past study, fast growth, and entered a phase of hyper growth. This graph plots Accutos' third quarter 2026 performance. The top revenue line climbs 43%."
+    },
+    {
+      "id": "cue-3677",
+      "timestamp": "1:01:17",
+      "seconds": 3677,
+      "text": "The bottom EBITDA line holds flat, DIFFS then shoots straight up, a 119% increase. This vertical divergence represents a massive 1335 basis point profit margin expansion. Incremental operational efficiency, like saving on energy costs or tweaking a sub In short, like this will get better sooner or later So in the video maybe you said did you give any prompt or you just generated the video? I generated the video Based on the sources that were given like for generating the presentation only the slight presentation. But could you have given a prompt also that I want a video of this type?"
+    },
+    {
+      "id": "cue-3714",
+      "timestamp": "1:01:54",
+      "seconds": 3714,
+      "text": "Yes, yes, yes. As you could have? Yeah, I could have. That's super interesting. Still working on this one. Interesting. I think I think I've been reading this. This week, I need to just live and let's see how it has donated. So this again, I think this gives you an idea about the business that you can come to the next night Right. So what the company is doing? Value-added products in terms of OEMs and stuff. And so again the moot or the any competitive advantage that the company possesses at least you can visualize that in a better way."
+    },
+    {
+      "id": "cue-3752",
+      "timestamp": "1:02:32",
+      "seconds": 3752,
+      "text": "So I'll actually say that try doing this independently yourself. We'll share this prompt also on any company or any company which you think is good or which you think has growth embedded into it. So like, try doing this, tag us on Twitter also, like once you've done it, see how visually appealing it looks. Use this prompt like isometric mention GJ, 3D mention GJ, detailed mention GJ, like, that visually appealing, That is something that you can do. But is it something that you will do to learn about companies when you're reading them? Visualize value chain. Documents, who are you calling?"
+    },
+    {
+      "id": "cue-3791",
+      "timestamp": "1:03:11",
+      "seconds": 3791,
+      "text": "Investor presentation, annual reports. And you can, like you are a clod, you have some business about articulation, like the growth triggers you generated, or you generated value chain specifically. So you can give that also as an input because it is very precise with respect to what output you want. So output usually comes better than that. Con call means the more cluttered your input, be output means the visuals will also not be that epic. Right, I think right now, so this prompt is I'll just, I think one of the questions that is there, I think said I'll just ask some other questions."
+    },
+    {
+      "id": "cue-3832",
+      "timestamp": "1:03:52",
+      "seconds": 3832,
+      "text": "This free tool may be like notebook L.M.K. Right, but after a certain extent, credits are added. This I'm facing with every AI tool. The more you use it, then it automatically starts asking you that. Daily constraint. Our work is also like this. We have to do it daily. Right. But otherwise, really, you can create a lot of stuff. I think what I found that 50 slides a month, one can Google LAMP on LAMP."
+    },
+    {
+      "id": "cue-3862",
+      "timestamp": "1:04:22",
+      "seconds": 3862,
+      "text": "But we are a little busy because we make videos and stuff So this helps us a lot So again another unique thing that has made is Perplexity Pay, a stock specific dashboard You can even show that So that it looks so we can check that one out right just over there. First go through the prompt thick. You walk us through the prompt first show us the dashboard key, whatever you made and just then go through the prompt and let's see how you've done it. Right."
+    },
+    {
+      "id": "cue-3891",
+      "timestamp": "1:04:51",
+      "seconds": 3891,
+      "text": "So basically it has created a stock dashboard where the price is mentioned like everything that is there about the company that you find on any other screener or talk scans like it's prominent covering all the points. So, all the IPO prices, listing prices, current price, is it undervalued? They have given commentary on that as well and then bull bear case and then there are tabs. So, financial model is also created."
+    },
+    {
+      "id": "cue-3918",
+      "timestamp": "1:05:18",
+      "seconds": 3918,
+      "text": "This is YYGRO, the revenue trends, quarterly revenue, a bit of margin, then analysts and estimates are also there, so moving on to the forward P, it has assessed everything and then it has given the source as well, Q3 FY26's presentations. So that's what I really that source always mentions that from where it takes data. So it has not even told me to go to the screener to see the evaluation for multiples. And the peer ratio comparison with the peers and then another type is competitive landscape. So it has generated this in like 10 minutes and I was tonguey."
+    },
+    {
+      "id": "cue-3956",
+      "timestamp": "1:05:56",
+      "seconds": 3956,
+      "text": "I was like, I don't know how much time it took to do this thing. So it's very interesting and global players have also given a breakup of the whole P revenue market cap. So and moreover, I was impressed by this also that STQC impact has also been told with its payers. And what makes the business unique And basically you can, I'll just show you is this is the important and export data and then industry outlook, Indian videos, surveillance market and key industry drivers. So very interesting. So I'll just show you the prompt that I had used. This was my prompt. Is that infotec undervalued?"
+    },
+    {
+      "id": "cue-3996",
+      "timestamp": "1:06:36",
+      "seconds": 3996,
+      "text": "Update this module with the latest analyst estimates. Pull multiples and order books for Prama, Hikvision. And basically I had asked Claude for its unlisted competitors and all the competitors that are there in the Indian market. So basically, it's all mixed and then it generated this after. Right, so I think he did it for one of them for 10 foot aki, he designated a stock dashboard for the intro. Else, he also did it. It's more, I think the deck may we've put in tarot one, but it's an infotech a prompt I'll share."
+    },
+    {
+      "id": "cue-4030",
+      "timestamp": "1:07:10",
+      "seconds": 4030,
+      "text": "So in tarot one is there for everyone to, you know, refer to and get more content. Very intro intro one wheel. This show it the small snippet, but then I'll just go forward and this also give you our ultimate cheat code. If you are not good at prompt engineering, I will teach you an ultimate cheat code. It's the best thing that one can do. If you think it's hard to write a prompt, I'll show you something else. Can you just show the intro one, the dashboard? So I think these dashboards can make it just to get a one-pager growth analysis. See, we are teaching you these multiple tools."
+    },
+    {
+      "id": "cue-4065",
+      "timestamp": "1:07:45",
+      "seconds": 4065,
+      "text": "You have to take one or two and perfect yourself on that. So that is a ballgame that you have to do. This is the reusable prompt for any company that one can think of. Build an interactive stock analysis dashboard for the company name, ticker, with a dark finance theme, liquid glass UI effect. And basically, the visualization is that when I hover onto it, it's glowing like liquid glass. But that effect, that is the purpose of the liquid last UI effect. And then everyone can fill in the details."
+    },
+    {
+      "id": "cue-4104",
+      "timestamp": "1:08:24",
+      "seconds": 4104,
+      "text": "And one can also add a portal five forces, whatever you want to add framework, you can give it a prompt and it will generate it for you right, so I think you can create similar ones with the prompts it has created so just I think it will open over here so similar in any business if you change the sticker name or stock name then same for you generate this and so financial model etc etc like what is baked into the company analyst estimate care company clay at peers, where are they treating right over the car over the key competitors, like a kind of a met plus at opponent, the kind of that is also listed as a competitor who are the global peers, I will cash in and come to the company, then the comparison of the new growth will also come here So again, it's something that one can use to get an idea about the business."
+    },
+    {
+      "id": "cue-4158",
+      "timestamp": "1:09:18",
+      "seconds": 4158,
+      "text": "Where you build your muscle memory on perplexity. I'll say that a mix of clod perplexity or a mix of jiminai or Google notebook lm, right? That is there mix of chat gpt also for basic tasks that is also there. So in the deep research class, we will see how we can refine it. But yeah, these are the stop interactive stop dashboards that you can build for any business. Do you think it looks epic books?"
+    },
+    {
+      "id": "cue-4182",
+      "timestamp": "1:09:42",
+      "seconds": 4182,
+      "text": "Like you can get a business idea about the company in a way that is you are understanding it well it is very time consuming to generate it to research it right, so we will put it in the library of prompts and generate it so you can do it yourself sit, I will just take up from here, Anything else you and Naman want to share or I'll just go forward. You can go forward. Right. Ake, I think our question before you guys go. So what will be your ranking in terms of AI tools? Do you have a question about what your ranking will be?"
+    },
+    {
+      "id": "cue-4220",
+      "timestamp": "1:10:20",
+      "seconds": 4220,
+      "text": "To be honest, earlier I used to think like this, but then every day a new tool is coming up. So that's why what I prefer is that create your workflow in cloud and then take that content to notebook LLM and keep experimenting. The more you will experiment, the more you will learn. What is getting tailored according to you because in the end A is molded according to you, so you'll have to keep on refining it And then your framework will get built up based on that. So trial and error is something which is important. What about custom trial and error? It's better. Right."
+    },
+    {
+      "id": "cue-4255",
+      "timestamp": "1:10:55",
+      "seconds": 4255,
+      "text": "Because I was tap on to chat GPT, then I was like, I need to learn everything. So in this design tab also, like I have so many new tools opened up that I need to learn. So very interesting times because this is like an efficiency enabler because maybe task growth and how it gets your efficiency gets enabled to do so many things. So accelerate your learning. Nice. That's the interesting part. So folks, I think, yeah, let me just go forward and let me teach you a cheat code of prompt writing. And, we'll just say goodbye to sit and no one, like that. Thanks so much."
+    },
+    {
+      "id": "cue-4290",
+      "timestamp": "1:11:30",
+      "seconds": 4290,
+      "text": "Hopefully you folks understood, right? It valuations which is a little javidji a valuable their base scenario. We use make you today. Perfect. Great."
+    },
+    {
+      "id": "cue-4299",
+      "timestamp": "1:11:39",
+      "seconds": 4299,
+      "text": "And thanks so much for the folks understood right it is just available in valuations and the value is also included in the bullbear perfect great so let's move forward now I will just I will teach you a small interesting cheats I will come to chat in gvd and interesting cheats that you should build something on any business right if you have and I will come to Claude workflow just here right now, in Claude if you want to do more work in the plot, you can do it in projects. Like I gave the stock scanning work, which is different, different, like this is the place."
+    },
+    {
+      "id": "cue-4334",
+      "timestamp": "1:12:14",
+      "seconds": 4334,
+      "text": "So I can save it here by mentioning that I am making projects every week in this price But just let me go towards an interesting hack from writing What is an interesting hack in the form of prompt writing? You can ask the LLM model itself to give you a prompt, right? So let me just do this this way. I am teaching a course on AI or investing to SOIC students."
+    },
+    {
+      "id": "cue-4364",
+      "timestamp": "1:12:44",
+      "seconds": 4364,
+      "text": "Give me, Now this is just a hack that I'm teaching you You can use it anywhere You can use it on any tool Give me a detailed prompt that I can use to make a bull bear base scenario Bull bear base valuation scenario analysis of give me a detailed problem that I can use to make a bull pay off any business and a prom that also helps me to compare the model with the peers of the company. So I'll just I can just put this and you have a chat gbt may be doubted."
+    },
+    {
+      "id": "cue-4397",
+      "timestamp": "1:13:17",
+      "seconds": 4397,
+      "text": "Yeah, my publicity may be doubted and like so it'll just create a prom for me right so just over here just check this and this is a just a cheat code in the sense that you can do this in any company, right? And this is again, you just have to replace the ticker name, replace the company name. So, this again, just check the band data verification before any analysis, fetch the data from screener, BSE, and data signature presentation. And this is there. Now, replace the company name or ticker name."
+    },
+    {
+      "id": "cue-4431",
+      "timestamp": "1:13:51",
+      "seconds": 4431,
+      "text": "Business context will come, scenario analysis will come or revenue how much can be applied, how much can be applied, it will go through its con calls, it will go through the different tools and it will give you a multiple and then it will give you a valuation methodology. P based or IRR based valuation or EV upon a bit. You can even mention that if you want to do P based valuation, then do this and you can give a worded 10 framework. So peer to peer valuation, maybe it just gives you one set of idea. So this is a very simple activity to do."
+    },
+    {
+      "id": "cue-4459",
+      "timestamp": "1:14:19",
+      "seconds": 4459,
+      "text": "So it just gives you it helps you to get better at prompt writing because see sub-cult prompt engineering is like English language is the new modern day language for coding."
+    },
+    {
+      "id": "cue-4470",
+      "timestamp": "1:14:30",
+      "seconds": 4470,
+      "text": "So I will tell you that if you are stuck somewhere, you feel that you are not able to see the prompt so you can write the prompt like AI it is something that you are already using or you will use going forward or if you use AI to write the prompt so that you can change a little bit from another crisp but if you want to do this, you can do this too it's a cheat code literally it's a cheat code If you want to change it, you can do cheat code. I used to play GTA game and use cheat code and sometimes I would order helicopter, sometimes I would order Iron man's jet pack. It's a very similar thing."
+    },
+    {
+      "id": "cue-4501",
+      "timestamp": "1:15:01",
+      "seconds": 4501,
+      "text": "It's called meta prompting, right? That is the true word, right? Perfect. He gave role context, he gave an institutional grade analyst, he said it's specific, what is this data, and then it also ended to the context. So it became very specific. The ticker name is basically the company ticker."
+    },
+    {
+      "id": "cue-4516",
+      "timestamp": "1:15:16",
+      "seconds": 4516,
+      "text": "When ticker basically comes, if you have any doubt, let me show this to you once I opened a company, every day in India there is an award for GST as if the company is getting a new order, GST is getting an order this ticker is like the Minda Corp on the NSE, so this is a ticker so you can just upload that, so that is there After this, what we will do is that we will come to the bull bear based scenario valuations. I have made different companies here. So I will just show that to you. We have also done peer valuation of the companies. And there's a detailed model analysis as well."
+    },
+    {
+      "id": "cue-4553",
+      "timestamp": "1:15:53",
+      "seconds": 4553,
+      "text": "And how is the detailed model analysis, you'll see here, that this is the pat of the companies. That the bull case is made of a gravita, so it can be of 918 crores plus 529 crores base case 722 crores, bear case 471 so the detailed excel model sheet will come in front of you I'll just show you the problem that I've used at the base case, bulkage and each and every line item will also mention key assumptions. It will give you that type of a bifurcation. After this, we will learn to do a detailed research report. If you want to dive deeper in any company, you can learn detailed research reports."
+    },
+    {
+      "id": "cue-4593",
+      "timestamp": "1:16:33",
+      "seconds": 4593,
+      "text": "Then we will go towards forensic analysis. Then Simrat will take a class on screening of international stocks I think Simrath will ask whether we should do it in this class or next class Because you will be overloaded because we are teaching too many things but we will see if we can do it in this class perfect I will share all the prompts for practice it will give you everything for practice because what Simranth will teach you is a little bit of coding required it will be in a very easy way but that I think will require a bit more of your focus right? So that is there."
+    },
+    {
+      "id": "cue-4627",
+      "timestamp": "1:17:07",
+      "seconds": 4627,
+      "text": "Linfair prompts will just share post class. I will teach you the newsletter Amarji. Like the news that comes in here, I have set up weekly watchlists here. So I have watchlists updates like Saturday at 9am. Hikil prompt is also included, everything is included folks. The prompt has doc care, at least 100 prompts you can use in it. So we are updating it, it will be updated by evening. We have added new problems in it. We should replace some of the old ones. I will teach you how to do stock scans today. How can you do it?"
+    }
+  ]
+}

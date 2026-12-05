@@ -1,4 +1,41 @@
 {
+  "/courses/ai/": [
+    {
+      "text": "AI: AI-Powered Investor",
+      "items": [
+        {
+          "text": "🗺️ Sub-Course Overview (D3)",
+          "link": "/courses/ai/"
+        },
+        {
+          "text": "⚡ Summary Reference Cards (D2)",
+          "link": "/courses/ai/AI_Summary_References"
+        },
+        {
+          "text": "📑 Detailed Lecture Reports (D1)",
+          "collapsed": false,
+          "items": [
+            {
+              "text": "Lec 01: AI for the Intelligent Investor (Day 1): LLM First Principles, Tools Landscape, Prompt Engineering (CRP) & Market Backtesting Dashboards",
+              "link": "/courses/ai/AI_Lec01_Report"
+            },
+            {
+              "text": "Lec 02: Dealing With AI Hallucinations: Guardrails, 1-Page Growth Thesis, Walk-the-Talk, DRHP Forensics, Value-Chain Visuals & Meta-Prompting (Day 2, Part 1)",
+              "link": "/courses/ai/AI_Lec02_Report"
+            },
+            {
+              "text": "Lec 03: Using Prompts: StockScans CSV Triage, Bull/Bear/Base Financial Modeling, Peer-to-Peer Valuation, Institutional Memos & Automated Watchlists (Day 2, Part 2)",
+              "link": "/courses/ai/AI_Lec03_Report"
+            },
+            {
+              "text": "Lec 04: Building Institutional-Grade Stock Research Dashboards with Claude (SOIC Labs: Become an AI-Powered Investor)",
+              "link": "/courses/ai/AI_Lec04_Report"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "/courses/bf/": [
     {
       "text": "BF: Behavioural Finance",
@@ -643,6 +680,28 @@
           "link": "/transcripts/fas/FAS_Lec05"
         }
       ]
+    },
+    {
+      "text": "AI: AI-Powered Investor",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: AI For The Intelligent Investor",
+          "link": "/transcripts/ai/AI_Lec01"
+        },
+        {
+          "text": "Lec 02: Dealing With AI Hallucinations",
+          "link": "/transcripts/ai/AI_Lec02"
+        },
+        {
+          "text": "Lec 03: Using Prompts",
+          "link": "/transcripts/ai/AI_Lec03"
+        },
+        {
+          "text": "Lec 04: Stocks Dashboard with Dr. Shashank",
+          "link": "/transcripts/ai/AI_Lec04"
+        }
+      ]
     }
   ],
   "/transcripts/chk/": [
@@ -909,6 +968,28 @@
         {
           "text": "Lec 05: Learn Stage Analysis to Avoid Falling Knives",
           "link": "/transcripts/fas/FAS_Lec05"
+        }
+      ]
+    },
+    {
+      "text": "AI: AI-Powered Investor",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: AI For The Intelligent Investor",
+          "link": "/transcripts/ai/AI_Lec01"
+        },
+        {
+          "text": "Lec 02: Dealing With AI Hallucinations",
+          "link": "/transcripts/ai/AI_Lec02"
+        },
+        {
+          "text": "Lec 03: Using Prompts",
+          "link": "/transcripts/ai/AI_Lec03"
+        },
+        {
+          "text": "Lec 04: Stocks Dashboard with Dr. Shashank",
+          "link": "/transcripts/ai/AI_Lec04"
         }
       ]
     }
@@ -1179,6 +1260,28 @@
           "link": "/transcripts/fas/FAS_Lec05"
         }
       ]
+    },
+    {
+      "text": "AI: AI-Powered Investor",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: AI For The Intelligent Investor",
+          "link": "/transcripts/ai/AI_Lec01"
+        },
+        {
+          "text": "Lec 02: Dealing With AI Hallucinations",
+          "link": "/transcripts/ai/AI_Lec02"
+        },
+        {
+          "text": "Lec 03: Using Prompts",
+          "link": "/transcripts/ai/AI_Lec03"
+        },
+        {
+          "text": "Lec 04: Stocks Dashboard with Dr. Shashank",
+          "link": "/transcripts/ai/AI_Lec04"
+        }
+      ]
     }
   ],
   "/transcripts/fa/": [
@@ -1445,6 +1548,28 @@
         {
           "text": "Lec 05: Learn Stage Analysis to Avoid Falling Knives",
           "link": "/transcripts/fas/FAS_Lec05"
+        }
+      ]
+    },
+    {
+      "text": "AI: AI-Powered Investor",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: AI For The Intelligent Investor",
+          "link": "/transcripts/ai/AI_Lec01"
+        },
+        {
+          "text": "Lec 02: Dealing With AI Hallucinations",
+          "link": "/transcripts/ai/AI_Lec02"
+        },
+        {
+          "text": "Lec 03: Using Prompts",
+          "link": "/transcripts/ai/AI_Lec03"
+        },
+        {
+          "text": "Lec 04: Stocks Dashboard with Dr. Shashank",
+          "link": "/transcripts/ai/AI_Lec04"
         }
       ]
     }
@@ -1715,6 +1840,28 @@
           "link": "/transcripts/fas/FAS_Lec05"
         }
       ]
+    },
+    {
+      "text": "AI: AI-Powered Investor",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: AI For The Intelligent Investor",
+          "link": "/transcripts/ai/AI_Lec01"
+        },
+        {
+          "text": "Lec 02: Dealing With AI Hallucinations",
+          "link": "/transcripts/ai/AI_Lec02"
+        },
+        {
+          "text": "Lec 03: Using Prompts",
+          "link": "/transcripts/ai/AI_Lec03"
+        },
+        {
+          "text": "Lec 04: Stocks Dashboard with Dr. Shashank",
+          "link": "/transcripts/ai/AI_Lec04"
+        }
+      ]
     }
   ],
   "/transcripts/bf/": [
@@ -1981,6 +2128,28 @@
         {
           "text": "Lec 05: Learn Stage Analysis to Avoid Falling Knives",
           "link": "/transcripts/fas/FAS_Lec05"
+        }
+      ]
+    },
+    {
+      "text": "AI: AI-Powered Investor",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: AI For The Intelligent Investor",
+          "link": "/transcripts/ai/AI_Lec01"
+        },
+        {
+          "text": "Lec 02: Dealing With AI Hallucinations",
+          "link": "/transcripts/ai/AI_Lec02"
+        },
+        {
+          "text": "Lec 03: Using Prompts",
+          "link": "/transcripts/ai/AI_Lec03"
+        },
+        {
+          "text": "Lec 04: Stocks Dashboard with Dr. Shashank",
+          "link": "/transcripts/ai/AI_Lec04"
         }
       ]
     }
@@ -2251,6 +2420,28 @@
           "link": "/transcripts/fas/FAS_Lec05"
         }
       ]
+    },
+    {
+      "text": "AI: AI-Powered Investor",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: AI For The Intelligent Investor",
+          "link": "/transcripts/ai/AI_Lec01"
+        },
+        {
+          "text": "Lec 02: Dealing With AI Hallucinations",
+          "link": "/transcripts/ai/AI_Lec02"
+        },
+        {
+          "text": "Lec 03: Using Prompts",
+          "link": "/transcripts/ai/AI_Lec03"
+        },
+        {
+          "text": "Lec 04: Stocks Dashboard with Dr. Shashank",
+          "link": "/transcripts/ai/AI_Lec04"
+        }
+      ]
     }
   ],
   "/transcripts/fas/": [
@@ -2517,6 +2708,318 @@
         {
           "text": "Lec 05: Learn Stage Analysis to Avoid Falling Knives",
           "link": "/transcripts/fas/FAS_Lec05"
+        }
+      ]
+    },
+    {
+      "text": "AI: AI-Powered Investor",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: AI For The Intelligent Investor",
+          "link": "/transcripts/ai/AI_Lec01"
+        },
+        {
+          "text": "Lec 02: Dealing With AI Hallucinations",
+          "link": "/transcripts/ai/AI_Lec02"
+        },
+        {
+          "text": "Lec 03: Using Prompts",
+          "link": "/transcripts/ai/AI_Lec03"
+        },
+        {
+          "text": "Lec 04: Stocks Dashboard with Dr. Shashank",
+          "link": "/transcripts/ai/AI_Lec04"
+        }
+      ]
+    }
+  ],
+  "/transcripts/ai/": [
+    {
+      "text": "🎙️ Transcripts Library",
+      "link": "/transcripts/"
+    },
+    {
+      "text": "CHK: TVGP Framework Checklist",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Class 1 Theme Part 1",
+          "link": "/transcripts/chk/CHK_Lec01"
+        },
+        {
+          "text": "Lec 02: Class 2 Theme Part 2",
+          "link": "/transcripts/chk/CHK_Lec02"
+        },
+        {
+          "text": "Lec 03: Class 3 Theme Part 3",
+          "link": "/transcripts/chk/CHK_Lec03"
+        },
+        {
+          "text": "Lec 04: Class 4 Spotting Growth Businesses Part 1",
+          "link": "/transcripts/chk/CHK_Lec04"
+        },
+        {
+          "text": "Lec 05: Class 5 Spotting Growth Businesses Part 2",
+          "link": "/transcripts/chk/CHK_Lec05"
+        },
+        {
+          "text": "Lec 06: Class 6 Bonus: Spotting \"J Curves\"",
+          "link": "/transcripts/chk/CHK_Lec06"
+        },
+        {
+          "text": "Lec 07: Class 7 Screening Non-Linear Businesses",
+          "link": "/transcripts/chk/CHK_Lec07"
+        },
+        {
+          "text": "Lec 08: Class 8 Read Management Like A Fund Manager",
+          "link": "/transcripts/chk/CHK_Lec08"
+        },
+        {
+          "text": "Lec 09: Class 9 Part 1 Valuations",
+          "link": "/transcripts/chk/CHK_Lec09"
+        },
+        {
+          "text": "Lec 10: Class 10 Part 2 Valuation",
+          "link": "/transcripts/chk/CHK_Lec10"
+        },
+        {
+          "text": "Lec 11: Class 11 Part 3 Valuation",
+          "link": "/transcripts/chk/CHK_Lec11"
+        },
+        {
+          "text": "Lec 12: Class 12 Part 1 Financial Modelling",
+          "link": "/transcripts/chk/CHK_Lec12"
+        },
+        {
+          "text": "Lec 13: Class 13 Part 2 Financial Modelling",
+          "link": "/transcripts/chk/CHK_Lec13"
+        }
+      ]
+    },
+    {
+      "text": "CC: TVGP Crash Course",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Class 3 — Finding Multibaggers! Fundamental Analysis",
+          "link": "/transcripts/cc/CC_Lec01"
+        },
+        {
+          "text": "Lec 02: Class 4 — Tools To Find Multibaggers",
+          "link": "/transcripts/cc/CC_Lec02"
+        },
+        {
+          "text": "Lec 03: Class 5 — SOIC Exit Strategies",
+          "link": "/transcripts/cc/CC_Lec03"
+        },
+        {
+          "text": "Lec 04: Class 6 — Joining the Financial Statements",
+          "link": "/transcripts/cc/CC_Lec04"
+        },
+        {
+          "text": "Lec 05: Class 7 — SOIC Method Explained : Valuation Part 1",
+          "link": "/transcripts/cc/CC_Lec05"
+        },
+        {
+          "text": "Lec 06: Class 8 — SOIC Method Explained — Valuation Part 2",
+          "link": "/transcripts/cc/CC_Lec06"
+        },
+        {
+          "text": "Lec 07: Class 9 — Valuations Decoded (Valuations Part 3)",
+          "link": "/transcripts/cc/CC_Lec07"
+        }
+      ]
+    },
+    {
+      "text": "FA: Mastering Fundamental Analysis",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Class 1 Fundamental Analysis",
+          "link": "/transcripts/fa/FA_Lec01"
+        },
+        {
+          "text": "Lec 02: Class 2 Financial Statements",
+          "link": "/transcripts/fa/FA_Lec02"
+        },
+        {
+          "text": "Lec 03: Class 3 Cash Flow Statement",
+          "link": "/transcripts/fa/FA_Lec03"
+        },
+        {
+          "text": "Lec 04: Class 4 How to Filter Epic Stocks",
+          "link": "/transcripts/fa/FA_Lec04"
+        },
+        {
+          "text": "Lec 05: Class 5 Research a Stock from Scratch",
+          "link": "/transcripts/fa/FA_Lec05"
+        },
+        {
+          "text": "Lec 06: Q&A Session",
+          "link": "/transcripts/fa/FA_Lec06"
+        }
+      ]
+    },
+    {
+      "text": "V&P: Corporate Valuation & Strategy",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 02: Why Valuation Matters + Odd Meter!",
+          "link": "/transcripts/vp/VP_Lec02"
+        },
+        {
+          "text": "Lec 03: Art of Business Valuation-Different Methods",
+          "link": "/transcripts/vp/VP_Lec03"
+        },
+        {
+          "text": "Lec 04: How Buffett Actually Invests? Valuation Methods",
+          "link": "/transcripts/vp/VP_Lec04"
+        },
+        {
+          "text": "Lec 05: Portfolio Allocation Approach",
+          "link": "/transcripts/vp/VP_Lec05"
+        },
+        {
+          "text": "Lec 06: Part 1 Valuation Across Industries",
+          "link": "/transcripts/vp/VP_Lec06"
+        },
+        {
+          "text": "Lec 07: Part 2 Finding Intrinsic Value Across Sectors",
+          "link": "/transcripts/vp/VP_Lec07"
+        },
+        {
+          "text": "Lec 08: Part 1 Financial Modelling",
+          "link": "/transcripts/vp/VP_Lec08"
+        },
+        {
+          "text": "Lec 09: Part 2 Financial Modelling",
+          "link": "/transcripts/vp/VP_Lec09"
+        }
+      ]
+    },
+    {
+      "text": "BF: Behavioural Finance",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Part 1: System 1 Can Shake You OUT!!",
+          "link": "/transcripts/bf/BF_Lec01"
+        },
+        {
+          "text": "Lec 02: Part 2: System 2 will Clear the Air",
+          "link": "/transcripts/bf/BF_Lec02"
+        },
+        {
+          "text": "Lec 03: Part 3: Do you suffer from FOMO?!",
+          "link": "/transcripts/bf/BF_Lec03"
+        },
+        {
+          "text": "Lec 04: Part 4: The Power of Incentives",
+          "link": "/transcripts/bf/BF_Lec04"
+        }
+      ]
+    },
+    {
+      "text": "BS: Buy Sell (When to Buy & Sell)",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Holy Grail of Buying & Selling- SOIC Way",
+          "link": "/transcripts/bs/BS_Lec01"
+        },
+        {
+          "text": "Lec 02: Moving Averages, ADX, RSI, Comparative Strength",
+          "link": "/transcripts/bs/BS_Lec02"
+        },
+        {
+          "text": "Lec 03: How Relative Strength combined with VStop used to buy stock!",
+          "link": "/transcripts/bs/BS_Lec03"
+        },
+        {
+          "text": "Lec 04: When to Buy, Pyramid & Sell",
+          "link": "/transcripts/bs/BS_Lec04"
+        },
+        {
+          "text": "Lec 05: Moving Ave - Entry Exit for Satellite PF",
+          "link": "/transcripts/bs/BS_Lec05"
+        },
+        {
+          "text": "Lec 06: Volumes - Power of Volumes Study",
+          "link": "/transcripts/bs/BS_Lec06"
+        },
+        {
+          "text": "Lec 07: When & How to Enter a Stock",
+          "link": "/transcripts/bs/BS_Lec07"
+        },
+        {
+          "text": "Lec 08: Master Sectoral Rotation",
+          "link": "/transcripts/bs/BS_Lec08"
+        },
+        {
+          "text": "Lec 09: How to correctly use SOIC LTI Tool & Stage Analysis Tool",
+          "link": "/transcripts/bs/BS_Lec09"
+        },
+        {
+          "text": "Lec 10: When to Buy a Stock",
+          "link": "/transcripts/bs/BS_Lec10"
+        },
+        {
+          "text": "Lec 11: Different Strategies to Enter Businesses",
+          "link": "/transcripts/bs/BS_Lec11"
+        },
+        {
+          "text": "Lec 12: Framework on How to Sell Stocks",
+          "link": "/transcripts/bs/BS_Lec12"
+        }
+      ]
+    },
+    {
+      "text": "FAS: Filter A Stock",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Lec 01: Identifying Growth Catalysts with StockScans",
+          "link": "/transcripts/fas/FAS_Lec01"
+        },
+        {
+          "text": "Lec 02: Screen Domestic Businesses",
+          "link": "/transcripts/fas/FAS_Lec02"
+        },
+        {
+          "text": "Lec 03: Screen International Businesses",
+          "link": "/transcripts/fas/FAS_Lec03"
+        },
+        {
+          "text": "Lec 04: Tools To Find Epic Stocks",
+          "link": "/transcripts/fas/FAS_Lec04"
+        },
+        {
+          "text": "Lec 05: Learn Stage Analysis to Avoid Falling Knives",
+          "link": "/transcripts/fas/FAS_Lec05"
+        }
+      ]
+    },
+    {
+      "text": "AI: AI-Powered Investor",
+      "collapsed": false,
+      "items": [
+        {
+          "text": "Lec 01: AI For The Intelligent Investor",
+          "link": "/transcripts/ai/AI_Lec01"
+        },
+        {
+          "text": "Lec 02: Dealing With AI Hallucinations",
+          "link": "/transcripts/ai/AI_Lec02"
+        },
+        {
+          "text": "Lec 03: Using Prompts",
+          "link": "/transcripts/ai/AI_Lec03"
+        },
+        {
+          "text": "Lec 04: Stocks Dashboard with Dr. Shashank",
+          "link": "/transcripts/ai/AI_Lec04"
         }
       ]
     }

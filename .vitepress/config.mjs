@@ -61,7 +61,8 @@ export default defineConfig({
           { text: 'V&P: Valuation & Portfolio Construction', link: '/courses/vp/' },
           { text: 'BF: Behavioural Finance & Biases', link: '/courses/bf/' },
           { text: 'BS: Buy Sell (When to Buy & Sell)', link: '/courses/bs/' },
-          { text: 'FAS: Filter A Stock', link: '/courses/fas/' }
+          { text: 'FAS: Filter A Stock', link: '/courses/fas/' },
+          { text: 'AI: AI-Powered Investor', link: '/courses/ai/' }
         ]
       },
       { text: '🎙️ Transcripts', link: '/transcripts/' },

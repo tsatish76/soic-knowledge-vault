@@ -452,5 +452,39 @@
       "jsonUrl": "/data/transcripts/fas/FAS_Lec05.json",
       "pageUrl": "/transcripts/fas/FAS_Lec05"
     }
+  ],
+  "ai": [
+    {
+      "lectureId": "AI_Lec01",
+      "lectureTitle": "AI For The Intelligent Investor",
+      "duration": "55:20",
+      "totalCues": 101,
+      "jsonUrl": "/data/transcripts/ai/AI_Lec01.json",
+      "pageUrl": "/transcripts/ai/AI_Lec01"
+    },
+    {
+      "lectureId": "AI_Lec02",
+      "lectureTitle": "Dealing With AI Hallucinations",
+      "duration": "1:17:07",
+      "totalCues": 139,
+      "jsonUrl": "/data/transcripts/ai/AI_Lec02.json",
+      "pageUrl": "/transcripts/ai/AI_Lec02"
+    },
+    {
+      "lectureId": "AI_Lec03",
+      "lectureTitle": "Using Prompts",
+      "duration": "44:43",
+      "totalCues": 79,
+      "jsonUrl": "/data/transcripts/ai/AI_Lec03.json",
+      "pageUrl": "/transcripts/ai/AI_Lec03"
+    },
+    {
+      "lectureId": "AI_Lec04",
+      "lectureTitle": "Stocks Dashboard with Dr. Shashank",
+      "duration": "47:54",
+      "totalCues": 67,
+      "jsonUrl": "/data/transcripts/ai/AI_Lec04.json",
+      "pageUrl": "/transcripts/ai/AI_Lec04"
+    }
   ]
 }

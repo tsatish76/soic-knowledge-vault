@@ -1,0 +1,414 @@
+{
+  "lectureId": "AI_Lec04",
+  "subcourse": "ai",
+  "rawFilename": "Lec04_stocks-dashboard-with-dr-shashank-transcript.txt",
+  "lectureTitle": "Stocks Dashboard with Dr. Shashank",
+  "courseTitle": "SOIC Labs: Become an AI-Powered Investor",
+  "totalDurationSeconds": 2874,
+  "totalDurationFormatted": "47:54",
+  "totalCues": 67,
+  "cues": [
+    {
+      "id": "cue-6",
+      "timestamp": "00:06",
+      "seconds": 6,
+      "text": "Hi, everyone, welcome to SOIC. So what we are doing in today's class that we have with us Mrs."
+    },
+    {
+      "id": "cue-11",
+      "timestamp": "00:11",
+      "seconds": 11,
+      "text": "Shachang Ji, SOIC students, our concept is that going forward we will do three or four AIC classes where SOIC students do different use cases of AI that's where we learn when it comes to equity research so basically Sachang Ji has built these interactive stock dashboards which are very unique and about so basically sir is a doctor he is based out of Mumbai and Abhi sir full time investing in there I think sir was just telling he sir has just taken retirement and it's fascinating to see what he has built and the coffee is a lot I think experiments will be done in between, you will learn in between, you will also get the wrong answer by doing iterations, you have come to this dashboard which inculcates all SYC learnings into an institutional type complete, basically, Bloomberg term that you just want to look at this top, but in six we get, con calls we get, valuations we get, and it's something that is built using Claude."
+    },
+    {
+      "id": "cue-70",
+      "timestamp": "01:10",
+      "seconds": 70,
+      "text": "So, in this session, we will learn from him, how did sir do this, And it is something that is truly unique. Thank you for agreeing to do this, sir. Thank you. Thank you first of all. Thank you, Ishmoid and thank you, Amit. Thank you, sir. I am a beginner. Actually, Claude just started one month back. So background to me as you said, Dr. Mary Speciality anesthesiologist whom I am associated with Lila Vati Hospital in Mumbai. So I have been practicing anesthesia for the last 35 years."
+    },
+    {
+      "id": "cue-110",
+      "timestamp": "01:50",
+      "seconds": 110,
+      "text": "But last year I actually took voluntary retirement, early retirement, because I was actually fascinated with investment and research. And that fascination came from when I joined SOIC I think November 21. Probably that was the first year when SOIC started and I was so impressed with the way of the teaching of SOIC and till then actually there was no one to teach and if I say my investing career, it started in 2010 but Just technical analysis was the base. But then in 2021, when I joined SOIC, I learned fundamental analysis."
+    },
+    {
+      "id": "cue-161",
+      "timestamp": "02:41",
+      "seconds": 161,
+      "text": "That was an eye-opener. Basically, you need a fundamental base. Technically, it's okay to know, But actually to choose a good quality company and to know about the company in detail, fundamental analysis base should be more, but as you taught in Soic, become a joined both technical as well as fundamental. So techno fund approach has now suited me very well. And I actually use that in my routine because of S O I C. I have been able to draw my own same framework because you cannot imitate and copy others. There is a limit to what you can do with that."
+    },
+    {
+      "id": "cue-197",
+      "timestamp": "03:17",
+      "seconds": 197,
+      "text": "But unless you form your own framework, you will not go ahead. So that forming of framework has been possible only because of that. So I see. Thank you so much. No, thank you so much for the kind words, sir. And sir, today you are our teacher. We will learn from you. That's the best part about investing. So let me begin how I started actually. So one month back only I learned to use code. So the initial thing when it comes to actually getting any research report is to building a prompt."
+    },
+    {
+      "id": "cue-230",
+      "timestamp": "03:50",
+      "seconds": 230,
+      "text": "So easiest way I learned though initially when we started using AI, there was a lot of habit of collecting prompts from others. So initially my habit be same, but then I learned that AI can create prompt for you as well. Basically you have to tell the AI what you want and then it keeps on giving you better and better prompts. So this journey of creating the dashboard actually started with one of our members who actually posted on our Elegram channel. And I was fascinated how you must have done that."
+    },
+    {
+      "id": "cue-271",
+      "timestamp": "04:31",
+      "seconds": 271,
+      "text": "And so I started researching myself on Claude and so Claude if you want to create any prompt, there are many ways you can give a written prompt from somewhere else you have bought it or you can actually post the HTML website where the dashboard was created. So I actually gave the link to the dashboard This was the initial prompt I used, basically asked him that I have attached this company website and just do some reverse engineering and build me a prompt."
+    },
+    {
+      "id": "cue-314",
+      "timestamp": "05:14",
+      "seconds": 314,
+      "text": "So basically, first thing what cloud does is it attaches, assesses the prompt and gives you the report what are the different things in the tabs initial cloud answer for key there are these things available in this prompt seven tabs here so and then it started building with the initial prompt so she built the initial so here he gave me the role gave me the output format design specifications and different types of the prompt. Yes, we gave me a ready made prompt. So my starting point was to just start with this ready made prompt, but I wanted to improve this."
+    },
+    {
+      "id": "cue-358",
+      "timestamp": "05:58",
+      "seconds": 358,
+      "text": "So then I gave another message to the board saying, can you improve the prompt further? So then Claude again, suggested me that yes, there is a possibility of adding some more tabs like he suggested a structure tab including I think valuations and events. So he suggested me a few more. So many just told me that you include all your suggestions and give me another prompt. So that way then he built me a latest prompt. So it gave me an overview. He gave me what was included in the old prompt and then suggested me a few additions."
+    },
+    {
+      "id": "cue-400",
+      "timestamp": "06:40",
+      "seconds": 400,
+      "text": "So like forensic accounting, capital allocation, ownership intelligence, valuation deep dive. So, So then he gave me a well, Claude gave me a complete new prompt and also a copy paste version of it. So I could copy this and build my own HTML. Oh, no, Then you took it from scratch, you added your requirement and refined it to your NPU. Correct, actually that is the beauty with Klaw. You tell him what you want and then he will keep on improving. When you ask the question, he will know that he is a beginner. His language can also be like a beginner. So that is the beauty."
+    },
+    {
+      "id": "cue-445",
+      "timestamp": "07:25",
+      "seconds": 445,
+      "text": "So then after creating the prompt, I asked, what documents should I put in? So it gave me a list. So basically, what is the minimum, maximum, ideal number, annual reports, credit ratings reports. And actually, it built me a table showing what tab you are going to use. Showing which tab your document is going to be used. So this is the table actually. So the way my conversation was going with Claude, I was very happy. Something is going to be good. Actually it is like we have to see how to make a beginner. That is the thing, that you go from scratch and ask what documents you have to give."
+    },
+    {
+      "id": "cue-493",
+      "timestamp": "08:13",
+      "seconds": 493,
+      "text": "Actually I was so happy with the interaction because this was my first interaction with cloud. So even I was enjoying it actually. So then it gave me the bundle of what you have to attach and slowly, slowly then I built it that most of the downloads are straight forward but the problem was that the annual reports are quite big and to actually handle this cloud is difficult to handle. So basically what cloud suggested me rather than dumping the whole annual report, you can just get me the documents which I need from it. So then I asked you what extracts you need from it."
+    },
+    {
+      "id": "cue-538",
+      "timestamp": "08:58",
+      "seconds": 538,
+      "text": "Then it built me a prompt for that also. So then no any extract prompt. Then I asked a suggestion to should I use notebook to get the extracts? But then ultimately I thought it's better to stick to cloud. Yeah. So when cloud is giving going to give me output better to clod only let get the extracts also. Yeah. So then I went further then extracts gave me prompts suggested extract extract copy paste and save in this file."
+    },
+    {
+      "id": "cue-577",
+      "timestamp": "09:37",
+      "seconds": 577,
+      "text": "I have to copy paste every extract and save it in this file Labelling the file was also important because later on, Claude was also only going to extract that data from the file So then he gave me the suggestions file to say I'm going to naming Karna Hai. So then the whole thing went on went on till the time I got the whole idea action Kisei whole thing karna hai. So this keeps on going. So then he suggested me prompt use karke, then I started posting annual reports year wise and it gave me the extract like abhi iska FY25 keisi ka as a extract gaya."
+    },
+    {
+      "id": "cue-618",
+      "timestamp": "10:18",
+      "seconds": 618,
+      "text": "So again the extract was too big but lot suggested to just save it as a text pie. So again who feel open karke maine save karte gaya. So this way actually I built up for 5 financial years. So, if you can see FY25, basically it said it's not clean. There was some problem but then it covered up. So, in this, auditory report was taken out, MDN was taken out, related prairie transition was taken out. So actually the prompt is, see what it says, this is what it says."
+    },
+    {
+      "id": "cue-657",
+      "timestamp": "10:57",
+      "seconds": 657,
+      "text": "So mda is written, rpt is written, report, contingent liabilities, commitments, so basically what Claude said these are the pores extracts which I need to prepare any report okay, the other photos and the meaningful information is not there, so it gets cluttered, 100-200 pages annual report is a clutter for means meaningful information. It's a clutter for cloud also. If you extract it, then that is the valuable information what cloud needs. So basically I then started giving the air reports and extracting the fold important extract what cloud wanted."
+    },
+    {
+      "id": "cue-704",
+      "timestamp": "11:44",
+      "seconds": 704,
+      "text": "So then it went on and then he just told me where to save it. So insert basically the actual prompt he has to insert it. So I would come to the final prompt but in the end of the prompt, he actually tells me what I need in the attach. So this shows that I added full prompt copied from the screener actually so this shows the prompt full prompt copied screener so I put Excel presentation annual reports extract shareholding pattern for all reports, peer companies and company descriptions."
+    },
+    {
+      "id": "cue-746",
+      "timestamp": "12:26",
+      "seconds": 746,
+      "text": "So you have to give the data because this is all important data from which cloud is going to create the report. And actually, you could have told the cloud that you can retrieve all this from the internet and it does that too, but then your report's validity decreases because from where the cloud will find out which report will be referred to, we don't know. So and then basically it has to concentrate on the files which we had given. So ultimately revised workflow is a little bit of attachment."
+    },
+    {
+      "id": "cue-791",
+      "timestamp": "13:11",
+      "seconds": 791,
+      "text": "And that may be actually we improved further because what was happening was that the 6 to 8 files of concolls were done. Again, it was difficult to handle. So then he suggested it. Why not merge it? So basically then somewhere he told me to merge the con calls. That will be easier. So he suggested me a site called one love PDA. I love PDA. Okay. So you know, it's very easy interact here. A category cake on calls dumb cardo and all over. That happens within seconds actually. But, also, another thing that God suggested me, that you will merge in a category like the category of phone calls."
+    },
+    {
+      "id": "cue-835",
+      "timestamp": "13:55",
+      "seconds": 835,
+      "text": "In that, you should do the latest to oldest number. So then it becomes easier for him to grasp through the latest and then he will go to the old. So that was an important point actually for me to note. Okay. So this became my input now. So one, two, three, four, five files became my input merging this. I kept showing all the files that I did. Okay. And then I kept on going, I'll go to the end of the discussion now. Okay, then you gave your files as well. This is my entire prompt that he created. The discussion now. If you have the files, it is a bit of a problem to create."
+    },
+    {
+      "id": "cue-876",
+      "timestamp": "14:36",
+      "seconds": 876,
+      "text": "Okay, so you promised me actually cut this, and in addition to this, I had to give all those files as an input. So, So this was my first attempt actually to create a detach book. So all tabs detailed prompt was given to me. So down tap 10, 10, 10, whatever. So this was running. And then at the end of the data inputs, I had to just mention it. So this was going on and then and the main data inputs where it came out I could just mention it. I attached it. This became the whole prompt now and then once I asked for execution, Then it created the dash mode. So I tried."
+    },
+    {
+      "id": "cue-918",
+      "timestamp": "15:18",
+      "seconds": 918,
+      "text": "Yeah, it was a little difficult to write. Which he guided me how to do it. So now going to actually a next part. How which files to attach. Now I'm going to another conversation with Claude where I asked whether you can add more value to it by creating few more types. I basically suggested more tap-chieh, industry tap-chieh, porters, five forces tap-chieh, supply chain tap-chieh. So basically it listened to my conversation and improve the prompt further."
+    },
+    {
+      "id": "cue-964",
+      "timestamp": "16:04",
+      "seconds": 964,
+      "text": "So, in order to improve the prompt, I was actually going to do it in time. But ultimately, I got more happy because more tabs you attach in particular HTML, the more information in one click you can get. Correct. So basically, the base work is important. So then I improved the styling a little bit. So again this was improvement in my styling. This is in full detail. So to create my first HTML, it took me 2 days because you would end up with a limit. So you are restricted to the five hours."
+    },
+    {
+      "id": "cue-1009",
+      "timestamp": "16:49",
+      "seconds": 1009,
+      "text": "The limit window is the five hours of the cloud. It gives you two lakhs tokens. It depends on how you have used the token. You can exhaust that token usage in one hour also. But slowly you learn how to use tokens and how to use them. And enhanced use of tokens can also be learned. You don't have to add ints, text messages. Every time you add a message to the plot, it has to go through the full conversation again. So all the tokens are used quickly. So these things you can keep in mind and proceed. So this whole dashboard is gradually being created."
+    },
+    {
+      "id": "cue-1058",
+      "timestamp": "17:38",
+      "seconds": 1058,
+      "text": "And I asked him which charts he was going to add. So he gave me the picture of charts also. So basically, Claude asked me to suggest you what you need and you are building. It's like building the tempo before the final day. So I kept on improving the prompt. It kept on telling me how I can further add value to it. So, again, so basically, again, this was part of the improvement. So, ultimately, my final prompt came here. Okay. So, now this was my final prompt, which I was very happy with."
+    },
+    {
+      "id": "cue-1103",
+      "timestamp": "18:23",
+      "seconds": 1103,
+      "text": "Okay. And he wrote the whole prompt that he has to paste the entire cut. So this was a very big prompt. But I was happy. He was dealing with very tab. The prompts of every tab were in detail. No. If you see, every tab has its own prompt 12 pages of prom So finally I was happy that I could build something and at last I specified the data inputs. So this was what I built initially. Then again if I go to the end we will see the result of it. So at this moment, Claude told me that it is going to be difficult to build this whole HTML project in one prompt."
+    },
+    {
+      "id": "cue-1153",
+      "timestamp": "19:13",
+      "seconds": 1153,
+      "text": "So what Claude suggested is we break up into two projects. One project will keep only for extraction and then one will keep it for actual dashboard actually bifurcated. He made me a prompt extraction. This was one annual report extraction prompt. So he made this in detail for forensic. It's important for checks. He made the information from different prompts. And then again if you see every time I ask him to wait, don't go further."
+    },
+    {
+      "id": "cue-1198",
+      "timestamp": "19:58",
+      "seconds": 1198,
+      "text": "Whatever I said, first do it, that way you go further. This is not my conversation, funny conversation actually went on with Claude. But sir, this is how this is all good. You will be able to build your mindset, your plan and best use case of Claude, right? It's a learning phase basically. So, and Claude understands it. Yeah. So, again, I wanted to go to notebook and then to get the extract, but then I stayed with Claude only. So, then, yeah, two projects architecture. So then he made the architecture of these two projects. This will be a project where we will extract the annual report."
+    },
+    {
+      "id": "cue-1238",
+      "timestamp": "20:38",
+      "seconds": 1238,
+      "text": "And the project will be on the dashboard generation. So again, I was happy because my tokens are used every time. I used to get cut off. Next limit after five hours. Actually, there is a five hour window in the cloud. So if you use that five hours early, you have to wait to get to the next five hours window. So again, then it's a hack. You mean how to use the cloud without teaching the limits. I have learned that too. Actually, how can I improve efficiency? That was my problem. And he solved it slowly."
+    },
+    {
+      "id": "cue-1282",
+      "timestamp": "21:22",
+      "seconds": 1282,
+      "text": "Actually efficiency may improve that was my problem he solved it slowly, he told me that the suggestions of the lord were very innovative The suggestion of the project was that why not create a 2 project so tokens will not be used fast and the output of the project will be used for the next project. So that is how you optimize. And then I got greedy saying that was an annual report extract. Extraction project is different."
+    },
+    {
+      "id": "cue-1327",
+      "timestamp": "22:07",
+      "seconds": 1327,
+      "text": "And then I started all the extracts have given me refined prompts so this project is for annual reports so you will extract the PPD and the annual reports from the text file so when you are using it next time, the token will be reduced You can do your PPT and transcript and annual report, which will reduce the token. Correct. I didn't want obstruction, I have been using tokens for 1 hour in 5 hours. I would prevent that by then creating the two projects."
+    },
+    {
+      "id": "cue-1374",
+      "timestamp": "22:54",
+      "seconds": 1374,
+      "text": "So, he made the structure of the whole folder. So, all the TXT files that will be made should be named after the extracts. So, these suggested me these names also. And then so again project A, this project A starts with extra extraction. So he suggested to give the project a name, to add a description of the project, and to add the entire prompt and the instruction panel. This was how he guided me to do the whole thing. Instruction panel is in the border detail. I was just reading it. Never summarize, never paraphrase, never inferred. Nice."
+    },
+    {
+      "id": "cue-1420",
+      "timestamp": "23:40",
+      "seconds": 1420,
+      "text": "Basically, whatever difficulties were coming, the cloud was learning what difficulties I was coming across. So accordingly, I tell you, it's from a different different car. So then if you're a hard extracts, you are a lot from say so annual report car, that from the then if I put to a con call transcapes car, that from the investor presentation car, this was the credit rating reports So detailed prom was the one and the prom was what actually Claude wanted from each reports. Each job input they were giving Claude was giving me prompts, what it wants from that all inputs."
+    },
+    {
+      "id": "cue-1467",
+      "timestamp": "24:27",
+      "seconds": 1467,
+      "text": "So and I was happy that ultimately something is being made. Right. I mean, what it wants is that it can be achieved in simple language. I mean, whatever you want, you can use it in simple language. So then, this project A happened, which is my entire input file and then what extracts you wanted. So initially, when all these prompts were found, then I first created a dashboard for this company. So Amit Ji, whatever I am saying in the company right now, it's not a disclaimer, it's not a suggestion for anybody to buy or sell."
+    },
+    {
+      "id": "cue-1502",
+      "timestamp": "25:02",
+      "seconds": 1502,
+      "text": "So it's just in my watch list and I created a research dashboard for that. So initially when I made it, I used the whole prompt in a, so basically with Claude, you can use your prompt in various ways. One is your plain chat, which is used by anyone who uses AI, So you can do the whole project in the chat window also. But your tokens end up quickly. But I initially I did not know that."
+    },
+    {
+      "id": "cue-1545",
+      "timestamp": "25:45",
+      "seconds": 1545,
+      "text": "But so my creation of dashboard was through chat so basically cloud has got a chat toggle it has got a cover toggle you can directly copy paste it in chat and it will give you the output there or you can use a chat project. So you can use that. But chat project is a better way because you don't have to add files every time. It goes to that and you can dump your file in the files section or a prompt instructions. Okay, but that I learned later. So, initial my interaction was to chat only and then through the chat I prepared and this is how the first dashboard looked like."
+    },
+    {
+      "id": "cue-1597",
+      "timestamp": "26:37",
+      "seconds": 1597,
+      "text": "So this was my first creation but this creation was through chat. There's a context window. Then I went through another again. I created through iterations of the prompt or this was to plain chat only. Context window. And then I actually thought that basically joining the SOACC with my benefit, telegram channels experts, they keep on telling me to create from the project or you create MD file."
+    },
+    {
+      "id": "cue-1642",
+      "timestamp": "27:22",
+      "seconds": 1642,
+      "text": "So these words create enthusiasm in me. Then I started using a project. This was the first time I started using projects. So, if you see, I created two projects. One is for extraction. I put the instructions in the prompt. So, every instruction, if I wanted to create extraction of annual reports, so I have to put those related files here. So again, this was a little extra work."
+    },
+    {
+      "id": "cue-1681",
+      "timestamp": "28:01",
+      "seconds": 1681,
+      "text": "So for each like credit rating I have to extract it, so after removing this file I had to add credit reports So for each category like investor report, credit report, annual reports So every one I had to edit and add cut-paste to different instructions and I had to post related files there So this was a longer version of how to create the dashboard but this was a learning curve for me so yeah yeah extraction I created two dashboards one for generation like this so generation was easier that was Generator Prompt."
+    },
+    {
+      "id": "cue-1728",
+      "timestamp": "28:48",
+      "seconds": 1728,
+      "text": "And the previous extractions that I had got from the AXT files, I had to add all of them. And Dashboard Generation was an easier way. But extraction, I had to actually struggle because I had to put different files. Okay. But again, as I said, that was a learning command. And in projects, sir, that I learned that you have to have efficient use of the tokens. And you actually dump the files, you tell the instruction once only and then it does the doubt. Doubt. So again, so yeah, yeah, actually, you may may actually project use."
+    },
+    {
+      "id": "cue-1779",
+      "timestamp": "29:39",
+      "seconds": 1779,
+      "text": "But it's the bad man, actually, again, through that, up a nice or a telegram I got to know he is cool. I'm already improve. You can create a skill out of it. Yeah. So, then I went to skill. So, this was actually show you to give me the whole thing. It just, it keeps on going. But then the ultimate was creation of a skill so from my discussion with Claude that my project A was extraction, my project B was a dashboard creation. So how can I actually create a skill for it?"
+    },
+    {
+      "id": "cue-1829",
+      "timestamp": "30:29",
+      "seconds": 1829,
+      "text": "I was not knowing what skill is. But again Claude guided me that I will create a skill. So skill creation fun. Everything becomes like a workflow. You don't have to again and again tell annual report extraction, the concoct extraction, the investor presentation extract. The plot combines everything and creates a workflow. And that is how then it becomes just up quick trigger message dinner."
+    },
+    {
+      "id": "cue-1867",
+      "timestamp": "31:07",
+      "seconds": 1867,
+      "text": "He'll may and seamlessly clock performs all the it goes from annual annual report prompts to one call prompts to invest representation prompts so he selects his own prompts and selects his own folders but here important thing here when you create a adjustment so when the creation, when the skill creation is done, you have to create a folder on the dashboard. You have to direct the cloud, that particular folder and there are subfolders in it."
+    },
+    {
+      "id": "cue-1907",
+      "timestamp": "31:47",
+      "seconds": 1907,
+      "text": "So you create one folder for one company or submit subfolder create Kuro Harik Kunam De Ro just a name suggest annual reports on calls investor presentation so Harik So sir you are doing this in your local folder. That is the fun, when you give collaud to work with local files it works faster. Okay. So I have made all the folders in actual dump."
+    },
+    {
+      "id": "cue-1937",
+      "timestamp": "32:17",
+      "seconds": 1937,
+      "text": "And then what collaud had to do is just access those folders which I had given a link to or create an extract or that collaud understood was my extraction part and then extraction whatever output I got, whatever TXT file I got, Claude only used to put it in those various fire folders. So I didn't have to do anything. Okay, so it was fully automated. Yes, fully automated. I was happy that I was creating something fully automated. And in the next part of the project, which I have to, basically you have to, there is a word something for it."
+    },
+    {
+      "id": "cue-1982",
+      "timestamp": "33:02",
+      "seconds": 1982,
+      "text": "You have to bring that skill by telling me that I want this skill. We can tell him that if you make this skill, he will train you. And you can recall that skill in one word. Like If you go in this, I will go to the co-work now. Here if you see, I have made projects. No, not projects, actually I will go. I go to customize or to skill. So basically I am, so whenever Claude created the skill, you have to upload it. So skill automatically is not in the skill."
+    },
+    {
+      "id": "cue-2021",
+      "timestamp": "33:41",
+      "seconds": 2021,
+      "text": "You have to whatever skill that is created by Claude, you have to convert that into a zip folder or zip folder you have to upload here so if you see the extraction skill it created a skill MD for that and in that skill MD it creates references For example, annual report reference, concoct cost Basically this is for the plot to know where I have to go and look for files And where I have to extract the TXT file So this is the whole workflow for extraction. And whatever output I get from extraction, then I used to go to that generator prompt."
+    },
+    {
+      "id": "cue-2070",
+      "timestamp": "34:30",
+      "seconds": 2070,
+      "text": "So then I had to recall the equity dashboard generator prompt. So just basically you have to write a one line in text message that now create a dashboard for this particular folder or folder it. So then seamlessly again, it will reference it. What should be in the dashboard prompt. So I created these two skills and again from the prompt, Claude needs knows where to go. And he also told you that he found this file. He is not missing. So the whole sir will say that I got this. So before proceeding to create the dashboard, he tells me that this file I got this folder and it is complete."
+    },
+    {
+      "id": "cue-2122",
+      "timestamp": "35:22",
+      "seconds": 2122,
+      "text": "Now can I proceed? I keep asking. So in the prompt, it is actually inbuilt. So then I'll show you now how the final thing was. No. So skill generation. So extraction or dashboard create. Actually, I converted it in PDF file. I will attach that later for people to know this. This is my workflow. How I created it, how I did it, how I created it to extract two different projects."
+    },
+    {
+      "id": "cue-2157",
+      "timestamp": "35:57",
+      "seconds": 2157,
+      "text": "So this is project A, So this is project A in which it extracts it cleanly and this is a different project than So these are all prompts, each section prompts, then it creates prompts for each tabs Or it suggests which copy paste to block, so this is a copy paste block So very very very big detailed file just copy paste. So very, very, very detailed file. Right. And then it creates the project. Yeah. We have a project B prompt created. It tells in the prompt, where you have to search. So it was wonderful. Actually, I enjoyed creating this very much."
+    },
+    {
+      "id": "cue-2202",
+      "timestamp": "36:42",
+      "seconds": 2202,
+      "text": "This was the final output of my final prompt. And this was through skill creation. Oh, okay. So ultimately I was happy that I was able to pack 14 tabs in it and all the information from Banat Eseme I actually told Claude also that in each tab I want to pack as much information as possible. If somebody who reads this HTML file gets the whole idea of what the company is about or decision making is easy to do. Great. So it was ultimately it created 14 tabs for me and you can see how industry report then financials that's a good idea."
+    },
+    {
+      "id": "cue-2254",
+      "timestamp": "37:34",
+      "seconds": 2254,
+      "text": "Then financials the whole thing came the detail is actually made yes, it is made in detail initially, I also had a problem to create what used to happen is when I used to go to the next toggle it used to start at the bottom. It started from the bottom. So when I refined the prompt with the help of Claude, then I would toggle it in each way and it would go to the top. So that is what I wanted. When somebody toggles through different tabs, it must go at the top. Okay. This is very fixing, at least. But actually, if you go see the dark mode, it looks better. Oh nice."
+    },
+    {
+      "id": "cue-2299",
+      "timestamp": "38:19",
+      "seconds": 2299,
+      "text": "So this was my final thing and I learned a lot from SOIC and from Cropclord and I was happy. The result was good. So sir, can you generate some other company for a tutorial? If I go to live, I will take 20 minutes for extraction. It will take time. The process is the same. The process is that you will give it files first, it has been created. Time will go but the process is the same process will give you the files first it will create a skill then it will extract text then it will give it a prompt then it will create this HTML dashboard for you. So the workflow is there are two projects."
+    },
+    {
+      "id": "cue-2347",
+      "timestamp": "39:07",
+      "seconds": 2347,
+      "text": "So this is the workflow basically. So you have to convert this whole prompt to the skill. So when you convert it into the skill, it automatically you have to upload it to the skill file. So you have to upload it to the skill. So when you upload it, you will be able to understand that I have to go to this particular skill to create extraction. I have to go to this particular skill to create a dashboard. So you have to set this up before you actually start working on any new stock research."
+    },
+    {
+      "id": "cue-2390",
+      "timestamp": "39:50",
+      "seconds": 2390,
+      "text": "So you have to create this structure as you see here, here are the boards, con call, investor presentation, credit. So in prompt, I actually called the plot, just including the plot that if I couldn't extract anything in the last minute. I had a PDF file which is an analyst report or an analyst report. Or I had a recent event which was after the quarterly results. So I should be able to put those files as an attachment while creation. So he did the prompt so that at the last moment you can add PDF files and announcement. So the HKS has also been handled. So I handled that last minute as well."
+    },
+    {
+      "id": "cue-2433",
+      "timestamp": "40:33",
+      "seconds": 2433,
+      "text": "I have handled it for the last minute as well. So, this whole prompt comes like this. You can see that the files I was going to give are extracts. But the last minute revision, I could add, events and announcements, I explained the workflow of what I have told you up till now. Up till now now it's worth flow. Yeah, this basically I have converted into a PDF file of people who on the beginners who want to learn, the experts say they can do it, but beginners struggle a little bit like what I struggled through for one month, but ultimately satisfaction is what ever."
+    },
+    {
+      "id": "cue-2480",
+      "timestamp": "41:20",
+      "seconds": 2480,
+      "text": "Yes, you get a lot of new things to learn. Now you can teach us because you struggled for a month. But this is good. So, I'll give you the PDF file. So, this is the part of the cut-paste. It would have been fun actually to show live. And you can proceed. You have to create folders, you have to download all the annual reports and you can proceed. I think people will be able to help themselves with clod and create their first research report. I am pretty sure because as I was seeing this in the meeting, where you have done it yourself from a step to a step."
+    },
+    {
+      "id": "cue-2532",
+      "timestamp": "42:12",
+      "seconds": 2532,
+      "text": "So if someone has some basic knowledge, you have made it much simpler for everyone. So if you rewind this video and watch it, you will be able to know everything. Yes, yes. So basically how the things went and... So I had fun with Tor and I hope I will keep on learning. And the incentive for learning comes from SOIC. So I had a fun with the tour and I hope I'll keep on learning and learning incentive comes from SOIC. So the best part is that I have the motor in learning and even in SOIC."
+    },
+    {
+      "id": "cue-2565",
+      "timestamp": "42:45",
+      "seconds": 2565,
+      "text": "And even though in SOIC everyone has a motor, from all the places where you can learn something, you should learn that."
+    },
+    {
+      "id": "cue-2571",
+      "timestamp": "42:51",
+      "seconds": 2571,
+      "text": "Ati Sahab, I believe that the users who are watching this, in the comments section, I will also tell you, when we will upload it in our SOIC LMS, that we went from scratch, where I didn't tell you anything, sir has put his requirements, and after that, he said that you can do this, then there were more tokens, how to optimize the token, then we took files, then we made the file, how to shortcut it, so the entire end to end where we didn't know anything and we made a whole dashboard of the report So we were giving a lot of ideas to the Cloud to use efficiently So there are two, your conversation built up, the longer the talk, the more your tokens are used and each time you ask the Lord that I had said this earlier in my chat, it has to go through that whole chat history In the whole conversation, actually you have to change your habits also to get the efficient use of the tokens and Actually, if I show you this, settings make part is important."
+    },
+    {
+      "id": "cue-2646",
+      "timestamp": "44:06",
+      "seconds": 2646,
+      "text": "So, generally, basically, you have to keep this on, that whenever your task is completed, it indicates you. I get notified with that. You get to know about the usage. In the current sessions, you are used to it. The weekly limit is used to you. So, it tells you the whole thing. And in capabilities, an important part is that you have to keep the generate memory toggle on. Okay. So, this is on. Then, the inline visualization of POMO ACROM and this is code execution and file creation. When you use skills, you have to keep this toggle on."
+    },
+    {
+      "id": "cue-2694",
+      "timestamp": "44:54",
+      "seconds": 2694,
+      "text": "I learnt to call on the... Okay, so you do this and it will be a little simple. Yes, so basically whatever you edit, doc files, spreadsheet, presentations, you keep the information of the skills, what I did. It becomes easier for you to understand how to work seamlessly. So these are the type of memory feature. Correct. So you will keep it on. There was actually an important part. You made master class literally. You are even giving hacks at the end. You will go here."
+    },
+    {
+      "id": "cue-2734",
+      "timestamp": "45:34",
+      "seconds": 2734,
+      "text": "So basically I am in co-work, initially actually chat co-work and code looks like up in the center, but it has also been done on the side. So when you go to customize, over customize, or then skills, so when you actually go to this skills, which I have two skills, extraction and dashboard generator, If you click that, on the right side, it will toggle the blue color. If you don't toggle it on by mistake, the cloud will not be able to use that skill. So whenever you are using a skill like extraction or dashboard generation, you have to see that you have to keep it on."
+    },
+    {
+      "id": "cue-2781",
+      "timestamp": "46:21",
+      "seconds": 2781,
+      "text": "So that is important. This blue color, similarly, this dashboard generator has also turned blue. This is good. By mistake, if this is off, then it will not be able to proceed with your skill. Okay, I need skill section. Correct, correct, skill section. This is how Actually my journey, I am happy at the end, the result is good. I am just saying that master class is over, because I have one thing, I have to give a prompt, if someone has accepted me as their report, then give a prompt. But this was the best one, make your own prompt. And how much will you learn from end to end?"
+    },
+    {
+      "id": "cue-2827",
+      "timestamp": "47:07",
+      "seconds": 2827,
+      "text": "Sir, today you are teaching the best example. If there is a prompt copy, then you are not able to tell us. Actually, we do our second prompt, but you don't know how much the prompt is capable of. You don't know how capable the prompt is. Correct. When you tell Claude that you want an institutional grade prompt, he understands that he is asking for the highest level prompt. And I say he built it. So each time, word is important. Institutional grade. Yeah, initiative. What I say nuances, you have to use it in your daily conversation with AI. Small hacks. Thank you so much sir."
+    },
+    {
+      "id": "cue-2874",
+      "timestamp": "47:54",
+      "seconds": 2874,
+      "text": "I will upload this on LMS and I request every member to share your comments. If you want to take a masterclass of learning from this masterclass, then you have to take it. You can copy it and make it yourself. You have learnt it from scratch, so you will learn it yourself. If you come up with a new model, then you will be the first one to learn that and take leverage of it. Right? Thank you. I mean, thank you, Jhmy. It was great. I think seeing you on Zoom is a very good feeling for me. Same here. Thank you so much. Thank you."
+    }
+  ]
+}
