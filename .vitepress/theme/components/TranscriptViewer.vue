@@ -148,22 +148,33 @@
       <!-- Chapters Strip & Active Stage Jump Bar (Powered by D1 LECTURE MAP) -->
       <div v-if="chapters.length > 0" class="chapters-strip-wrap" ref="chaptersStripRef">
         <div class="chapters-strip-bar">
-          <button class="chapters-toggle-btn" @click="showChapters = !showChapters" :aria-expanded="showChapters">
-            <svg class="ch-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <line x1="8" x2="21" y1="6" y2="6" />
-              <line x1="8" x2="21" y1="12" y2="12" />
-              <line x1="8" x2="21" y1="18" y2="18" />
-              <line x1="3" x2="3.01" y1="6" y2="6" />
-              <line x1="3" x2="3.01" y1="12" y2="12" />
-              <line x1="3" x2="3.01" y1="18" y2="18" />
-            </svg>
-            <span>Chapters ({{ chapters.length }})</span>
-            <span class="ch-chevron">{{ showChapters ? '▲' : '▼' }}</span>
-          </button>
+          <div class="chapters-bar-left">
+            <button
+              class="chapters-toggle-btn"
+              @click="topStripOpen = !topStripOpen"
+              :aria-expanded="topStripOpen"
+              title="Toggle always-visible stage strip"
+            >
+              <svg class="ch-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="8" x2="21" y1="6" y2="6" />
+                <line x1="8" x2="21" y1="12" y2="12" />
+                <line x1="8" x2="21" y1="18" y2="18" />
+                <line x1="3" x2="3.01" y1="6" y2="6" />
+                <line x1="3" x2="3.01" y1="12" y2="12" />
+                <line x1="3" x2="3.01" y1="18" y2="18" />
+              </svg>
+              <span>Chapters ({{ chapters.length }})</span>
+              <span class="ch-chevron">{{ topStripOpen ? '▲' : '▼' }}</span>
+            </button>
 
-          <div v-if="currentActiveChapter" class="chapters-current-label">
-            <span class="stage-num-badge">Stage {{ currentActiveChapter.stage }}</span>
-            <span class="stage-current-title">{{ currentActiveChapter.title }}</span>
+            <button
+              class="chapters-expand-grid-btn"
+              :class="{ 'is-active': showChapters }"
+              @click="showChapters = !showChapters"
+              title="Expand all chapters in a full multi-column grid"
+            >
+              {{ showChapters ? 'Hide Grid' : 'View All' }}
+            </button>
           </div>
 
           <a
@@ -172,11 +183,28 @@
             class="stage-report-quick"
             title="Open matching Stage section in Detailed Lecture Report (D1)"
           >
-            Stage Notes →
+            Stage {{ currentActiveChapter.stage }} Notes →
           </a>
         </div>
 
-        <!-- Expanded Chapters Picker Grid -->
+        <!-- Option 3: Always-Visible Horizontal Top Chapter Strip (Full Wrapped Titles) -->
+        <div v-if="topStripOpen && !showChapters" class="top-chapters-strip" ref="topStripTrackRef">
+          <button
+            v-for="ch in chapters"
+            :key="`strip-${ch.stage}-${ch.startSeconds}`"
+            class="top-chapter-card"
+            :class="{ 'is-active': currentActiveChapter && currentActiveChapter.stage === ch.stage && currentActiveChapter.startSeconds === ch.startSeconds }"
+            @click="jumpToChapter(ch)"
+          >
+            <div class="top-ch-meta">
+              <span class="top-ch-stage">Stage {{ ch.stage }} · {{ getStartTimestamp(ch) }}</span>
+              <span class="top-ch-num">{{ ch.stage }}</span>
+            </div>
+            <div class="top-ch-title">{{ ch.title }}</div>
+          </button>
+        </div>
+
+        <!-- Optional Expanded Full Multi-Column Chapters Grid -->
         <div v-if="showChapters" class="chapters-grid">
           <div
             v-for="ch in chapters"
@@ -398,30 +426,32 @@
 
     <!-- Studio-Grade Single-Row Audio Player Dock -->
     <div v-if="!loading && cues.length > 0" class="player-toolbar">
-      <!-- Clean Inset Progress Scrubber with Chapter Ticks -->
+      <!-- Option 2: YouTube-Style Segmented Scrub Bar -->
       <div class="scrub-shell">
         <div
-          class="scrub-track"
+          class="scrub-segments-track"
           ref="scrubTrackRef"
           @click="handleScrubClick"
           @mousemove="handleScrubHover"
           @mouseleave="scrubPreview = null"
           role="slider"
           :aria-valuemin="0"
-          :aria-valuemax="cues.length - 1"
-          :aria-valuenow="activeCueIndex"
-          aria-label="Lecture progress scrubber"
+          :aria-valuemax="totalLectureSeconds"
+          :aria-valuenow="activeCueSeconds"
+          aria-label="Lecture chapters timeline scrubber"
         >
-          <!-- Chapter Marker Ticks -->
-          <span
-            v-for="tick in chapterTicks"
-            :key="tick.stage"
-            class="scrub-tick"
-            :style="{ left: tick.percent + '%' }"
-          ></span>
-          <div class="scrub-fill" :style="{ width: progressPercent + '%' }">
-            <span class="scrub-thumb"></span>
+          <div
+            v-for="seg in scrubSegments"
+            :key="seg.key"
+            class="scrub-seg"
+            :class="{ 'is-current': seg.isCurrent, 'is-hovered': scrubPreview && scrubPreview.stageKey === seg.key }"
+            :style="{ flexGrow: seg.duration }"
+          >
+            <div class="scrub-seg-fill" :style="{ width: seg.fillPercent + '%' }">
+              <span v-if="seg.isCurrent" class="scrub-thumb"></span>
+            </div>
           </div>
+
           <div v-if="scrubPreview" class="scrub-tooltip" :style="{ left: scrubPreview.percent + '%' }">
             <span class="scrub-tip-time">{{ scrubPreview.timestamp }}</span>
             <span v-if="scrubPreview.stageTitle" class="scrub-tip-stage">· {{ scrubPreview.stageTitle }}</span>
@@ -473,12 +503,23 @@
           <div class="time-stage-readout">
             <span class="current-timestamp-badge">{{ currentTimestampDisplay }}</span>
             <button
-              v-if="currentActiveChapter"
-              class="dock-stage-chip"
-              @click="focusChaptersStrip"
-              :title="`Stage ${currentActiveChapter.stage}: ${currentActiveChapter.title} (Click to browse chapters)`"
+              v-if="chapters.length > 0"
+              class="dock-chapters-btn"
+              :class="{ 'is-open': dockChaptersOpen }"
+              @click="toggleDockChapters"
+              :title="`Stage ${currentActiveChapter?.stage}: ${currentActiveChapter?.title} — Click to browse all ${chapters.length} chapters`"
+              :aria-expanded="dockChaptersOpen"
             >
-              S{{ currentActiveChapter.stage }}
+              <svg class="dock-ch-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="8" x2="21" y1="6" y2="6" />
+                <line x1="8" x2="21" y1="12" y2="12" />
+                <line x1="8" x2="21" y1="18" y2="18" />
+                <line x1="3" x2="3.01" y1="6" y2="6" />
+                <line x1="3" x2="3.01" y1="12" y2="12" />
+                <line x1="3" x2="3.01" y1="18" y2="18" />
+              </svg>
+              <span>Stage {{ currentActiveChapter?.stage || '1' }}</span>
+              <span class="dock-ch-arrow">{{ dockChaptersOpen ? '▲' : '▾' }}</span>
             </button>
           </div>
         </div>
@@ -542,6 +583,68 @@
         </div>
       </div>
     </div>
+    <!-- Option 1: Dock Chapters Popover (Desktop) / Bottom Sheet (Mobile) -->
+    <Teleport to="body">
+      <div
+        v-if="dockChaptersOpen"
+        class="chapters-popover-backdrop"
+        @click="dockChaptersOpen = false"
+      ></div>
+
+      <Transition name="dock-sheet-anim">
+        <div
+          v-if="dockChaptersOpen && chapters.length > 0"
+          class="chapters-dock-sheet"
+          role="dialog"
+          aria-label="All Lecture Chapters"
+        >
+          <div class="dock-sheet-header">
+            <div class="dock-sheet-heading">
+              <span class="dock-sheet-title">Lecture Chapters</span>
+              <span class="dock-sheet-count">{{ chapters.length }} Stages</span>
+            </div>
+            <button
+              class="dock-sheet-close"
+              @click="dockChaptersOpen = false"
+              aria-label="Close chapters menu"
+            >
+              ✕
+            </button>
+          </div>
+
+          <div class="dock-sheet-list" ref="dockSheetListRef">
+            <div
+              v-for="ch in chapters"
+              :key="`dock-${ch.stage}-${ch.startSeconds}`"
+              class="dock-sheet-row"
+              :class="{ 'is-active': currentActiveChapter && currentActiveChapter.stage === ch.stage && currentActiveChapter.startSeconds === ch.startSeconds }"
+              @click="selectChapterFromDock(ch)"
+            >
+              <div class="dock-row-left">
+                <span class="dock-row-stage">Stage {{ ch.stage }}</span>
+                <span class="dock-row-time">{{ getStartTimestamp(ch) }}</span>
+              </div>
+
+              <div class="dock-row-body">
+                <div class="dock-row-title">{{ ch.title }}</div>
+                <div v-if="ch.tags && ch.tags.length" class="dock-row-tags">
+                  <span v-for="t in ch.tags" :key="t" class="dock-row-tag">{{ t }}</span>
+                </div>
+              </div>
+
+              <a
+                :href="ch.reportAnchor"
+                @click.stop="dockChaptersOpen = false"
+                class="dock-row-notes"
+                title="Open Stage Notes in D1 Report"
+              >
+                Notes →
+              </a>
+            </div>
+          </div>
+        </div>
+      </Transition>
+    </Teleport>
   </div>
 </template>
 
@@ -589,8 +692,12 @@ const searchInputRef = ref(null)
 const timeJumpInput = ref('')
 
 // Chapters & Resume states
+const topStripOpen = ref(true)
 const showChapters = ref(false)
+const dockChaptersOpen = ref(false)
 const chaptersStripRef = ref(null)
+const topStripTrackRef = ref(null)
+const dockSheetListRef = ref(null)
 const savedResume = ref(null)
 const resumeDismissed = ref(false)
 
@@ -763,19 +870,61 @@ const activeStageReportUrl = computed(() =>
   currentActiveChapter.value?.reportAnchor || backToReportUrl.value
 )
 
+const activeCueSeconds = computed(() => cues.value[activeCueIndex.value]?.seconds ?? 0)
+
 const totalLectureSeconds = computed(() => {
   if (cues.value.length === 0) return 1
   return Math.max(1, cues.value[cues.value.length - 1].seconds || 1)
 })
 
-const chapterTicks = computed(() => {
-  if (!chapters.value.length || cues.value.length === 0) return []
-  return chapters.value
-    .slice(1)
-    .map(ch => ({
+const scrubSegments = computed(() => {
+  const total = totalLectureSeconds.value
+  if (cues.value.length === 0) return []
+
+  if (!chapters.value.length) {
+    const fill = Math.min(100, Math.max(0, (activeCueSeconds.value / total) * 100))
+    return [
+      {
+        key: 'all',
+        stage: '1',
+        title: cleanDisplayTitle.value,
+        start: 0,
+        end: total,
+        duration: total,
+        fillPercent: fill,
+        isCurrent: true
+      }
+    ]
+  }
+
+  return chapters.value.map((ch, idx) => {
+    const start = idx === 0 ? 0 : ch.startSeconds
+    const nextStart = chapters.value[idx + 1]?.startSeconds
+    const end = nextStart !== undefined ? Math.max(start + 1, nextStart) : Math.max(start + 1, total)
+    const duration = Math.max(1, end - start)
+
+    let fillPercent = 0
+    if (activeCueIndex.value === cues.value.length - 1 || activeCueSeconds.value >= end) {
+      fillPercent = 100
+    } else if (activeCueSeconds.value > start) {
+      fillPercent = Math.min(100, Math.max(0, ((activeCueSeconds.value - start) / duration) * 100))
+    }
+
+    const isCurrent = currentActiveChapter.value
+      ? currentActiveChapter.value.stage === ch.stage && currentActiveChapter.value.startSeconds === ch.startSeconds
+      : false
+
+    return {
+      key: `${ch.stage}-${ch.startSeconds}`,
       stage: ch.stage,
-      percent: Math.min(99, Math.max(1, (ch.startSeconds / totalLectureSeconds.value) * 100))
-    }))
+      title: ch.title,
+      start,
+      end,
+      duration,
+      fillPercent,
+      isCurrent
+    }
+  })
 })
 
 const matchingCueIds = computed(() => {
@@ -955,6 +1104,11 @@ function applySavedResume(startPlaying) {
   }
 }
 
+function getStartTimestamp(ch) {
+  if (!ch || !ch.timestampRange) return '0:00'
+  return String(ch.timestampRange).split(/[–-]/)[0].trim()
+}
+
 function jumpToChapter(ch) {
   jumpToSeconds(ch.startSeconds)
   if (isPlaying.value) {
@@ -962,12 +1116,35 @@ function jumpToChapter(ch) {
   }
 }
 
-function focusChaptersStrip() {
-  showChapters.value = true
-  nextTick(() => {
-    chaptersStripRef.value?.scrollIntoView({ behavior: 'smooth', block: 'center' })
-  })
+function selectChapterFromDock(ch) {
+  dockChaptersOpen.value = false
+  jumpToChapter(ch)
 }
+
+function toggleDockChapters() {
+  dockChaptersOpen.value = !dockChaptersOpen.value
+  if (dockChaptersOpen.value) {
+    nextTick(() => {
+      const activeRow = dockSheetListRef.value?.querySelector('.dock-sheet-row.is-active')
+      activeRow?.scrollIntoView({ block: 'nearest' })
+    })
+  }
+}
+
+// Keep horizontal top chapter strip scrolled cleanly to the active card WITHOUT scrolling the page vertically
+watch(
+  () => currentActiveChapter.value?.stage,
+  () => {
+    if (!inBrowser || !topStripTrackRef.value) return
+    nextTick(() => {
+      const container = topStripTrackRef.value
+      const activeCard = container?.querySelector('.top-chapter-card.is-active')
+      if (!container || !activeCard) return
+      const targetLeft = activeCard.offsetLeft - container.clientWidth / 2 + activeCard.clientWidth / 2
+      container.scrollTo({ left: Math.max(0, targetLeft), behavior: 'smooth' })
+    })
+  }
+)
 
 // ==========================================
 // Deep-Link & Timestamp Jumping
@@ -1315,12 +1492,25 @@ function resumeAutoScroll() {
   scrollToActiveCue()
 }
 
-// Scrubber bar interactions
-function getScrubCueIndex(e) {
-  if (!scrubTrackRef.value || cues.value.length === 0) return 0
+// Scrubber bar interactions (synchronized with seconds-based segment widths)
+function getScrubPosition(e) {
+  if (!scrubTrackRef.value || cues.value.length === 0) {
+    return { percent: 0, seconds: 0, cueIdx: 0 }
+  }
   const rect = scrubTrackRef.value.getBoundingClientRect()
   const ratio = Math.min(1, Math.max(0, (e.clientX - rect.left) / rect.width))
-  return Math.round(ratio * (cues.value.length - 1))
+  const seconds = Math.round(ratio * totalLectureSeconds.value)
+
+  let closestIdx = 0
+  let minDiff = Infinity
+  for (let i = 0; i < cues.value.length; i++) {
+    const diff = Math.abs(cues.value[i].seconds - seconds)
+    if (cues.value[i].seconds <= seconds && diff < minDiff) {
+      minDiff = diff
+      closestIdx = i
+    }
+  }
+  return { percent: ratio * 100, seconds, cueIdx: closestIdx }
 }
 
 function findChapterAtSeconds(sec) {
@@ -1335,27 +1525,26 @@ function findChapterAtSeconds(sec) {
 
 function handleScrubHover(e) {
   if (cues.value.length === 0) return
-  const rect = scrubTrackRef.value.getBoundingClientRect()
-  const percent = Math.min(100, Math.max(0, ((e.clientX - rect.left) / rect.width) * 100))
-  const idx = getScrubCueIndex(e)
-  const cue = cues.value[idx]
-  const ch = cue ? findChapterAtSeconds(cue.seconds) : null
+  const { percent, seconds, cueIdx } = getScrubPosition(e)
+  const cue = cues.value[cueIdx]
+  const ch = findChapterAtSeconds(seconds)
   scrubPreview.value = {
     percent,
     timestamp: cue?.timestamp || '0:00',
-    stageTitle: ch ? `S${ch.stage}: ${ch.title}` : ''
+    stageKey: ch ? `${ch.stage}-${ch.startSeconds}` : 'all',
+    stageTitle: ch ? `Stage ${ch.stage}: ${ch.title}` : ''
   }
 }
 
 function handleScrubClick(e) {
-  const idx = getScrubCueIndex(e)
+  const { cueIdx } = getScrubPosition(e)
   resumeDismissed.value = true
-  activeCueIndex.value = idx
+  activeCueIndex.value = cueIdx
   activeChunkIndex.value = 0
   userScrolledAway.value = false
-  saveListeningProgress(idx)
+  saveListeningProgress(cueIdx)
   if (isPlaying.value) {
-    speakCue(idx, 0)
+    speakCue(cueIdx, 0)
   } else {
     scrollToActiveCue()
   }
@@ -1399,6 +1588,11 @@ function copyShareUrl(cue) {
 
 // Keyboard shortcuts
 function handleKeydown(e) {
+  if (e.key === 'Escape' && dockChaptersOpen.value) {
+    dockChaptersOpen.value = false
+    return
+  }
+
   const tag = e.target?.tagName
   if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return
 
@@ -1427,6 +1621,7 @@ async function loadTranscriptData() {
   activeCueIndex.value = 0
   activeChunkIndex.value = 0
   showChapters.value = false
+  dockChaptersOpen.value = false
   loadSavedResume()
 
   try {
@@ -1886,7 +2081,16 @@ onUnmounted(() => {
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  padding: 8px 14px;
+  padding: 9px 14px;
+  flex-wrap: wrap;
+}
+
+.chapters-bar-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
   flex-wrap: wrap;
 }
 
@@ -1902,7 +2106,7 @@ onUnmounted(() => {
   font-weight: 700;
   color: var(--vp-c-text-1);
   cursor: pointer;
-  transition: border-color 0.15s;
+  transition: border-color 0.15s, background-color 0.15s;
 }
 
 .chapters-toggle-btn:hover {
@@ -1913,11 +2117,44 @@ onUnmounted(() => {
   width: 14px;
   height: 14px;
   color: var(--vp-c-brand-1);
+  flex-shrink: 0;
 }
 
 .ch-chevron {
   font-size: 0.65rem;
   color: var(--vp-c-text-3);
+}
+
+.chapters-expand-grid-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: var(--vp-c-bg);
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--vp-c-text-2);
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: border-color 0.15s, color 0.15s, background-color 0.15s;
+}
+
+.chapters-expand-grid-btn:hover {
+  border-color: var(--vp-c-brand-1);
+  color: var(--vp-c-text-1);
+}
+
+.chapters-expand-grid-btn.is-active {
+  border-color: #10b981;
+  background: rgba(16, 185, 129, 0.12);
+  color: #059669;
+}
+
+.dark .chapters-expand-grid-btn.is-active {
+  color: #34d399;
 }
 
 .chapters-current-label {
@@ -1926,7 +2163,6 @@ onUnmounted(() => {
   gap: 8px;
   flex: 1;
   min-width: 180px;
-  overflow: hidden;
 }
 
 .stage-num-badge {
@@ -1948,9 +2184,135 @@ onUnmounted(() => {
   font-size: 0.82rem;
   font-weight: 600;
   color: var(--vp-c-text-2);
+  white-space: normal;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  line-height: 1.35;
+}
+
+/* Always-visible Horizontal Chapter Strip (full wrapped multi-line titles) */
+.top-chapters-strip {
+  display: flex;
+  align-items: stretch;
+  gap: 10px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 2px 14px 12px 14px;
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.35) transparent;
+}
+
+.top-chapters-strip::-webkit-scrollbar {
+  height: 6px;
+}
+
+.top-chapters-strip::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.top-chapters-strip::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.32);
+  border-radius: 9999px;
+}
+
+.top-chapters-strip::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.52);
+}
+
+.top-chapter-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 6px;
+  min-width: 245px;
+  max-width: 300px;
+  flex-shrink: 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.16s ease, background-color 0.16s ease, box-shadow 0.16s ease, transform 0.12s ease;
+}
+
+.top-chapter-card:hover {
+  border-color: rgba(16, 185, 129, 0.55);
+  background: var(--vp-c-bg-soft);
+  transform: translateY(-1px);
+}
+
+.top-chapter-card.is-active {
+  border-color: #10b981;
+  background: rgba(16, 185, 129, 0.1);
+  box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.25), 0 4px 12px rgba(16, 185, 129, 0.12);
+}
+
+.dark .top-chapter-card.is-active {
+  background: rgba(16, 185, 129, 0.14);
+}
+
+.top-ch-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+}
+
+.top-ch-stage {
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  padding: 2px 7px;
+  border-radius: 5px;
+  background: rgba(6, 182, 212, 0.12);
+  color: #0891b2;
   white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+}
+
+.dark .top-ch-stage {
+  background: rgba(6, 182, 212, 0.16);
+  color: #22d3ee;
+}
+
+.top-chapter-card.is-active .top-ch-stage {
+  background: rgba(16, 185, 129, 0.18);
+  color: #047857;
+}
+
+.dark .top-chapter-card.is-active .top-ch-stage {
+  background: rgba(16, 185, 129, 0.22);
+  color: #34d399;
+}
+
+.top-ch-num {
+  font-size: 0.72rem;
+  font-weight: 700;
+  font-family: var(--vp-font-family-mono);
+  color: var(--vp-c-text-3);
+  white-space: nowrap;
+}
+
+.top-chapter-card.is-active .top-ch-num {
+  color: #059669;
+}
+
+.dark .top-chapter-card.is-active .top-ch-num {
+  color: #34d399;
+}
+
+.top-ch-title {
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--vp-c-text-1);
+  white-space: normal;
+  word-break: break-word;
+  overflow-wrap: anywhere;
 }
 
 .stage-report-quick {
@@ -2601,9 +2963,51 @@ onUnmounted(() => {
   }
 }
 
-/* Inset Scrubber Shell (Fixes corner notch!) */
+/* Inset YouTube-Style Segmented Scrubber Shell */
 .scrub-shell {
-  padding: 8px 14px 0 14px;
+  padding: 6px 14px 0 14px;
+}
+
+.scrub-segments-track {
+  position: relative;
+  width: 100%;
+  height: 14px;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+}
+
+.scrub-seg {
+  position: relative;
+  height: 5px;
+  min-width: 4px;
+  background: rgba(148, 163, 184, 0.24);
+  border-radius: 9999px;
+  transition: height 0.14s ease, background-color 0.14s ease;
+}
+
+.scrub-segments-track:hover .scrub-seg {
+  height: 7px;
+}
+
+.scrub-seg.is-hovered {
+  height: 9px;
+  background: rgba(34, 211, 238, 0.34);
+}
+
+.scrub-seg.is-current {
+  background: rgba(16, 185, 129, 0.26);
+}
+
+.scrub-seg-fill {
+  position: relative;
+  height: 100%;
+  background: linear-gradient(90deg, #10b981, #22d3ee);
+  border-radius: 9999px;
+  transition: width 0.12s linear;
 }
 
 .scrub-track {
@@ -2647,10 +3051,14 @@ onUnmounted(() => {
   height: 11px;
   border-radius: 50%;
   background: #ffffff;
-  box-shadow: 0 0 6px rgba(16, 185, 129, 0.8);
+  border: 2px solid #10b981;
+  box-shadow: 0 0 8px rgba(16, 185, 129, 0.85);
+  pointer-events: none;
+  z-index: 3;
   transition: transform 0.12s ease;
 }
 
+.scrub-segments-track:hover .scrub-thumb,
 .scrub-track:hover .scrub-thumb {
   transform: translateY(-50%) scale(1);
 }
@@ -2784,6 +3192,45 @@ onUnmounted(() => {
   font-size: 0.76rem;
   color: #cbd5e1;
   white-space: nowrap;
+}
+
+.dock-chapters-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 4px 9px;
+  border-radius: 7px;
+  background: rgba(6, 182, 212, 0.14);
+  color: #22d3ee;
+  border: 1px solid rgba(6, 182, 212, 0.34);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.dock-chapters-btn:hover,
+.dock-chapters-btn.is-open {
+  background: rgba(6, 182, 212, 0.26);
+  border-color: rgba(34, 211, 238, 0.65);
+  color: #67e8f9;
+}
+
+.dock-ch-svg {
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+}
+
+.dock-ch-arrow {
+  font-size: 0.68rem;
+  opacity: 0.85;
+  transition: transform 0.18s ease;
+}
+
+.dock-chapters-btn.is-open .dock-ch-arrow {
+  transform: rotate(180deg);
 }
 
 .dock-stage-chip {
@@ -3001,6 +3448,358 @@ onUnmounted(() => {
 
   .resume-scroll-pill {
     bottom: 7.5rem;
+  }
+
+  .top-chapter-card {
+    min-width: 215px;
+    max-width: 265px;
+    padding: 8px 10px;
+  }
+
+  .scrub-thumb {
+    transform: translateY(-50%) scale(0.95);
+  }
+}
+
+/* Teleported Dock Chapters Popover (Laptop) & Slide-Up Bottom Sheet (Mobile) */
+.chapters-popover-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 95;
+  background: rgba(2, 6, 23, 0.48);
+  backdrop-filter: blur(2px);
+}
+
+.chapters-dock-sheet {
+  position: fixed;
+  z-index: 96;
+  bottom: calc(88px + env(safe-area-inset-bottom, 0px));
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(560px, calc(100vw - 28px));
+  max-height: min(64vh, 520px);
+  display: flex;
+  flex-direction: column;
+  border-radius: 16px;
+  border: 1px solid rgba(51, 65, 85, 0.85);
+  background: rgba(15, 23, 42, 0.96);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  color: #f8fafc;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(16, 185, 129, 0.14);
+  overflow: hidden;
+  transition: opacity 0.18s ease, transform 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (min-width: 960px) {
+  .chapters-dock-sheet {
+    left: calc(var(--vp-sidebar-width, 330px) + (100vw - var(--vp-sidebar-width, 330px)) / 2);
+  }
+}
+
+:root:not(.dark) .chapters-dock-sheet {
+  background: rgba(255, 255, 255, 0.97);
+  color: #0f172a;
+  border-color: rgba(203, 213, 225, 0.95);
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.18), 0 0 0 1px rgba(16, 185, 129, 0.12);
+}
+
+.dock-sheet-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 16px;
+  border-bottom: 1px solid rgba(51, 65, 85, 0.6);
+  flex-shrink: 0;
+}
+
+:root:not(.dark) .dock-sheet-header {
+  border-bottom-color: rgba(226, 232, 240, 0.95);
+}
+
+.dock-sheet-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.dock-sheet-title {
+  font-size: 0.92rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.dock-sheet-count {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  background: rgba(16, 185, 129, 0.16);
+  color: #34d399;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  white-space: nowrap;
+}
+
+:root:not(.dark) .dock-sheet-count {
+  color: #047857;
+  background: rgba(16, 185, 129, 0.12);
+}
+
+.dock-sheet-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  background: transparent;
+  color: #94a3b8;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.dock-sheet-close:hover {
+  background: rgba(148, 163, 184, 0.16);
+  color: #f8fafc;
+  border-color: rgba(148, 163, 184, 0.45);
+}
+
+:root:not(.dark) .dock-sheet-close {
+  color: #64748b;
+}
+
+:root:not(.dark) .dock-sheet-close:hover {
+  color: #0f172a;
+  background: rgba(148, 163, 184, 0.15);
+}
+
+.dock-sheet-list {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.dock-sheet-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(51, 65, 85, 0.55);
+  background: rgba(30, 41, 59, 0.45);
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.dock-sheet-row:hover {
+  border-color: rgba(34, 211, 238, 0.45);
+  background: rgba(30, 41, 59, 0.85);
+}
+
+.dock-sheet-row.is-active {
+  border-color: #10b981;
+  background: rgba(16, 185, 129, 0.16);
+  box-shadow: inset 3px 0 0 #10b981;
+}
+
+:root:not(.dark) .dock-sheet-row {
+  border-color: rgba(226, 232, 240, 0.95);
+  background: #f8fafc;
+}
+
+:root:not(.dark) .dock-sheet-row:hover {
+  border-color: rgba(6, 182, 212, 0.5);
+  background: #f1f5f9;
+}
+
+:root:not(.dark) .dock-sheet-row.is-active {
+  border-color: #10b981;
+  background: rgba(16, 185, 129, 0.1);
+  box-shadow: inset 3px 0 0 #10b981;
+}
+
+.dock-row-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  flex-shrink: 0;
+  min-width: 68px;
+  padding-top: 1px;
+}
+
+.dock-row-stage {
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  padding: 2px 6px;
+  border-radius: 5px;
+  background: rgba(6, 182, 212, 0.16);
+  color: #22d3ee;
+  white-space: nowrap;
+}
+
+.dock-sheet-row.is-active .dock-row-stage {
+  background: rgba(16, 185, 129, 0.22);
+  color: #34d399;
+}
+
+:root:not(.dark) .dock-row-stage {
+  background: rgba(6, 182, 212, 0.12);
+  color: #0891b2;
+}
+
+:root:not(.dark) .dock-sheet-row.is-active .dock-row-stage {
+  background: rgba(16, 185, 129, 0.16);
+  color: #047857;
+}
+
+.dock-row-time {
+  font-size: 0.72rem;
+  font-weight: 600;
+  font-family: var(--vp-font-family-mono);
+  color: #94a3b8;
+  white-space: nowrap;
+}
+
+:root:not(.dark) .dock-row-time {
+  color: #64748b;
+}
+
+.dock-row-body {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1;
+  min-width: 0;
+}
+
+.dock-row-title {
+  font-size: 0.86rem;
+  font-weight: 600;
+  line-height: 1.42;
+  color: inherit;
+  white-space: normal;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+.dock-row-tags {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.dock-row-tag {
+  font-size: 0.68rem;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 5px;
+  background: rgba(148, 163, 184, 0.14);
+  color: #cbd5e1;
+}
+
+:root:not(.dark) .dock-row-tag {
+  background: rgba(148, 163, 184, 0.16);
+  color: #475569;
+}
+
+.dock-row-notes {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  flex-shrink: 0;
+  align-self: center;
+  padding: 4px 8px;
+  border-radius: 7px;
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  background: rgba(16, 185, 129, 0.12);
+  color: #34d399;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.dock-row-notes:hover {
+  background: rgba(16, 185, 129, 0.24);
+  border-color: #10b981;
+  color: #6ee7b7;
+}
+
+:root:not(.dark) .dock-row-notes {
+  color: #047857;
+  background: rgba(16, 185, 129, 0.1);
+}
+
+:root:not(.dark) .dock-row-notes:hover {
+  color: #065f46;
+  background: rgba(16, 185, 129, 0.2);
+}
+
+.dock-sheet-anim-enter-active,
+.dock-sheet-anim-leave-active {
+  transition: opacity 0.18s ease, transform 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.dock-sheet-anim-enter-from,
+.dock-sheet-anim-leave-to {
+  opacity: 0;
+}
+
+.chapters-dock-sheet.dock-sheet-anim-enter-from,
+.chapters-dock-sheet.dock-sheet-anim-leave-to,
+.dock-sheet-anim-enter-from .chapters-dock-sheet,
+.dock-sheet-anim-leave-to .chapters-dock-sheet {
+  opacity: 0;
+  transform: translate(-50%, 14px) scale(0.98);
+}
+
+@media (max-width: 640px) {
+  .chapters-dock-sheet {
+    left: 0;
+    right: 0;
+    bottom: 0;
+    transform: none;
+    width: 100%;
+    max-height: 74vh;
+    border-radius: 18px 18px 0 0;
+    border-left: none;
+    border-right: none;
+    border-bottom: none;
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  .dock-sheet-row {
+    padding: 11px 10px;
+    gap: 10px;
+  }
+
+  .dock-row-left {
+    min-width: 58px;
+  }
+
+  .chapters-dock-sheet.dock-sheet-anim-enter-from,
+  .chapters-dock-sheet.dock-sheet-anim-leave-to,
+  .dock-sheet-anim-enter-from .chapters-dock-sheet,
+  .dock-sheet-anim-leave-to .chapters-dock-sheet {
+    transform: translateY(100%);
   }
 }
 </style>
