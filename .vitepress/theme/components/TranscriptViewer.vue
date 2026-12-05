@@ -1,5 +1,5 @@
 <template>
-  <div class="transcript-container">
+  <div class="transcript-container" :class="{ 'is-relaxed-font': relaxedFont, 'is-focus-mode': focusMode && (isPlaying || activeCueIndex > 0) }">
     <!-- Top Context Breadcrumb & Actions -->
     <nav class="tv-topbar" aria-label="Transcript breadcrumb">
       <div class="tv-breadcrumb">
@@ -37,7 +37,7 @@
           </a>
         </div>
 
-        <a :href="backToReportUrl" class="tv-report-btn">
+        <a :href="activeStageReportUrl" class="tv-report-btn">
           <svg class="btn-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
             <path d="M14 2v4a2 2 0 0 0 2 2h4" />
@@ -63,13 +63,14 @@
             {{ displayDuration }}
           </span>
           <span class="badge cues-badge">{{ displayTotalCues }} Paragraphs</span>
+          <span v-if="chapters.length" class="badge stages-badge">{{ chapters.length }} Stages</span>
           <span v-if="sessionDate" class="badge date-badge">{{ sessionDate }}</span>
         </div>
 
         <h1 class="transcript-title">{{ cleanDisplayTitle }}</h1>
       </div>
 
-      <!-- Command Controls Row: Search + Match Stepper + Filter Toggle + Time Jump -->
+      <!-- Command Controls Row: Search + Match Stepper + Typography + Time Jump -->
       <div class="controls-bar">
         <div class="search-cluster">
           <div class="search-box">
@@ -120,19 +121,120 @@
           </div>
         </div>
 
-        <!-- Jump to Timestamp -->
-        <form class="time-jump-form" @submit.prevent="jumpToEnteredTime">
-          <input
-            v-model="timeJumpInput"
-            type="text"
-            class="time-jump-input"
-            placeholder="Jump e.g. 1:18:30"
-            aria-label="Jump to timestamp"
-          />
-          <button type="submit" class="time-jump-btn" title="Jump to timestamp">Go</button>
-        </form>
+        <div class="right-utility-controls">
+          <button
+            class="comfort-btn"
+            :class="{ 'is-active': relaxedFont }"
+            @click="toggleRelaxedFont"
+            title="Toggle relaxed reading font size & line spacing"
+            aria-label="Toggle reading font size"
+          >
+            Aa
+          </button>
+
+          <form class="time-jump-form" @submit.prevent="jumpToEnteredTime">
+            <input
+              v-model="timeJumpInput"
+              type="text"
+              class="time-jump-input"
+              placeholder="Jump e.g. 1:18:30"
+              aria-label="Jump to timestamp"
+            />
+            <button type="submit" class="time-jump-btn" title="Jump to timestamp">Go</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Chapters Strip & Active Stage Jump Bar (Powered by D1 LECTURE MAP) -->
+      <div v-if="chapters.length > 0" class="chapters-strip-wrap" ref="chaptersStripRef">
+        <div class="chapters-strip-bar">
+          <button class="chapters-toggle-btn" @click="showChapters = !showChapters" :aria-expanded="showChapters">
+            <svg class="ch-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="8" x2="21" y1="6" y2="6" />
+              <line x1="8" x2="21" y1="12" y2="12" />
+              <line x1="8" x2="21" y1="18" y2="18" />
+              <line x1="3" x2="3.01" y1="6" y2="6" />
+              <line x1="3" x2="3.01" y1="12" y2="12" />
+              <line x1="3" x2="3.01" y1="18" y2="18" />
+            </svg>
+            <span>Chapters ({{ chapters.length }})</span>
+            <span class="ch-chevron">{{ showChapters ? '▲' : '▼' }}</span>
+          </button>
+
+          <div v-if="currentActiveChapter" class="chapters-current-label">
+            <span class="stage-num-badge">Stage {{ currentActiveChapter.stage }}</span>
+            <span class="stage-current-title">{{ currentActiveChapter.title }}</span>
+          </div>
+
+          <a
+            v-if="currentActiveChapter"
+            :href="currentActiveChapter.reportAnchor"
+            class="stage-report-quick"
+            title="Open matching Stage section in Detailed Lecture Report (D1)"
+          >
+            Stage Notes →
+          </a>
+        </div>
+
+        <!-- Expanded Chapters Picker Grid -->
+        <div v-if="showChapters" class="chapters-grid">
+          <div
+            v-for="ch in chapters"
+            :key="`${ch.stage}-${ch.startSeconds}`"
+            class="chapter-card"
+            :class="{ 'is-active': currentActiveChapter && currentActiveChapter.stage === ch.stage && currentActiveChapter.startSeconds === ch.startSeconds }"
+            @click="jumpToChapter(ch)"
+          >
+            <div class="ch-card-top">
+              <span class="ch-stage-pill">Stage {{ ch.stage }}</span>
+              <span class="ch-time">{{ ch.timestampRange }}</span>
+            </div>
+            <div class="ch-card-title">{{ ch.title }}</div>
+            <div class="ch-card-bottom">
+              <div class="ch-tags">
+                <span v-for="tag in ch.tags" :key="tag" class="ch-tag">{{ tag }}</span>
+              </div>
+              <a
+                :href="ch.reportAnchor"
+                @click.stop
+                class="ch-notes-link"
+                title="Jump to Stage in D1 Report"
+              >
+                📖 Notes
+              </a>
+            </div>
+          </div>
+        </div>
       </div>
     </header>
+
+    <!-- Resume Listening Bookmark Banner -->
+    <div v-if="savedResume && !resumeDismissed && !loading" class="resume-bookmark-banner">
+      <div class="resume-left">
+        <span class="resume-badge">Resume Bookmark</span>
+        <span class="resume-detail">
+          Saved at <strong>{{ savedResume.timestamp }}</strong>
+          <template v-if="savedResume.stageTitle"> · {{ savedResume.stageTitle }}</template>
+          ({{ savedResume.percent }}%)
+        </span>
+      </div>
+      <div class="resume-actions">
+        <button class="resume-action-btn primary" @click="applySavedResume(true)">
+          <svg class="mini-play-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <polygon points="6 4 20 12 6 20 6 4" />
+          </svg>
+          Resume Listening
+        </button>
+        <button class="resume-action-btn" @click="applySavedResume(false)">Scroll There</button>
+        <button class="resume-close-btn" @click="resumeDismissed = true" aria-label="Dismiss bookmark">✕</button>
+      </div>
+    </div>
+
+    <!-- Unsupported Browser Notice (e.g. restricted in-app WebViews) -->
+    <div v-if="!speechSupported && !speechNoticeDismissed && !loading" class="speech-unsupported-banner">
+      <span>Audio Read-Aloud isn't supported in this embedded browser. Open this link in Chrome or Safari to listen.</span>
+      <button class="resume-close-btn" @click="speechNoticeDismissed = true" aria-label="Dismiss notice">✕</button>
+    </div>
 
     <!-- Loading State -->
     <div v-if="loading" class="loading-state">
@@ -152,72 +254,117 @@
         <button class="empty-reset-btn" @click="clearSearch">Reset Search</button>
       </div>
 
-      <article
-        v-for="cue in displayedCues"
-        :key="cue.id"
-        :id="cue.id"
-        class="cue-card"
-        :class="{
-          'cue-active': activeCueIndex === cue.originalIndex,
-          'cue-target': targetCueId === cue.id,
-          'cue-match-focus': isMatchFocused(cue.id)
-        }"
-        @click="handleCueClick(cue)"
-      >
-        <!-- Left Rail: Play Trigger + Timestamp -->
-        <div class="cue-left">
-          <button
-            class="play-cue-btn"
-            :class="{ 'is-speaking': activeCueIndex === cue.originalIndex && isPlaying }"
-            :title="activeCueIndex === cue.originalIndex && isPlaying ? 'Pause' : 'Read aloud from here'"
-            :aria-label="activeCueIndex === cue.originalIndex && isPlaying ? 'Pause speech' : 'Play from paragraph'"
-          >
-            <span v-if="activeCueIndex === cue.originalIndex && isPlaying" class="eq-bars" aria-hidden="true">
-              <i></i><i></i><i></i>
-            </span>
-            <svg v-else class="play-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <polygon points="7 4 20 12 7 20 7 4" />
-            </svg>
-          </button>
-          <span class="cue-timestamp">{{ cue.timestamp }}</span>
+      <template v-for="cue in displayedCues" :key="cue.id">
+        <!-- Inline Stage Chapter Divider (Shown in full-context reading mode) -->
+        <div
+          v-if="!filterMatchesOnly && cueChapterBannerMap.has(cue.originalIndex)"
+          class="inline-chapter-divider"
+        >
+          <div class="divider-badge-group">
+            <span class="divider-stage-tag">STAGE {{ cueChapterBannerMap.get(cue.originalIndex).stage }}</span>
+            <span class="divider-title">{{ cueChapterBannerMap.get(cue.originalIndex).title }}</span>
+          </div>
+          <div class="divider-meta-group">
+            <span class="divider-range">{{ cueChapterBannerMap.get(cue.originalIndex).timestampRange }}</span>
+            <a
+              :href="cueChapterBannerMap.get(cue.originalIndex).reportAnchor"
+              class="divider-notes-link"
+              title="Open this stage in the Detailed Report (D1)"
+            >
+              📖 Notes →
+            </a>
+          </div>
         </div>
 
-        <!-- Center Content -->
-        <div class="cue-body">
-          <div class="cue-top-meta">
-            <span class="cue-index">#{{ String(cue.originalIndex + 1).padStart(2, '0') }}</span>
-            <div class="cue-actions" @click.stop>
-              <button
-                @click="copyCitation(cue)"
-                class="action-btn"
-                :class="{ 'copied': copiedState === `cite-${cue.id}` }"
-                title="Copy quote with SOIC timestamp citation"
-              >
-                {{ copiedState === `cite-${cue.id}` ? '✓ Cited' : 'Cite' }}
-              </button>
-              <button
-                @click="copyMarkdownLink(cue)"
-                class="action-btn"
-                :class="{ 'copied': copiedState === `md-${cue.id}` }"
-                title="Copy Markdown timestamp link for notes"
-              >
-                {{ copiedState === `md-${cue.id}` ? '✓ MD' : 'MD Link' }}
-              </button>
-              <a
-                :href="getCueSharePath(cue)"
-                @click.prevent="copyShareUrl(cue)"
-                class="action-btn"
-                :class="{ 'copied': copiedState === `url-${cue.id}` }"
-                title="Jump and copy direct link to this timestamp"
-              >
-                {{ copiedState === `url-${cue.id}` ? '✓ URL' : 'Link' }}
-              </a>
-            </div>
+        <article
+          :id="cue.id"
+          class="cue-card"
+          :class="{
+            'cue-active': activeCueIndex === cue.originalIndex,
+            'cue-target': targetCueId === cue.id,
+            'cue-match-focus': isMatchFocused(cue.id)
+          }"
+          @click="handleCueClick(cue)"
+        >
+          <!-- Left Rail: Play Trigger + Timestamp -->
+          <div class="cue-left">
+            <button
+              class="play-cue-btn"
+              :class="{ 'is-speaking': activeCueIndex === cue.originalIndex && isPlaying }"
+              :title="activeCueIndex === cue.originalIndex && isPlaying ? 'Pause' : 'Read aloud from here'"
+              :aria-label="activeCueIndex === cue.originalIndex && isPlaying ? 'Pause speech' : 'Play from paragraph'"
+            >
+              <span v-if="activeCueIndex === cue.originalIndex && isPlaying" class="eq-bars" aria-hidden="true">
+                <i></i><i></i><i></i>
+              </span>
+              <svg v-else class="play-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <polygon points="7 4 20 12 7 20 7 4" />
+              </svg>
+            </button>
+            <span class="cue-timestamp">{{ cue.timestamp }}</span>
           </div>
 
-          <p class="cue-text" v-html="highlightSearchMatch(cue)"></p>
-        </div>
-      </article>
+          <!-- Center Content with Sentence-Level Click & Highlight -->
+          <div class="cue-body">
+            <div class="cue-top-meta">
+              <div class="cue-left-badges">
+                <span class="cue-index">#{{ String(cue.originalIndex + 1).padStart(2, '0') }}</span>
+                <a
+                  v-if="cueVerifyMap.has(cue.originalIndex)"
+                  :href="cueVerifyMap.get(cue.originalIndex)[0].anchor"
+                  @click.stop
+                  class="verify-cue-badge"
+                  :title="cueVerifyMap.get(cue.originalIndex).map(m => m.note).join(' | ') + ' — Click to open section in Report'"
+                >
+                  ? Verify{{ cueVerifyMap.get(cue.originalIndex).length > 1 ? ` (${cueVerifyMap.get(cue.originalIndex).length})` : '' }}
+                </a>
+              </div>
+
+              <div class="cue-actions" @click.stop>
+                <button
+                  @click="copyCitation(cue)"
+                  class="action-btn"
+                  :class="{ 'copied': copiedState === `cite-${cue.id}` }"
+                  title="Copy quote with SOIC timestamp citation"
+                >
+                  {{ copiedState === `cite-${cue.id}` ? '✓ Cited' : 'Cite' }}
+                </button>
+                <button
+                  @click="copyMarkdownLink(cue)"
+                  class="action-btn"
+                  :class="{ 'copied': copiedState === `md-${cue.id}` }"
+                  title="Copy Markdown timestamp link for notes"
+                >
+                  {{ copiedState === `md-${cue.id}` ? '✓ MD' : 'MD Link' }}
+                </button>
+                <a
+                  :href="getCueSharePath(cue)"
+                  @click.prevent="copyShareUrl(cue)"
+                  class="action-btn"
+                  :class="{ 'copied': copiedState === `url-${cue.id}` }"
+                  title="Jump and copy direct link to this timestamp"
+                >
+                  {{ copiedState === `url-${cue.id}` ? '✓ URL' : 'Link' }}
+                </a>
+              </div>
+            </div>
+
+            <p class="cue-text">
+              <template v-for="(chunk, cIdx) in cue.chunks" :key="cIdx">
+                <span
+                  class="cue-sentence"
+                  :class="{
+                    'is-active-sentence': activeCueIndex === cue.originalIndex && activeChunkIndex === cIdx && (isPlaying || activeChunkIndex > 0)
+                  }"
+                  @click.stop="handleChunkClick(cue, cIdx)"
+                  title="Click sentence to listen from here"
+                  v-html="highlightChunkText(chunk, cue.id)"
+                ></span>{{ cIdx < cue.chunks.length - 1 ? ' ' : '' }}
+              </template>
+            </p>
+          </div>
+        </article>
+      </template>
     </div>
 
     <!-- Bottom Lecture Pager -->
@@ -234,7 +381,7 @@
       </a>
     </footer>
 
-    <!-- Floating Resume Auto-Scroll Pill (Sidebar-aware centered) -->
+    <!-- Floating Resume Auto-Scroll Pill -->
     <transition name="fade">
       <button
         v-if="isPlaying && userScrolledAway"
@@ -249,34 +396,48 @@
       </button>
     </transition>
 
-    <!-- Sticky Floating Audio Player Bar (Sidebar-aware centered + Scrubbable Timeline) -->
+    <!-- Studio-Grade Single-Row Audio Player Dock -->
     <div v-if="!loading && cues.length > 0" class="player-toolbar">
-      <!-- Clickable Progress Scrubber along top edge -->
-      <div
-        class="scrub-track"
-        ref="scrubTrackRef"
-        @click="handleScrubClick"
-        @mousemove="handleScrubHover"
-        @mouseleave="scrubPreview = null"
-        role="slider"
-        :aria-valuemin="0"
-        :aria-valuemax="cues.length - 1"
-        :aria-valuenow="activeCueIndex"
-        aria-label="Lecture progress scrubber"
-      >
-        <div class="scrub-fill" :style="{ width: progressPercent + '%' }"></div>
-        <div v-if="scrubPreview" class="scrub-tooltip" :style="{ left: scrubPreview.percent + '%' }">
-          {{ scrubPreview.timestamp }}
+      <!-- Clean Inset Progress Scrubber with Chapter Ticks -->
+      <div class="scrub-shell">
+        <div
+          class="scrub-track"
+          ref="scrubTrackRef"
+          @click="handleScrubClick"
+          @mousemove="handleScrubHover"
+          @mouseleave="scrubPreview = null"
+          role="slider"
+          :aria-valuemin="0"
+          :aria-valuemax="cues.length - 1"
+          :aria-valuenow="activeCueIndex"
+          aria-label="Lecture progress scrubber"
+        >
+          <!-- Chapter Marker Ticks -->
+          <span
+            v-for="tick in chapterTicks"
+            :key="tick.stage"
+            class="scrub-tick"
+            :style="{ left: tick.percent + '%' }"
+          ></span>
+          <div class="scrub-fill" :style="{ width: progressPercent + '%' }">
+            <span class="scrub-thumb"></span>
+          </div>
+          <div v-if="scrubPreview" class="scrub-tooltip" :style="{ left: scrubPreview.percent + '%' }">
+            <span class="scrub-tip-time">{{ scrubPreview.timestamp }}</span>
+            <span v-if="scrubPreview.stageTitle" class="scrub-tip-stage">· {{ scrubPreview.stageTitle }}</span>
+          </div>
         </div>
       </div>
 
+      <!-- Compact Single-Row Controls -->
       <div class="player-body">
         <div class="player-left">
           <button
             @click="togglePlay"
             class="main-play-btn"
             :class="{ 'is-playing': isPlaying }"
-            title="Play / Pause (Space)"
+            :disabled="!speechSupported"
+            :title="speechSupported ? 'Play / Pause (Space)' : 'Audio not supported in this browser'"
           >
             <svg v-if="isPlaying" class="player-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <rect x="6" y="4" width="4" height="16" rx="1" />
@@ -285,30 +446,50 @@
             <svg v-else class="player-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <polygon points="6 4 20 12 6 20 6 4" />
             </svg>
-            <span>{{ isPlaying ? 'Pause' : 'Read Aloud' }}</span>
+            <span>{{ isPlaying ? 'Pause' : 'Listen' }}</span>
           </button>
 
-          <button @click="jumpPreviousCue" class="nav-btn" title="Previous Paragraph (←)" aria-label="Previous paragraph">
-            <svg class="nav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <polygon points="19 20 9 12 19 4 19 20" />
-              <line x1="5" x2="5" y1="19" y2="5" />
-            </svg>
-          </button>
-          <button @click="jumpNextCue" class="nav-btn" title="Next Paragraph (→)" aria-label="Next paragraph">
-            <svg class="nav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <polygon points="5 4 15 12 5 20 5 4" />
-              <line x1="19" x2="19" y1="5" y2="19" />
-            </svg>
-          </button>
+          <div class="step-cluster">
+            <button @click="jumpPreviousCue" class="nav-btn" title="Previous Paragraph (←)" aria-label="Previous paragraph">
+              <svg class="nav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="19 20 9 12 19 4 19 20" />
+                <line x1="5" x2="5" y1="19" y2="5" />
+              </svg>
+            </button>
+            <button @click="jumpPreviousChunk" class="nav-btn micro-step" title="Previous Sentence (Shift+←)" aria-label="Previous sentence">
+              ↺
+            </button>
+            <button @click="jumpNextChunk" class="nav-btn micro-step" title="Next Sentence (Shift+→)" aria-label="Next sentence">
+              ↻
+            </button>
+            <button @click="jumpNextCue" class="nav-btn" title="Next Paragraph (→)" aria-label="Next paragraph">
+              <svg class="nav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="5 4 15 12 5 20 5 4" />
+                <line x1="19" x2="19" y1="5" y2="19" />
+              </svg>
+            </button>
+          </div>
 
-          <div class="current-timestamp-badge">
-            {{ currentTimestampDisplay }}
+          <div class="time-stage-readout">
+            <span class="current-timestamp-badge">{{ currentTimestampDisplay }}</span>
+            <button
+              v-if="currentActiveChapter"
+              class="dock-stage-chip"
+              @click="focusChaptersStrip"
+              :title="`Stage ${currentActiveChapter.stage}: ${currentActiveChapter.title} (Click to browse chapters)`"
+            >
+              S{{ currentActiveChapter.stage }}
+            </button>
           </div>
         </div>
 
-        <div class="player-center">
-          <div class="control-group">
-            <label class="control-label">Voice</label>
+        <div class="player-right-controls">
+          <!-- Compact Voice Picker -->
+          <div class="voice-picker-wrap" title="Select Read-Aloud voice">
+            <svg class="mic-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z" />
+              <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+            </svg>
             <select v-model="selectedVoiceName" class="voice-select" aria-label="Select text-to-speech voice">
               <option v-for="voice in availableVoices" :key="voice.name" :value="voice.name">
                 {{ voice.label }}
@@ -316,27 +497,48 @@
             </select>
           </div>
 
-          <div class="control-group">
-            <label class="control-label">Speed</label>
-            <div class="speed-buttons">
-              <button
-                v-for="rate in [1.0, 1.25, 1.5, 1.75, 2.0]"
-                :key="rate"
-                @click="setRate(rate)"
-                class="speed-btn"
-                :class="{ 'active-speed': playbackRate === rate }"
-              >
+          <!-- Direct Playback Speed Dropdown (0.75x - 2x) -->
+          <div class="speed-picker-wrap" title="Select playback speed">
+            <select
+              v-model.number="playbackRate"
+              @change="onSpeedChange"
+              class="speed-select"
+              :class="{ 'is-boosted': playbackRate !== 1.0 }"
+              aria-label="Select playback speed"
+            >
+              <option v-for="rate in SPEED_STEPS" :key="rate" :value="rate">
                 {{ rate }}x
-              </button>
-            </div>
+              </option>
+            </select>
           </div>
-        </div>
 
-        <div class="player-right">
-          <label class="toggle-container" title="Automatically scroll to keep spoken paragraph visible">
-            <input type="checkbox" v-model="autoScroll" />
-            <span class="toggle-label">Auto-scroll</span>
-          </label>
+          <!-- Auto-Scroll Lock Icon Toggle -->
+          <button
+            @click="toggleAutoScroll"
+            class="dock-icon-btn"
+            :class="{ 'is-active': autoScroll }"
+            :title="`Auto-scroll following voice: ${autoScroll ? 'ON' : 'OFF'}`"
+            aria-label="Toggle auto-scroll"
+          >
+            <svg class="nav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="8" />
+              <circle cx="12" cy="12" r="2.5" />
+            </svg>
+          </button>
+
+          <!-- Focus / Teleprompter Dim Mode Toggle -->
+          <button
+            @click="toggleFocusMode"
+            class="dock-icon-btn"
+            :class="{ 'is-active': focusMode }"
+            :title="`Focus mode (dims inactive paragraphs): ${focusMode ? 'ON' : 'OFF'}`"
+            aria-label="Toggle focus mode"
+          >
+            <svg class="nav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
+              <circle cx="12" cy="12" r="3" />
+            </svg>
+          </button>
         </div>
       </div>
     </div>
@@ -367,6 +569,8 @@ const COURSE_LABELS = {
   ai: 'AI · AI-Powered Investor'
 }
 
+const SPEED_STEPS = [0.75, 1.0, 1.25, 1.5, 1.75, 2.0]
+
 const route = useRoute()
 
 const metaTitle = ref('')
@@ -384,14 +588,25 @@ const activeMatchCursor = ref(0)
 const searchInputRef = ref(null)
 const timeJumpInput = ref('')
 
-// Audio Playback states
+// Chapters & Resume states
+const showChapters = ref(false)
+const chaptersStripRef = ref(null)
+const savedResume = ref(null)
+const resumeDismissed = ref(false)
+
+// Audio & Reading Preference states
 const activeCueIndex = ref(0)
+const activeChunkIndex = ref(0)
 const isPlaying = ref(false)
 const playbackRate = ref(1.25)
 const selectedVoiceName = ref('')
 const availableVoices = ref([])
 const autoScroll = ref(true)
+const focusMode = ref(false)
+const relaxedFont = ref(false)
 const userScrolledAway = ref(false)
+const speechSupported = ref(true)
+const speechNoticeDismissed = ref(false)
 const targetCueId = ref(null)
 const copiedState = ref(null)
 
@@ -413,6 +628,39 @@ function cleanText(raw) {
     .trim()
 }
 
+function parseTimeToSeconds(timeStr) {
+  if (!timeStr) return null
+  const clean = String(timeStr).trim().replace(/[\[\]]/g, '')
+  if (/^\d+$/.test(clean)) return parseInt(clean, 10)
+  const parts = clean.split(':').map(Number)
+  if (parts.some(isNaN)) return null
+  if (parts.length === 3) return parts[0] * 3600 + parts[1] * 60 + parts[2]
+  if (parts.length === 2) return parts[0] * 60 + parts[1]
+  return null
+}
+
+// Deterministic sentence chunking (used for both UI highlighting and SpeechSynthesis)
+function chunkCueText(text) {
+  const clean = String(text || '').trim()
+  if (clean.length <= 180) return [clean]
+
+  const sentences = clean.match(/[^.!?]+[.!?]+(\s|$)|[^.!?]+$/g) || [clean]
+  const chunks = []
+  let buffer = ''
+
+  sentences.forEach(s => {
+    if ((buffer + ' ' + s).trim().length > 180 && buffer.length > 0) {
+      chunks.push(buffer.trim())
+      buffer = s
+    } else {
+      buffer = (buffer + ' ' + s).trim()
+    }
+  })
+
+  if (buffer.trim()) chunks.push(buffer.trim())
+  return chunks.length > 0 ? chunks : [clean]
+}
+
 const courseLabel = computed(() => COURSE_LABELS[props.course.toLowerCase()] || props.course.toUpperCase())
 const shortLectureLabel = computed(() => {
   const m = props.lectureId.match(/lec(\d+)/i)
@@ -430,10 +678,13 @@ const displayTotalCues = computed(() => props.totalCues || metaTotalCues.value |
 
 const backToReportUrl = computed(() => `/courses/${props.course}/${props.lectureId}_Report`)
 
-// Sibling navigation from manifest
+// Sibling navigation & manifest metadata (chapters + verify markers)
 const siblingList = computed(() => manifestData[props.course.toLowerCase()] || [])
 const currentSiblingIdx = computed(() =>
   siblingList.value.findIndex(item => item.lectureId.toLowerCase() === props.lectureId.toLowerCase())
+)
+const manifestEntry = computed(() =>
+  currentSiblingIdx.value >= 0 ? siblingList.value[currentSiblingIdx.value] : null
 )
 const prevLecture = computed(() =>
   currentSiblingIdx.value > 0 ? siblingList.value[currentSiblingIdx.value - 1] : null
@@ -444,8 +695,88 @@ const nextLecture = computed(() =>
     : null
 )
 
-// Cues indexed once for fast lookups
-const indexedCues = computed(() => cues.value.map((c, idx) => ({ ...c, originalIndex: idx })))
+const chapters = computed(() => manifestEntry.value?.chapters || [])
+const verifyMarkers = computed(() => manifestEntry.value?.verifyMarkers || [])
+
+// Cues indexed once with sentence chunks
+const indexedCues = computed(() =>
+  cues.value.map((c, idx) => ({
+    ...c,
+    originalIndex: idx,
+    chunks: chunkCueText(c.text)
+  }))
+)
+
+// Map each chapter to the first cue at or after its start timestamp
+const cueChapterBannerMap = computed(() => {
+  const map = new Map()
+  if (!chapters.value.length || !indexedCues.value.length) return map
+
+  let searchStartIdx = 0
+  chapters.value.forEach((ch, idx) => {
+    if (idx === 0) {
+      map.set(0, ch)
+      return
+    }
+    for (let i = searchStartIdx; i < indexedCues.value.length; i++) {
+      if (indexedCues.value[i].seconds >= ch.startSeconds) {
+        if (!map.has(i)) {
+          map.set(i, ch)
+          searchStartIdx = i + 1
+        }
+        break
+      }
+    }
+  })
+  return map
+})
+
+// Map QA [? verify] markers to nearest cue
+const cueVerifyMap = computed(() => {
+  const map = new Map()
+  if (!verifyMarkers.value.length || !indexedCues.value.length) return map
+
+  verifyMarkers.value.forEach(marker => {
+    let bestIdx = 0
+    for (let i = 0; i < indexedCues.value.length; i++) {
+      if (indexedCues.value[i].seconds <= marker.seconds) bestIdx = i
+      else break
+    }
+    if (!map.has(bestIdx)) map.set(bestIdx, [])
+    map.get(bestIdx).push(marker)
+  })
+  return map
+})
+
+const currentActiveChapter = computed(() => {
+  if (!chapters.value.length || !cues.value.length) return null
+  const currentSec = cues.value[activeCueIndex.value]?.seconds ?? 0
+  let active = chapters.value[0]
+  for (const ch of chapters.value) {
+    if (ch.startSeconds <= currentSec) active = ch
+    else break
+  }
+  return active
+})
+
+const activeStageReportUrl = computed(() =>
+  currentActiveChapter.value?.reportAnchor || backToReportUrl.value
+)
+
+const totalLectureSeconds = computed(() => {
+  if (cues.value.length === 0) return 1
+  return Math.max(1, cues.value[cues.value.length - 1].seconds || 1)
+})
+
+const chapterTicks = computed(() => {
+  if (!chapters.value.length || cues.value.length === 0) return []
+  return chapters.value
+    .slice(1)
+    .map(ch => ({
+      stage: ch.stage,
+      percent: Math.min(99, Math.max(1, (ch.startSeconds / totalLectureSeconds.value) * 100))
+    }))
+})
 
 const matchingCueIds = computed(() => {
   const q = searchQuery.value.toLowerCase().trim()
@@ -485,17 +816,16 @@ function escapeHtml(str) {
     .replace(/>/g, '&gt;')
 }
 
-function highlightSearchMatch(cue) {
-  const safeText = escapeHtml(cue.text)
+function highlightChunkText(chunkText, cueId) {
+  const safeText = escapeHtml(chunkText)
   const q = searchQuery.value.trim()
   if (!q) return safeText
   const escapedQuery = escapeHtml(q).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
   const regex = new RegExp(`(${escapedQuery})`, 'gi')
-  const cls = isMatchFocused(cue.id) ? 'search-highlight active-match' : 'search-highlight'
+  const cls = isMatchFocused(cueId) ? 'search-highlight active-match' : 'search-highlight'
   return safeText.replace(regex, `<mark class="${cls}">$1</mark>`)
 }
 
-// Reset match cursor and scroll to first match on query change
 watch(searchQuery, (newVal) => {
   activeMatchCursor.value = 0
   if (newVal.trim() && matchingCueIds.value.length > 0) {
@@ -520,20 +850,128 @@ function clearSearch() {
   activeMatchCursor.value = 0
 }
 
+function saveAudioPrefs() {
+  if (!inBrowser) return
+  try {
+    localStorage.setItem(
+      'soic-audio-prefs',
+      JSON.stringify({
+        rate: playbackRate.value,
+        voiceName: selectedVoiceName.value,
+        autoScroll: autoScroll.value,
+        focusMode: focusMode.value,
+        relaxedFont: relaxedFont.value
+      })
+    )
+  } catch (e) {
+    // ignore storage errors
+  }
+}
+
+function loadAudioPrefs() {
+  if (!inBrowser) return
+  try {
+    const raw = localStorage.getItem('soic-audio-prefs')
+    if (!raw) return
+    const p = JSON.parse(raw)
+    if (SPEED_STEPS.includes(p.rate)) playbackRate.value = p.rate
+    if (typeof p.voiceName === 'string' && p.voiceName) selectedVoiceName.value = p.voiceName
+    if (typeof p.autoScroll === 'boolean') autoScroll.value = p.autoScroll
+    if (typeof p.focusMode === 'boolean') focusMode.value = p.focusMode
+    if (typeof p.relaxedFont === 'boolean') relaxedFont.value = p.relaxedFont
+  } catch (e) {
+    // ignore storage errors
+  }
+}
+
+function saveListeningProgress(idx) {
+  if (!inBrowser || !cues.value.length) return
+  const cue = cues.value[idx]
+  if (!cue) return
+
+  const percent = cues.value.length > 1
+    ? Math.round((idx / (cues.value.length - 1)) * 100)
+    : 100
+
+  let stageTitle = ''
+  for (const ch of chapters.value) {
+    if (ch.startSeconds <= cue.seconds) stageTitle = `Stage ${ch.stage}: ${ch.title}`
+    else break
+  }
+
+  const payload = {
+    cueIndex: idx,
+    seconds: cue.seconds,
+    timestamp: cue.timestamp,
+    percent,
+    stageTitle,
+    updatedAt: Date.now()
+  }
+
+  try {
+    localStorage.setItem(`soic-transcript-progress:${props.lectureId}`, JSON.stringify(payload))
+    localStorage.setItem(
+      'soic-transcript-last',
+      JSON.stringify({
+        lectureId: props.lectureId,
+        course: props.course,
+        title: cleanDisplayTitle.value,
+        pageUrl: `/transcripts/${props.course}/${props.lectureId}`,
+        ...payload
+      })
+    )
+  } catch (e) {
+    // ignore storage errors
+  }
+}
+
+function loadSavedResume() {
+  if (!inBrowser) return
+  savedResume.value = null
+  resumeDismissed.value = false
+  try {
+    const raw = localStorage.getItem(`soic-transcript-progress:${props.lectureId}`)
+    if (!raw) return
+    const parsed = JSON.parse(raw)
+    if (parsed && parsed.cueIndex >= 1 && parsed.seconds > 15 && parsed.percent < 98) {
+      savedResume.value = parsed
+    }
+  } catch (e) {
+    // ignore
+  }
+}
+
+function applySavedResume(startPlaying) {
+  if (!savedResume.value) return
+  const idx = Math.min(cues.value.length - 1, Math.max(0, savedResume.value.cueIndex))
+  resumeDismissed.value = true
+  activeCueIndex.value = idx
+  activeChunkIndex.value = 0
+  userScrolledAway.value = false
+  scrollToActiveCue()
+  if (startPlaying) {
+    isPlaying.value = true
+    speakCue(idx, 0)
+  }
+}
+
+function jumpToChapter(ch) {
+  jumpToSeconds(ch.startSeconds)
+  if (isPlaying.value) {
+    speakCue(activeCueIndex.value, 0)
+  }
+}
+
+function focusChaptersStrip() {
+  showChapters.value = true
+  nextTick(() => {
+    chaptersStripRef.value?.scrollIntoView({ behavior: 'smooth', block: 'center' })
+  })
+}
+
 // ==========================================
 // Deep-Link & Timestamp Jumping
 // ==========================================
-function parseTimeToSeconds(timeStr) {
-  if (!timeStr) return null
-  const clean = String(timeStr).trim().replace(/[\[\]]/g, '')
-  if (/^\d+$/.test(clean)) return parseInt(clean, 10)
-  const parts = clean.split(':').map(Number)
-  if (parts.some(isNaN)) return null
-  if (parts.length === 3) return parts[0] * 3600 + parts[1] * 60 + parts[2]
-  if (parts.length === 2) return parts[0] * 60 + parts[1]
-  return null
-}
-
 function jumpToSeconds(targetSeconds) {
   if (targetSeconds === null || cues.value.length === 0) return
   let closestIdx = 0
@@ -546,10 +984,13 @@ function jumpToSeconds(targetSeconds) {
     }
   }
   activeCueIndex.value = closestIdx
+  activeChunkIndex.value = 0
+  resumeDismissed.value = true
   const cue = cues.value[closestIdx]
   if (cue) {
     targetCueId.value = cue.id
     scrollToCueId(cue.id)
+    saveListeningProgress(closestIdx)
     setTimeout(() => {
       targetCueId.value = null
     }, 3200)
@@ -561,18 +1002,21 @@ function jumpToEnteredTime() {
   if (secs === null) return
   jumpToSeconds(secs)
   if (isPlaying.value) {
-    speakCue(activeCueIndex.value)
+    speakCue(activeCueIndex.value, 0)
   }
 }
 
 function checkUrlTimestamp() {
-  if (!inBrowser) return
+  if (!inBrowser) return false
   const params = new URLSearchParams(window.location.search)
   const t = params.get('t') || window.location.hash.replace('#t=', '')
   const targetSeconds = parseTimeToSeconds(t)
   if (targetSeconds !== null) {
+    resumeDismissed.value = true
     setTimeout(() => jumpToSeconds(targetSeconds), 120)
+    return true
   }
+  return false
 }
 
 function smoothScrollElement(el) {
@@ -594,72 +1038,119 @@ function scrollToCueId(cueId) {
 // ==========================================
 // Speech Synthesis (TTS) Engine with Chunking
 // ==========================================
+function formatVoiceLabel(v, normLang) {
+  let cleanName = String(v.name || '')
+    .replace(/\bOnline\s*\(Natural\)\s*-\s*/i, '')
+    .replace(/\bNatural\s*-\s*/i, '')
+    .replace(/^Microsoft\s+/i, '')
+    .replace(/\s*-\s*English\s*\(([^)]+)\)/i, ' ($1)')
+    .replace(/\s*-\s*Hindi\s*\(India\)/i, ' (Hindi)')
+    .trim()
+
+  if (!cleanName) cleanName = v.name
+  if (normLang === 'en-in' && !/india|en-in/i.test(cleanName)) {
+    return `${cleanName} (en-IN)`
+  }
+  if ((normLang === 'hi' || normLang.startsWith('hi-')) && !/hindi|hi-in/i.test(cleanName)) {
+    return `${cleanName} (Hindi)`
+  }
+  if (normLang.startsWith('en-') && !/\([^)]+\)/.test(cleanName)) {
+    const region = normLang.split('-')[1]?.toUpperCase()
+    if (region) return `${cleanName} (en-${region})`
+  }
+  return cleanName
+}
+
 function loadVoices() {
-  if (!inBrowser || !('speechSynthesis' in window)) return
-  const voices = window.speechSynthesis.getVoices()
-  if (!voices || !voices.length) return
+  if (!inBrowser) return
+  if (!('speechSynthesis' in window)) {
+    speechSupported.value = false
+    return
+  }
+  speechSupported.value = true
 
+  const voices = window.speechSynthesis.getVoices() || []
   const list = []
-  voices.forEach(v => {
-    let label = `${v.name} (${v.lang})`
-    let priority = 10
+  const seen = new Set()
 
-    if (v.lang === 'en-IN') {
-      priority = 1
-      label = `🇮🇳 ${v.name} [English India]`
-    } else if (v.lang === 'hi-IN') {
-      priority = 2
-      label = `🇮🇳 ${v.name} [Hindi]`
-    } else if (v.lang.startsWith('en')) {
-      priority = 5
-      label = `${v.name} (${v.lang})`
-    }
-    list.push({ voice: v, name: v.name, label, priority })
+  voices.forEach(v => {
+    const normLang = String(v.lang || '').replace(/_/g, '-').toLowerCase().trim()
+    const isEnglish = normLang === 'en' || normLang.startsWith('en-')
+    const isHindi = normLang === 'hi' || normLang.startsWith('hi-')
+
+    // Keep ONLY English and Hindi voices
+    if (!isEnglish && !isHindi) return
+
+    let priority = 3
+    if (normLang === 'en-in') priority = 1
+    else if (isHindi) priority = 2
+
+    const dedupeKey = `${v.name}::${normLang}`
+    if (seen.has(dedupeKey)) return
+    seen.add(dedupeKey)
+
+    list.push({
+      voice: v,
+      name: v.name,
+      lang: normLang,
+      label: formatVoiceLabel(v, normLang),
+      priority
+    })
   })
 
-  list.sort((a, b) => a.priority - b.priority)
+  list.sort((a, b) => a.priority - b.priority || a.label.localeCompare(b.label))
+
+  // Fallback for mobile browsers/WebViews where getVoices() populates late or stays empty
+  if (list.length === 0) {
+    list.push({
+      voice: null,
+      name: '__default_en_in__',
+      lang: 'en-in',
+      label: 'Default (en-IN)',
+      priority: 1
+    })
+  }
+
   availableVoices.value = list
 
-  if (list.length > 0 && !selectedVoiceName.value) {
+  const savedValid = list.some(v => v.name === selectedVoiceName.value)
+  if (!savedValid) {
     selectedVoiceName.value = list[0].name
   }
 }
 
-// Split long paragraphs on sentence boundaries so Chrome/Edge SpeechSynthesis never stalls
-function chunkCueText(text) {
-  const clean = String(text || '').trim()
-  if (clean.length <= 180) return [clean]
+watch(selectedVoiceName, () => {
+  saveAudioPrefs()
+  if (isPlaying.value) {
+    speakCue(activeCueIndex.value, activeChunkIndex.value)
+  }
+})
 
-  const sentences = clean.match(/[^.!?]+[.!?]+(\s|$)|[^.!?]+$/g) || [clean]
-  const chunks = []
-  let buffer = ''
-
-  sentences.forEach(s => {
-    if ((buffer + ' ' + s).trim().length > 180 && buffer.length > 0) {
-      chunks.push(buffer.trim())
-      buffer = s
-    } else {
-      buffer = (buffer + ' ' + s).trim()
-    }
-  })
-
-  if (buffer.trim()) chunks.push(buffer.trim())
-  return chunks.length > 0 ? chunks : [clean]
-}
-
-function speakCue(index) {
-  if (!inBrowser || !('speechSynthesis' in window)) return
-  if (!isPlaying.value) return
-  if (index >= cues.value.length) {
-    isPlaying.value = false
+function speakCue(index, startChunkIdx = 0) {
+  if (!inBrowser || !('speechSynthesis' in window)) {
+    speechSupported.value = false
     return
+  }
+  if (!isPlaying.value) return
+  if (index >= indexedCues.value.length) {
+    isPlaying.value = false
+    activeChunkIndex.value = 0
+    return
+  }
+
+  // Mobile Safari often exposes voices lazily after first tap
+  if (availableVoices.value.length <= 1 && availableVoices.value[0]?.name === '__default_en_in__') {
+    loadVoices()
   }
 
   playbackSessionId++
   const currentSession = playbackSessionId
 
   activeCueIndex.value = index
-  const cue = cues.value[index]
+  activeChunkIndex.value = startChunkIdx
+  const cue = indexedCues.value[index]
+
+  saveListeningProgress(index)
 
   if (autoScroll.value && !userScrolledAway.value) {
     scrollToCueId(cue.id)
@@ -667,21 +1158,25 @@ function speakCue(index) {
 
   window.speechSynthesis.cancel()
 
-  const chunks = chunkCueText(cue.text)
+  const chunks = cue.chunks
 
   const speakChunk = (chunkIdx) => {
     if (!isPlaying.value || currentSession !== playbackSessionId) return
     if (chunkIdx >= chunks.length) {
-      speakCue(index + 1)
+      speakCue(index + 1, 0)
       return
     }
 
+    activeChunkIndex.value = chunkIdx
     utterance = new SpeechSynthesisUtterance(chunks[chunkIdx])
     utterance.rate = playbackRate.value
 
     const matched = availableVoices.value.find(v => v.name === selectedVoiceName.value)
     if (matched && matched.voice) {
       utterance.voice = matched.voice
+      utterance.lang = matched.voice.lang || 'en-IN'
+    } else {
+      utterance.lang = 'en-IN'
     }
 
     utterance.onend = () => {
@@ -700,7 +1195,7 @@ function speakCue(index) {
     window.speechSynthesis.speak(utterance)
   }
 
-  speakChunk(0)
+  speakChunk(Math.max(0, Math.min(startChunkIdx, chunks.length - 1)))
 }
 
 function togglePlay() {
@@ -708,7 +1203,7 @@ function togglePlay() {
     pauseSpeech()
   } else {
     isPlaying.value = true
-    speakCue(activeCueIndex.value || 0)
+    speakCue(activeCueIndex.value || 0, activeChunkIndex.value || 0)
   }
 }
 
@@ -721,24 +1216,53 @@ function pauseSpeech() {
 }
 
 function handleCueClick(cue) {
+  resumeDismissed.value = true
   activeCueIndex.value = cue.originalIndex
+  activeChunkIndex.value = 0
   userScrolledAway.value = false
   isPlaying.value = true
-  speakCue(cue.originalIndex)
+  speakCue(cue.originalIndex, 0)
 }
 
-function setRate(rate) {
-  playbackRate.value = rate
+function handleChunkClick(cue, cIdx) {
+  resumeDismissed.value = true
+  activeCueIndex.value = cue.originalIndex
+  activeChunkIndex.value = cIdx
+  userScrolledAway.value = false
+  isPlaying.value = true
+  speakCue(cue.originalIndex, cIdx)
+}
+
+function onSpeedChange() {
+  saveAudioPrefs()
   if (isPlaying.value) {
-    speakCue(activeCueIndex.value)
+    speakCue(activeCueIndex.value, activeChunkIndex.value)
   }
 }
 
+function toggleAutoScroll() {
+  autoScroll.value = !autoScroll.value
+  saveAudioPrefs()
+  if (autoScroll.value) userScrolledAway.value = false
+}
+
+function toggleFocusMode() {
+  focusMode.value = !focusMode.value
+  saveAudioPrefs()
+}
+
+function toggleRelaxedFont() {
+  relaxedFont.value = !relaxedFont.value
+  saveAudioPrefs()
+}
+
 function jumpNextCue() {
-  if (activeCueIndex.value < cues.value.length - 1) {
+  if (activeCueIndex.value < indexedCues.value.length - 1) {
     activeCueIndex.value++
+    activeChunkIndex.value = 0
     userScrolledAway.value = false
-    if (isPlaying.value) speakCue(activeCueIndex.value)
+    saveListeningProgress(activeCueIndex.value)
+    if (isPlaying.value) speakCue(activeCueIndex.value, 0)
     else scrollToActiveCue()
   }
 }
@@ -746,8 +1270,37 @@ function jumpNextCue() {
 function jumpPreviousCue() {
   if (activeCueIndex.value > 0) {
     activeCueIndex.value--
+    activeChunkIndex.value = 0
     userScrolledAway.value = false
-    if (isPlaying.value) speakCue(activeCueIndex.value)
+    saveListeningProgress(activeCueIndex.value)
+    if (isPlaying.value) speakCue(activeCueIndex.value, 0)
+    else scrollToActiveCue()
+  }
+}
+
+function jumpNextChunk() {
+  const cue = indexedCues.value[activeCueIndex.value]
+  if (!cue) return
+  if (activeChunkIndex.value < cue.chunks.length - 1) {
+    activeChunkIndex.value++
+    if (isPlaying.value) speakCue(activeCueIndex.value, activeChunkIndex.value)
+  } else {
+    jumpNextCue()
+  }
+}
+
+function jumpPreviousChunk() {
+  if (activeChunkIndex.value > 0) {
+    activeChunkIndex.value--
+    if (isPlaying.value) speakCue(activeCueIndex.value, activeChunkIndex.value)
+  } else if (activeCueIndex.value > 0) {
+    const prevIdx = activeCueIndex.value - 1
+    const prevCue = indexedCues.value[prevIdx]
+    const lastChunk = Math.max(0, (prevCue?.chunks.length || 1) - 1)
+    activeCueIndex.value = prevIdx
+    activeChunkIndex.value = lastChunk
+    saveListeningProgress(prevIdx)
+    if (isPlaying.value) speakCue(prevIdx, lastChunk)
     else scrollToActiveCue()
   }
 }
@@ -770,29 +1323,44 @@ function getScrubCueIndex(e) {
   return Math.round(ratio * (cues.value.length - 1))
 }
 
+function findChapterAtSeconds(sec) {
+  if (!chapters.value.length) return null
+  let found = chapters.value[0]
+  for (const ch of chapters.value) {
+    if (ch.startSeconds <= sec) found = ch
+    else break
+  }
+  return found
+}
+
 function handleScrubHover(e) {
   if (cues.value.length === 0) return
   const rect = scrubTrackRef.value.getBoundingClientRect()
   const percent = Math.min(100, Math.max(0, ((e.clientX - rect.left) / rect.width) * 100))
   const idx = getScrubCueIndex(e)
+  const cue = cues.value[idx]
+  const ch = cue ? findChapterAtSeconds(cue.seconds) : null
   scrubPreview.value = {
     percent,
-    timestamp: cues.value[idx]?.timestamp || '0:00'
+    timestamp: cue?.timestamp || '0:00',
+    stageTitle: ch ? `S${ch.stage}: ${ch.title}` : ''
   }
 }
 
 function handleScrubClick(e) {
   const idx = getScrubCueIndex(e)
+  resumeDismissed.value = true
   activeCueIndex.value = idx
+  activeChunkIndex.value = 0
   userScrolledAway.value = false
+  saveListeningProgress(idx)
   if (isPlaying.value) {
-    speakCue(idx)
+    speakCue(idx, 0)
   } else {
     scrollToActiveCue()
   }
 }
 
-// Detect genuine user manual scrolling ONLY (ignores programmatic scrollIntoView)
 function handleManualIntentScroll() {
   if (!isPlaying.value || isProgrammaticScroll) return
   userScrolledAway.value = true
@@ -842,10 +1410,12 @@ function handleKeydown(e) {
     togglePlay()
   } else if (e.code === 'ArrowRight') {
     e.preventDefault()
-    jumpNextCue()
+    if (e.shiftKey) jumpNextChunk()
+    else jumpNextCue()
   } else if (e.code === 'ArrowLeft') {
     e.preventDefault()
-    jumpPreviousCue()
+    if (e.shiftKey) jumpPreviousChunk()
+    else jumpPreviousCue()
   }
 }
 
@@ -854,6 +1424,10 @@ async function loadTranscriptData() {
   error.value = null
   pauseSpeech()
   clearSearch()
+  activeCueIndex.value = 0
+  activeChunkIndex.value = 0
+  showChapters.value = false
+  loadSavedResume()
 
   try {
     const res = await fetch(`/data/transcripts/${props.course}/${props.lectureId}.json`)
@@ -887,6 +1461,7 @@ watch(
 
 onMounted(() => {
   if (!inBrowser) return
+  loadAudioPrefs()
   loadTranscriptData()
   loadVoices()
 
@@ -1033,7 +1608,7 @@ onUnmounted(() => {
 
 /* Header & Title */
 .transcript-header {
-  margin-bottom: 1.75rem;
+  margin-bottom: 1.5rem;
 }
 
 .meta-badges {
@@ -1072,21 +1647,31 @@ onUnmounted(() => {
   color: #34d399;
 }
 
-.date-badge {
+.stages-badge {
   color: #0891b2;
   background: rgba(6, 182, 212, 0.1);
-  border-color: rgba(6, 182, 212, 0.22);
+  border-color: rgba(6, 182, 212, 0.24);
+}
+
+.dark .stages-badge {
+  color: #22d3ee;
+}
+
+.date-badge {
+  color: #b45309;
+  background: rgba(245, 158, 11, 0.1);
+  border-color: rgba(245, 158, 11, 0.22);
 }
 
 .dark .date-badge {
-  color: #22d3ee;
+  color: #fbbf24;
 }
 
 .transcript-title {
   font-size: 1.65rem !important;
   font-weight: 800 !important;
   color: var(--vp-c-text-1);
-  margin: 0 0 1.25rem 0 !important;
+  margin: 0 0 1.15rem 0 !important;
   padding: 0 !important;
   border: none !important;
   line-height: 1.28 !important;
@@ -1122,8 +1707,8 @@ onUnmounted(() => {
   position: relative;
   display: flex;
   align-items: center;
-  flex: 1 1 240px;
-  max-width: 340px;
+  flex: 1 1 220px;
+  max-width: 320px;
 }
 
 .search-icon-svg {
@@ -1215,6 +1800,30 @@ onUnmounted(() => {
   color: var(--vp-c-brand-1);
 }
 
+.right-utility-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.comfort-btn {
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  background: var(--vp-c-bg);
+  border: 1px solid var(--vp-c-divider);
+  color: var(--vp-c-text-2);
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.comfort-btn.is-active {
+  background: rgba(16, 185, 129, 0.14);
+  border-color: #10b981;
+  color: var(--vp-c-brand-1);
+}
+
 .time-jump-form {
   display: flex;
   align-items: center;
@@ -1222,7 +1831,7 @@ onUnmounted(() => {
 }
 
 .time-jump-input {
-  width: 122px;
+  width: 118px;
   padding: 6px 10px;
   font-size: 0.8rem;
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -1258,6 +1867,291 @@ onUnmounted(() => {
   color: var(--vp-c-brand-1);
 }
 
+/* Chapters Strip (Powered by Lecture Map) */
+.chapters-strip-wrap {
+  margin-top: 10px;
+  border-radius: 12px;
+  background: var(--vp-c-bg-soft);
+  border: 1px solid var(--vp-c-divider);
+  overflow: hidden;
+}
+
+.dark .chapters-strip-wrap {
+  background: #0d1322;
+  border-color: #1e293b;
+}
+
+.chapters-strip-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 14px;
+  flex-wrap: wrap;
+}
+
+.chapters-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: var(--vp-c-bg);
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  padding: 4px 10px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--vp-c-text-1);
+  cursor: pointer;
+  transition: border-color 0.15s;
+}
+
+.chapters-toggle-btn:hover {
+  border-color: var(--vp-c-brand-1);
+}
+
+.ch-svg {
+  width: 14px;
+  height: 14px;
+  color: var(--vp-c-brand-1);
+}
+
+.ch-chevron {
+  font-size: 0.65rem;
+  color: var(--vp-c-text-3);
+}
+
+.chapters-current-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  min-width: 180px;
+  overflow: hidden;
+}
+
+.stage-num-badge {
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  padding: 2px 7px;
+  border-radius: 5px;
+  background: rgba(6, 182, 212, 0.12);
+  color: #0891b2;
+  white-space: nowrap;
+}
+
+.dark .stage-num-badge {
+  color: #22d3ee;
+}
+
+.stage-current-title {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--vp-c-text-2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.stage-report-quick {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--vp-c-brand-1);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.stage-report-quick:hover {
+  text-decoration: underline;
+}
+
+.chapters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 8px;
+  padding: 10px 14px 14px 14px;
+  border-top: 1px solid var(--vp-c-divider);
+  max-height: 320px;
+  overflow-y: auto;
+}
+
+.chapter-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 10px 12px;
+  border-radius: 9px;
+  background: var(--vp-c-bg);
+  border: 1px solid var(--vp-c-divider);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.dark .chapter-card {
+  background: #090d16;
+  border-color: #1e293b;
+}
+
+.chapter-card:hover {
+  border-color: var(--vp-c-brand-1);
+}
+
+.chapter-card.is-active {
+  background: rgba(16, 185, 129, 0.09);
+  border-color: #10b981;
+}
+
+.ch-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.ch-stage-pill {
+  font-size: 0.68rem;
+  font-weight: 800;
+  color: var(--vp-c-brand-1);
+  text-transform: uppercase;
+}
+
+.ch-time {
+  font-size: 0.68rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  color: var(--vp-c-text-3);
+}
+
+.ch-card-title {
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--vp-c-text-1);
+}
+
+.ch-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-top: 2px;
+}
+
+.ch-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.ch-tag {
+  font-size: 0.65rem;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: rgba(6, 182, 212, 0.1);
+  color: #0891b2;
+}
+
+.dark .ch-tag {
+  color: #22d3ee;
+}
+
+.ch-notes-link {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--vp-c-text-2);
+  text-decoration: none;
+}
+
+.ch-notes-link:hover {
+  color: var(--vp-c-brand-1);
+  text-decoration: underline;
+}
+
+/* Resume Bookmark Banner */
+.resume-bookmark-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  margin-bottom: 1.25rem;
+  border-radius: 11px;
+  background: rgba(16, 185, 129, 0.08);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.resume-left {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.82rem;
+}
+
+.resume-badge {
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 2px 7px;
+  border-radius: 5px;
+  background: rgba(16, 185, 129, 0.2);
+  color: #059669;
+}
+
+.dark .resume-badge {
+  color: #34d399;
+}
+
+.resume-detail {
+  color: var(--vp-c-text-1);
+}
+
+.resume-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.resume-action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px;
+  border-radius: 7px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  border: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-1);
+  cursor: pointer;
+}
+
+.resume-action-btn.primary {
+  background: #10b981;
+  color: #052e16;
+  border-color: #10b981;
+  font-weight: 700;
+}
+
+.resume-action-btn.primary:hover {
+  background: #34d399;
+}
+
+.mini-play-svg {
+  width: 11px;
+  height: 11px;
+}
+
+.resume-close-btn {
+  background: transparent;
+  border: none;
+  color: var(--vp-c-text-3);
+  cursor: pointer;
+  padding: 2px 6px;
+}
+
 /* Loading & Empty */
 .loading-state,
 .error-state,
@@ -1280,6 +2174,72 @@ onUnmounted(() => {
   cursor: pointer;
 }
 
+/* Inline Chapter Dividers inside Feed */
+.inline-chapter-divider {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 14px;
+  margin-top: 0.65rem;
+  border-radius: 10px;
+  background: rgba(6, 182, 212, 0.06);
+  border: 1px solid rgba(6, 182, 212, 0.22);
+}
+
+.divider-badge-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.divider-stage-tag {
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  padding: 2px 7px;
+  border-radius: 5px;
+  background: rgba(6, 182, 212, 0.16);
+  color: #0891b2;
+  white-space: nowrap;
+}
+
+.dark .divider-stage-tag {
+  color: #22d3ee;
+}
+
+.divider-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--vp-c-text-1);
+}
+
+.divider-meta-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.divider-range {
+  font-size: 0.72rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  color: var(--vp-c-text-3);
+}
+
+.divider-notes-link {
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--vp-c-brand-1);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.divider-notes-link:hover {
+  text-decoration: underline;
+}
+
 /* Transcript Feed */
 .transcript-feed {
   display: flex;
@@ -1295,13 +2255,22 @@ onUnmounted(() => {
   border-radius: 12px;
   background: var(--vp-c-bg-soft);
   border: 1px solid var(--vp-c-divider);
-  transition: all 0.18s ease;
+  transition: opacity 0.2s ease, border-color 0.18s ease, background 0.18s ease, box-shadow 0.18s ease;
   cursor: pointer;
 }
 
 .dark .cue-card {
   background: #0d1322;
   border-color: #1e293b;
+}
+
+/* Focus Mode dims surrounding inactive paragraphs */
+.is-focus-mode .cue-card:not(.cue-active) {
+  opacity: 0.42;
+}
+
+.is-focus-mode .cue-card:hover {
+  opacity: 0.92;
 }
 
 .cue-card:hover {
@@ -1313,16 +2282,19 @@ onUnmounted(() => {
   border-color: rgba(16, 185, 129, 0.45) !important;
   border-left: 4px solid #10b981 !important;
   box-shadow: 0 4px 14px rgba(16, 185, 129, 0.08);
+  opacity: 1 !important;
 }
 
 .cue-match-focus {
   border-color: #f59e0b !important;
   box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.35);
+  opacity: 1 !important;
 }
 
 .cue-target {
   animation: targetPulse 1.1s ease-in-out 3;
   border-color: #06b6d4 !important;
+  opacity: 1 !important;
 }
 
 @keyframes targetPulse {
@@ -1408,7 +2380,13 @@ onUnmounted(() => {
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  margin-bottom: 4px;
+  margin-bottom: 5px;
+}
+
+.cue-left-badges {
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
 
 .cue-index {
@@ -1416,6 +2394,25 @@ onUnmounted(() => {
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   font-weight: 600;
   color: var(--vp-c-text-3);
+}
+
+.verify-cue-badge {
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 5px;
+  background: rgba(245, 158, 11, 0.14);
+  color: #b45309;
+  border: 1px solid rgba(245, 158, 11, 0.32);
+  text-decoration: none !important;
+}
+
+.dark .verify-cue-badge {
+  color: #fbbf24;
+}
+
+.verify-cue-badge:hover {
+  background: rgba(245, 158, 11, 0.25);
 }
 
 .cue-actions {
@@ -1461,6 +2458,28 @@ onUnmounted(() => {
   line-height: 1.7;
   color: var(--vp-c-text-1);
   margin: 0;
+}
+
+.is-relaxed-font .cue-text {
+  font-size: 1.07rem;
+  line-height: 1.82;
+}
+
+/* Sentence-Level Highlight & Click */
+.cue-sentence {
+  border-radius: 4px;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.cue-sentence:hover {
+  background: rgba(16, 185, 129, 0.08);
+}
+
+.cue-sentence.is-active-sentence {
+  background: rgba(16, 185, 129, 0.18);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  padding: 1px 3px;
 }
 
 :deep(.search-highlight) {
@@ -1527,10 +2546,10 @@ onUnmounted(() => {
   line-height: 1.35;
 }
 
-/* Resume Scroll Pill (Centered relative to reading column on desktop) */
+/* Resume Scroll Pill */
 .resume-scroll-pill {
   position: fixed;
-  bottom: 5.75rem;
+  bottom: 5.5rem;
   left: 50%;
   transform: translateX(-50%);
   z-index: 45;
@@ -1553,23 +2572,22 @@ onUnmounted(() => {
   height: 14px;
 }
 
-/* Floating Audio Dock (Centered inside reading area on desktop) */
+/* Studio-Grade Floating Audio Dock */
 .player-toolbar {
   position: fixed;
-  bottom: 1.15rem;
+  bottom: 1.1rem;
   left: 50%;
   transform: translateX(-50%);
   width: calc(100% - 2rem);
-  max-width: 860px;
-  background: rgba(15, 23, 42, 0.94);
+  max-width: 880px;
+  background: rgba(15, 23, 42, 0.95);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border: 1px solid rgba(148, 163, 184, 0.22);
   border-radius: 14px;
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.45);
   z-index: 50;
   color: #f8fafc;
-  overflow: visible;
   transition: left 0.2s cubic-bezier(0.4, 0, 0.2, 1), width 0.2s ease;
 }
 
@@ -1579,78 +2597,128 @@ onUnmounted(() => {
     left: calc(var(--vp-sidebar-width, 330px) + (100vw - var(--vp-sidebar-width, 330px)) / 2);
   }
   .player-toolbar {
-    width: min(860px, calc(100vw - var(--vp-sidebar-width, 330px) - 48px));
+    width: min(880px, calc(100vw - var(--vp-sidebar-width, 330px) - 44px));
   }
 }
 
-/* Interactive Scrubber Bar */
+/* Inset Scrubber Shell (Fixes corner notch!) */
+.scrub-shell {
+  padding: 8px 14px 0 14px;
+}
+
 .scrub-track {
   position: relative;
   width: 100%;
-  height: 6px;
+  height: 5px;
   background: rgba(148, 163, 184, 0.2);
-  border-top-left-radius: 14px;
-  border-top-right-radius: 14px;
+  border-radius: 9999px;
   cursor: pointer;
-  transition: height 0.15s ease;
+  transition: height 0.14s ease;
 }
 
 .scrub-track:hover {
-  height: 8px;
+  height: 7px;
+}
+
+.scrub-tick {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: rgba(255, 255, 255, 0.35);
+  z-index: 2;
+  pointer-events: none;
 }
 
 .scrub-fill {
+  position: relative;
   height: 100%;
   background: linear-gradient(90deg, #10b981, #22d3ee);
-  border-top-left-radius: 14px;
+  border-radius: 9999px;
   transition: width 0.15s linear;
+}
+
+.scrub-thumb {
+  position: absolute;
+  right: -5px;
+  top: 50%;
+  transform: translateY(-50%) scale(0);
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 0 6px rgba(16, 185, 129, 0.8);
+  transition: transform 0.12s ease;
+}
+
+.scrub-track:hover .scrub-thumb {
+  transform: translateY(-50%) scale(1);
 }
 
 .scrub-tooltip {
   position: absolute;
-  bottom: 12px;
+  bottom: 14px;
   transform: translateX(-50%);
   background: #090d16;
-  color: #34d399;
+  color: #f8fafc;
   border: 1px solid rgba(16, 185, 129, 0.45);
-  padding: 2px 7px;
-  border-radius: 5px;
-  font-size: 0.7rem;
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-weight: 700;
-  pointer-events: none;
+  padding: 3px 9px;
+  border-radius: 6px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  max-width: 280px;
   white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  pointer-events: none;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.5);
+  z-index: 10;
 }
 
+.scrub-tip-time {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  color: #34d399;
+  font-weight: 700;
+}
+
+.scrub-tip-stage {
+  margin-left: 4px;
+  color: #cbd5e1;
+}
+
+/* Controls Row */
 .player-body {
-  padding: 0.65rem 1.15rem;
+  padding: 0.55rem 1rem 0.65rem 1rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 0.85rem;
+  gap: 0.75rem;
 }
 
 .player-left,
-.player-center,
-.player-right {
+.player-right-controls {
   display: flex;
   align-items: center;
-  gap: 0.65rem;
+  gap: 0.55rem;
 }
 
 .main-play-btn {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 6px;
-  padding: 0.42rem 1rem;
+  height: 34px;
+  padding: 0 14px;
   border-radius: 9999px;
   background: #10b981;
   color: #052e16;
   font-weight: 700;
-  font-size: 0.82rem;
+  font-size: 0.8rem;
+  white-space: nowrap;
+  flex-shrink: 0;
   border: none;
   cursor: pointer;
-  transition: background 0.15s;
+  transition: background 0.15s, transform 0.12s;
 }
 
 .main-play-btn:hover {
@@ -1663,8 +2731,15 @@ onUnmounted(() => {
 }
 
 .player-svg {
-  width: 13px;
-  height: 13px;
+  width: 12px;
+  height: 12px;
+  flex-shrink: 0;
+}
+
+.step-cluster {
+  display: flex;
+  align-items: center;
+  gap: 3px;
 }
 
 .nav-btn {
@@ -1674,102 +2749,258 @@ onUnmounted(() => {
   background: rgba(255, 255, 255, 0.08);
   color: #cbd5e1;
   border: 1px solid rgba(255, 255, 255, 0.1);
-  width: 30px;
-  height: 30px;
-  border-radius: 8px;
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
   cursor: pointer;
+  flex-shrink: 0;
+  transition: all 0.14s;
+}
+
+.nav-btn.micro-step {
+  font-size: 0.82rem;
+  font-weight: 700;
 }
 
 .nav-btn:hover {
-  background: rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.18);
   color: #ffffff;
 }
 
 .nav-svg {
-  width: 14px;
-  height: 14px;
+  width: 13px;
+  height: 13px;
+}
+
+.time-stage-readout {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 2px;
 }
 
 .current-timestamp-badge {
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 0.78rem;
-  color: #94a3b8;
-  white-space: nowrap;
-}
-
-.control-group {
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
-}
-
-.control-label {
-  font-size: 0.72rem;
-  color: #94a3b8;
-  font-weight: 600;
-}
-
-.voice-select {
-  max-width: 145px;
-  background: rgba(30, 41, 59, 0.9);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  color: #f8fafc;
-  font-size: 0.74rem;
-  padding: 0.25rem 0.4rem;
-  border-radius: 6px;
-  outline: none;
-}
-
-.speed-buttons {
-  display: flex;
-  gap: 0.2rem;
-}
-
-.speed-btn {
-  padding: 0.2rem 0.42rem;
-  font-size: 0.7rem;
-  font-weight: 700;
-  background: rgba(255, 255, 255, 0.07);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  color: #94a3b8;
-  border-radius: 5px;
-  cursor: pointer;
-}
-
-.speed-btn.active-speed {
-  background: #10b981;
-  color: #052e16;
-  border-color: #10b981;
-}
-
-.toggle-container {
-  display: flex;
-  align-items: center;
-  gap: 0.35rem;
-  cursor: pointer;
-}
-
-.toggle-label {
-  font-size: 0.74rem;
+  font-size: 0.76rem;
   color: #cbd5e1;
   white-space: nowrap;
 }
 
-@media (max-width: 768px) {
+.dock-stage-chip {
+  font-size: 0.68rem;
+  font-weight: 800;
+  padding: 2px 6px;
+  border-radius: 5px;
+  background: rgba(6, 182, 212, 0.16);
+  color: #22d3ee;
+  border: 1px solid rgba(6, 182, 212, 0.3);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.dock-stage-chip:hover {
+  background: rgba(6, 182, 212, 0.28);
+}
+
+.voice-picker-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(30, 41, 59, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 8px;
+  padding: 0 6px;
+  height: 28px;
+}
+
+.mic-svg {
+  width: 12px;
+  height: 12px;
+  color: #94a3b8;
+  flex-shrink: 0;
+}
+
+.voice-select {
+  max-width: 135px;
+  background: transparent;
+  border: none;
+  color: #f8fafc;
+  font-size: 0.74rem;
+  outline: none;
+  cursor: pointer;
+}
+
+.voice-select option {
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+.speed-picker-wrap {
+  display: inline-flex;
+  align-items: center;
+  height: 28px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  padding: 0 4px;
+  flex-shrink: 0;
+}
+
+.speed-select {
+  background: transparent;
+  border: none;
+  color: #e2e8f0;
+  font-size: 0.74rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  padding: 0 4px;
+  height: 100%;
+  outline: none;
+  cursor: pointer;
+}
+
+.speed-select.is-boosted {
+  color: #34d399;
+}
+
+.speed-select option {
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+.main-play-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.speech-unsupported-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 14px;
+  margin-bottom: 1rem;
+  border-radius: 10px;
+  font-size: 0.82rem;
+  background: rgba(245, 158, 11, 0.12);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  color: var(--vp-c-text-1);
+}
+
+.dock-icon-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #94a3b8;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: all 0.15s;
+}
+
+.dock-icon-btn:hover {
+  color: #f8fafc;
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.dock-icon-btn.is-active {
+  background: rgba(16, 185, 129, 0.2);
+  border-color: #10b981;
+  color: #34d399;
+}
+
+@media (max-width: 1080px) {
   .player-body {
-    flex-direction: column;
-    gap: 0.55rem;
-    padding: 0.65rem 0.85rem;
-  }
-  .player-center {
     flex-wrap: wrap;
     justify-content: center;
+    gap: 0.5rem;
+    padding: 0.55rem 0.85rem;
   }
+}
+
+@media (max-width: 768px) {
   .tv-bottom-pager {
     grid-template-columns: 1fr;
   }
   .cue-actions {
     opacity: 1;
+  }
+}
+
+@media (max-width: 640px) {
+  .transcript-container {
+    padding: 0.5rem 0.55rem 9.5rem 0.55rem;
+  }
+
+  /* Stack cue card left rail into compact top bar on narrow phones so text gets 100% width */
+  .cue-card {
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0.85rem 0.95rem;
+  }
+
+  .cue-left {
+    flex-direction: row;
+    min-width: 0;
+    width: 100%;
+    gap: 0.65rem;
+    padding-top: 0;
+  }
+
+  .play-cue-btn {
+    width: 32px;
+    height: 32px;
+  }
+
+  .player-toolbar {
+    bottom: max(0.65rem, env(safe-area-inset-bottom, 0px));
+    width: calc(100% - 1rem);
+  }
+
+  .player-body {
+    padding: 0.5rem 0.7rem 0.6rem 0.7rem;
+    gap: 0.45rem;
+  }
+
+  .player-left,
+  .player-right-controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .main-play-btn {
+    height: 34px;
+    padding: 0 12px;
+  }
+
+  .nav-btn,
+  .dock-icon-btn,
+  .voice-picker-wrap,
+  .speed-picker-wrap {
+    height: 32px;
+  }
+
+  .nav-btn,
+  .dock-icon-btn {
+    min-width: 32px;
+  }
+
+  .voice-picker-wrap {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .voice-select {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .resume-scroll-pill {
+    bottom: 7.5rem;
   }
 }
 </style>

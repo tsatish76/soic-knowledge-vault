@@ -58,6 +58,8 @@ const COURSE_ORDER = ['chk', 'cc', 'fa', 'vp', 'bf', 'bs', 'fas', 'ai']
 
 const activeCourse = ref('all')
 const searchQuery = ref('')
+const progressMap = ref({})
+const recentListening = ref(null)
 
 function parseDurationSeconds(dur) {
   if (!dur) return 0
@@ -107,6 +109,7 @@ const courseGroups = computed(() => {
         shortLabel: lecNum ? `${meta.code}-${lecNum}` : item.lectureId,
         sessionDate,
         cleanTitle,
+        chaptersCount: Array.isArray(item.chapters) ? item.chapters.length : 0,
         reportUrl: `/courses/${sub}/${item.lectureId}_Report`
       }
     })
@@ -189,6 +192,34 @@ function clearFilters() {
   }
 }
 
+function loadSavedProgress() {
+  if (!inBrowser) return
+  try {
+    const map = {}
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i)
+      if (k && k.startsWith('soic-transcript-progress:')) {
+        const id = k.replace('soic-transcript-progress:', '')
+        const parsed = JSON.parse(localStorage.getItem(k) || 'null')
+        if (parsed && typeof parsed.percent === 'number' && parsed.percent > 0) {
+          map[id] = parsed
+        }
+      }
+    }
+    progressMap.value = map
+
+    const lastRaw = localStorage.getItem('soic-transcript-last')
+    if (lastRaw) {
+      const last = JSON.parse(lastRaw)
+      if (last && last.pageUrl && last.seconds > 15 && last.percent < 98) {
+        recentListening.value = last
+      }
+    }
+  } catch (e) {
+    // ignore storage errors
+  }
+}
+
 onMounted(() => {
   if (inBrowser) {
     const params = new URLSearchParams(window.location.search)
@@ -196,6 +227,7 @@ onMounted(() => {
     if (c && COURSE_META[c.toLowerCase()]) {
       activeCourse.value = c.toLowerCase()
     }
+    loadSavedProgress()
   }
 })
 </script>
@@ -240,6 +272,30 @@ onMounted(() => {
         </div>
       </div>
     </header>
+
+    <!-- Continue Listening Strip (when saved progress exists) -->
+    <div v-if="recentListening" class="thub-continue-banner">
+      <div class="continue-left">
+        <span class="continue-pill">Continue Listening</span>
+        <div class="continue-info">
+          <strong>{{ recentListening.lectureId }}</strong> · {{ recentListening.title }}
+          <span class="continue-meta">
+            at {{ recentListening.timestamp }}
+            <template v-if="recentListening.stageTitle"> · {{ recentListening.stageTitle }}</template>
+            ({{ recentListening.percent }}%)
+          </span>
+        </div>
+      </div>
+      <a
+        :href="`${recentListening.pageUrl}?t=${recentListening.seconds}`"
+        class="continue-btn"
+      >
+        <svg class="btn-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <polygon points="6 4 20 12 6 20 6 4" />
+        </svg>
+        Resume
+      </a>
+    </div>
 
     <!-- Filter & Search Command Toolbar -->
     <div class="thub-toolbar">
@@ -354,8 +410,20 @@ onMounted(() => {
 
           <a :href="item.pageUrl" class="t-card-title">{{ item.cleanTitle }}</a>
 
+          <!-- Mini Listening Progress Bar if started -->
+          <div v-if="progressMap[item.lectureId]" class="t-progress-wrap">
+            <div class="t-progress-track">
+              <div class="t-progress-fill" :style="{ width: Math.min(100, progressMap[item.lectureId].percent) + '%' }"></div>
+            </div>
+            <span class="t-progress-label">
+              {{ progressMap[item.lectureId].timestamp }} ({{ progressMap[item.lectureId].percent }}%)
+            </span>
+          </div>
+
           <div class="t-card-footer">
-            <span class="t-cues-label">{{ item.totalCues }} cues</span>
+            <span class="t-cues-label">
+              {{ item.totalCues }} cues<template v-if="item.chaptersCount"> · {{ item.chaptersCount }} stages</template>
+            </span>
             <div class="t-card-actions">
               <a :href="item.reportUrl" class="t-btn secondary" title="Open Detailed Lecture Report (D1)">
                 <svg class="btn-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -364,11 +432,15 @@ onMounted(() => {
                 </svg>
                 Report
               </a>
-              <a :href="item.pageUrl" class="t-btn primary" title="Open Interactive Transcript & Audio Player">
+              <a
+                :href="progressMap[item.lectureId] ? `${item.pageUrl}?t=${progressMap[item.lectureId].seconds}` : item.pageUrl"
+                class="t-btn primary"
+                :title="progressMap[item.lectureId] ? 'Resume Listening & Reading' : 'Open Interactive Transcript & Audio Player'"
+              >
                 <svg class="btn-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                   <polygon points="6 4 20 12 6 20 6 4" />
                 </svg>
-                Listen & Read
+                {{ progressMap[item.lectureId] ? 'Resume' : 'Listen & Read' }}
               </a>
             </div>
           </div>
@@ -989,6 +1061,98 @@ onMounted(() => {
 .dark .accent-violet .section-code-pill,
 .dark .accent-violet .t-id-badge {
   color: #a78bfa;
+}
+
+/* Continue Listening Strip */
+.thub-continue-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 16px;
+  margin-bottom: 1.15rem;
+  border-radius: 12px;
+  background: rgba(16, 185, 129, 0.08);
+  border: 1px solid rgba(16, 185, 129, 0.28);
+}
+
+.continue-left {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.continue-pill {
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: #10b981;
+  color: #052e16;
+  white-space: nowrap;
+}
+
+.continue-info {
+  font-size: 0.84rem;
+  color: var(--vp-c-text-1);
+}
+
+.continue-meta {
+  color: var(--vp-c-text-2);
+  font-size: 0.8rem;
+}
+
+.continue-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  background: #10b981;
+  color: #052e16 !important;
+  text-decoration: none !important;
+  white-space: nowrap;
+}
+
+.continue-btn:hover {
+  background: #34d399;
+}
+
+/* Card Listening Progress Bar */
+.t-progress-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.t-progress-track {
+  flex: 1;
+  height: 4px;
+  border-radius: 9999px;
+  background: rgba(148, 163, 184, 0.2);
+  overflow: hidden;
+}
+
+.t-progress-fill {
+  height: 100%;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #10b981, #22d3ee);
+}
+
+.t-progress-label {
+  font-size: 0.7rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  color: var(--vp-c-brand-1);
+  font-weight: 600;
+  white-space: nowrap;
 }
 
 @media (max-width: 640px) {

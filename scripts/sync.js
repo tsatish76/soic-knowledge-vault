@@ -25,12 +25,150 @@ const verificationItems = [];
 const harvestedRules = [];
 const courseStructure = {};
 
+const rControl = /[\u0000-\u001f]/g;
+const rSpecial = /[\s~`!@#$%^&*()\-_+=[\]{}|\\;:"'“”‘’<>,.?/]+/g;
+const rCombining = /[\u0300-\u036F]/g;
+
+function vpSlugify(str) {
+  return String(str || '')
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    .replace(/[*_`]/g, '')
+    .normalize('NFKD')
+    .replace(rCombining, '')
+    .replace(rControl, '')
+    .replace(rSpecial, '-')
+    .replace(/-{2,}/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .replace(/^(\d)/, '_$1')
+    .toLowerCase();
+}
+
 function slugify(text) {
-  return text
-    .toLowerCase()
-    .replace(/[^\w\s-]/g, '')
-    .trim()
-    .replace(/[\s_-]+/g, '-');
+  return vpSlugify(text);
+}
+
+function parseTimestampSec(ts) {
+  if (!ts) return null;
+  const parts = String(ts).trim().split(':').map(Number);
+  if (parts.some(isNaN)) return null;
+  if (parts.length === 3) return parts[0] * 3600 + parts[1] * 60 + parts[2];
+  if (parts.length === 2) return parts[0] * 60 + parts[1];
+  return null;
+}
+
+function extractReportChapters(content, reportPath) {
+  const lines = content.split(/\r?\n/);
+
+  // 1. Collect actual Stage headings and their exact VitePress slug IDs
+  const stageAnchors = new Map();
+  const slugCounts = new Map();
+  for (const rawLine of lines) {
+    const trimmed = rawLine.trim();
+    const hMatch = trimmed.match(/^#{1,6}\s+(.+)$/);
+    if (!hMatch) continue;
+    let baseSlug = vpSlugify(hMatch[1]);
+    const count = slugCounts.get(baseSlug) || 0;
+    slugCounts.set(baseSlug, count + 1);
+    const finalSlug = count > 0 ? `${baseSlug}-${count}` : baseSlug;
+
+    const stMatch = hMatch[1].match(/\bStage\s+(\d+[A-Za-z]?)\b/i);
+    if (stMatch) {
+      const key = stMatch[1].toUpperCase();
+      if (!stageAnchors.has(key)) {
+        stageAnchors.set(key, finalSlug);
+      }
+    }
+  }
+
+  // 2. Parse Section 3 (LECTURE MAP) markdown table
+  const chapters = [];
+  let inLectureMap = false;
+  let inMapTable = false;
+
+  for (const rawLine of lines) {
+    const line = rawLine.trim();
+
+    if (/^#{1,6}\s+(?:\d+\\?\.?\s*)?LECTURE\s+MAP\b/i.test(line)) {
+      inLectureMap = true;
+      inMapTable = false;
+      continue;
+    }
+
+    if (inLectureMap && /^#{1,4}\s+/.test(line)) {
+      if (chapters.length > 0) break;
+      inLectureMap = false;
+      inMapTable = false;
+      continue;
+    }
+
+    if (!inLectureMap) continue;
+
+    if (line.startsWith('|') && line.endsWith('|')) {
+      const cells = line.split('|').slice(1, -1).map(c => c.trim());
+      if (!inMapTable) {
+        if (cells.some(c => /stage/i.test(c)) && cells.some(c => /timestamp/i.test(c))) {
+          inMapTable = true;
+        }
+        continue;
+      }
+
+      if (/^[:\-\s|]+$/.test(line)) continue;
+      if (cells.length < 3) continue;
+
+      const stageRaw = cells[0].replace(/\*\*/g, '').replace(/^Stage\s*/i, '').trim();
+      const stageKeyMatch = stageRaw.match(/(\d+[A-Za-z]?)/);
+      const stageKey = stageKeyMatch ? stageKeyMatch[1].toUpperCase() : stageRaw;
+
+      const title = cells[1].replace(/\*\*/g, '').trim();
+      const tsCell = cells[2];
+
+      // Parse start & optional end timestamps from formats like [[0:00:05–0:05:58](/transcripts/...)]
+      const allTs = tsCell.match(/\d{1,2}:\d{2}(?::\d{2})?/g) || [];
+      let startSeconds = allTs[0] ? parseTimestampSec(allTs[0]) : null;
+      if (startSeconds === null) {
+        const qMatch = tsCell.match(/[?&]t=(\d+)/);
+        if (qMatch) startSeconds = parseInt(qMatch[1], 10);
+      }
+      const endSeconds = allTs[1] ? parseTimestampSec(allTs[1]) : null;
+      const timestampRange = allTs.length >= 2
+        ? `${allTs[0]}–${allTs[1]}`
+        : (allTs[0] || '');
+
+      const tvgpCell = cells[cells.length - 1] || '';
+      const tags = [];
+      const tagMatches = tvgpCell.match(/\[TVGP:\s*([^\]]+)\]/gi);
+      if (tagMatches) {
+        tagMatches.forEach(t => {
+          const clean = t.replace(/\[TVGP:\s*|\]/gi, '').trim();
+          if (clean && !tags.includes(clean)) tags.push(clean);
+        });
+      } else if (/theme|valuation|growth|promoter/i.test(tvgpCell)) {
+        tvgpCell.split(/[,/]/).forEach(part => {
+          const clean = part.trim();
+          if (/^(Theme|Valuation|Growth|Promoter)$/i.test(clean) && !tags.includes(clean)) {
+            tags.push(clean);
+          }
+        });
+      }
+
+      if (title && startSeconds !== null) {
+        const slug = stageAnchors.get(stageKey);
+        chapters.push({
+          stage: stageRaw,
+          title,
+          startSeconds,
+          endSeconds,
+          timestampRange,
+          tags,
+          reportAnchor: slug ? `${reportPath}#${slug}` : reportPath
+        });
+      }
+    } else if (inMapTable && line.length > 0 && !line.startsWith('|')) {
+      break;
+    }
+  }
+
+  return chapters;
 }
 
 // 1. Scan sub-course folders
@@ -182,9 +320,11 @@ function formatTranscriptSidebarLabel(t) {
 
 const manifestFile = path.join(rootDir, 'public', 'data', 'transcripts', 'manifest.json');
 const themeManifestFile = path.join(rootDir, '.vitepress', 'transcripts-manifest.json');
+let parsedTranscriptManifest = null;
 if (fs.existsSync(manifestFile)) {
   try {
     const manifest = JSON.parse(fs.readFileSync(manifestFile, 'utf-8'));
+    parsedTranscriptManifest = manifest;
     const transcriptSubs = ['chk', 'cc', 'fa', 'vp', 'bf', 'bs', 'fas', 'ai'];
 
     const buildTranscriptSidebar = (activeSub) => {
@@ -208,7 +348,7 @@ if (fs.existsSync(manifestFile)) {
       return items;
     };
 
-    // Hub root: all 7 courses collapsed cleanly
+    // Hub root: all 8 courses collapsed cleanly
     sidebarConfig['/transcripts/'] = buildTranscriptSidebar(null);
 
     // Individual course transcript routes: auto-expand ONLY the matching course
@@ -217,9 +357,6 @@ if (fs.existsSync(manifestFile)) {
         sidebarConfig[`/transcripts/${sub}/`] = buildTranscriptSidebar(sub);
       }
     });
-
-    // Write lightweight VitePress-importable manifest copy (avoids Vite public/ import warnings)
-    fs.writeFileSync(themeManifestFile, JSON.stringify(manifest, null, 2));
   } catch (err) {
     console.warn('Could not parse transcripts manifest for sidebar:', err);
   }
@@ -247,9 +384,20 @@ function walkAllMd(dir) {
 const allMdFiles = walkAllMd(coursesDir);
 console.log(`\n📁 Processing ${allMdFiles.length} course documents for rules & QA...`);
 
+const reportChaptersByLecture = new Map();
+
 allMdFiles.forEach(file => {
   let content = fs.readFileSync(file, 'utf-8');
   const relPath = path.relative(rootDir, file).replace(/\\/g, '/');
+
+  if (/_report\.md$/i.test(file)) {
+    const lecKey = path.basename(file, '.md').replace(/_report$/i, '').toLowerCase();
+    const reportRoute = `/${relPath.replace('.md', '')}`;
+    const chapters = extractReportChapters(content, reportRoute);
+    if (chapters.length > 0) {
+      reportChaptersByLecture.set(lecKey, chapters);
+    }
+  }
   
   // Sanitize rogue angle bracket placeholders like <N>, <Stage Title>, <pillar>, <name>
   // Avoid replacing valid HTML like <span, <a, <div, </ or anything already inside code blocks / backticks
@@ -402,5 +550,45 @@ if (verificationItems.length === 0) {
 queueMd += `\n\n---\n*Auto-generated by \`scripts/sync.js\` at ${new Date().toISOString()}*\n`;
 fs.writeFileSync(queueFile, queueMd);
 console.log(`✅ Updated Verification Queue at: ${path.relative(rootDir, queueFile)}`);
+
+// 7. Enrich .vitepress/transcripts-manifest.json with Lecture Map Chapters & QA Verify Markers
+if (parsedTranscriptManifest) {
+  let totalChaptersLinked = 0;
+  const verifyByLecture = new Map();
+
+  verificationItems.forEach(v => {
+    // Only capture lecture report QA flags for quick audio verification markers
+    if (!v.lecture.endsWith('_REPORT')) return;
+    const key = v.lecture.replace(/_REPORT$/i, '').toLowerCase();
+    const sec = parseTimestampSec(v.timestamp);
+    if (sec === null) return;
+    if (!verifyByLecture.has(key)) verifyByLecture.set(key, []);
+    verifyByLecture.get(key).push({
+      timestamp: v.timestamp,
+      seconds: sec,
+      note: v.flaggedText,
+      anchor: v.anchor
+    });
+  });
+
+  Object.keys(parsedTranscriptManifest).forEach(sub => {
+    const arr = parsedTranscriptManifest[sub] || [];
+    arr.forEach(item => {
+      const lecKey = item.lectureId.toLowerCase();
+      const chapters = reportChaptersByLecture.get(lecKey) || [];
+      if (chapters.length > 0) {
+        item.chapters = chapters;
+        totalChaptersLinked += chapters.length;
+      }
+      const vMarkers = verifyByLecture.get(lecKey) || [];
+      if (vMarkers.length > 0) {
+        item.verifyMarkers = vMarkers;
+      }
+    });
+  });
+
+  fs.writeFileSync(themeManifestFile, JSON.stringify(parsedTranscriptManifest, null, 2));
+  console.log(`📚 Enriched transcripts manifest with ${totalChaptersLinked} Lecture Map chapters.`);
+}
 
 console.log('\n✨ Pipeline synchronization completed successfully!\n');
